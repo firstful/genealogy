@@ -206,6 +206,9 @@ func runBuild(seedPath, dbPath string) error {
 	if err := db.Close(); err != nil {
 		return fmt.Errorf("close db: %w", err)
 	}
+	// Remove stale WAL/SHM from previous DB before swapping in the fresh file.
+	_ = os.Remove(dbPath + "-wal")
+	_ = os.Remove(dbPath + "-shm")
 	if err := os.Rename(tmp, dbPath); err != nil {
 		return fmt.Errorf("rename db: %w", err)
 	}

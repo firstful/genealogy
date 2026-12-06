@@ -2,4 +2,5 @@
 .gitea
 data/genealogy.sqlite
 data/genealogy.sqlite.tmp
+vendor
 *.md
