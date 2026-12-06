@@ -241,7 +241,7 @@
             "birth_place": "Ohio, USA",
             "gender": "F",
             "generation": 1,
-            "bio": "Mother of Emilee Mae (Jackson) Sutliff. Daughter of James Alva Bragg and Martha Colegrove (biological); step-daughter of Joyce Bragg. Married to Thomas Lane Jackson; Columbus, OH area.",
+            "bio": "Mother of Emilee Mae (Jackson) Sutliff. Daughter of James Alva Bragg and Martha Colegrove (biological, per family); step-daughter of Joyce Bragg (James's wife at death, per obit/family). Married to Thomas Lane Jackson; Columbus, OH area.",
             "living": true,
             "sources": [
                 {
@@ -264,11 +264,11 @@
             "birth_place": null,
             "gender": "F",
             "generation": 2,
-            "bio": "Biological mother of Tawnya (Bragg) Jackson; maternal grandmother of Emilee Mae (Jackson) Sutliff.",
+            "bio": "Biological mother of Tawnya (Bragg) Jackson; maternal grandmother of Emilee Mae (Jackson) Sutliff. Reported by family as a wife/partner of James Alva Bragg (unconfirmed; no public record found).",
             "living": null,
             "sources": [
                 {
-                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06 — biological mother of Tawnya",
                     "url": null
                 }
             ]
@@ -287,12 +287,20 @@
             "death_place": "Clinton, Tennessee, USA",
             "gender": "M",
             "generation": 2,
-            "bio": "Maternal grandfather of Emilee Mae (Jackson) Sutliff (father of Tawnya Jackson). US Air Force veteran. Of Clinton, TN.",
+            "bio": "Maternal grandfather of Emilee Mae (Jackson) Sutliff (father of Tawnya Jackson). US Air Force veteran. Of Clinton, TN. Obituary (2016) names wife Joyce Bragg and children Jason, Tawnya (Jackson), Tina; family reports James had several wives and that Joyce was not the biological mother of Tawnya and had no children with James (details unconfirmed; other spouse names not found in public sources searched).",
             "living": false,
             "sources": [
                 {
                     "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, Sep 27, 2016)",
                     "url": "https://www.holleygamble.com/obituaries/james-bragg"
+                },
+                {
+                    "citation": "Find a Grave memorial: James Alva Bragg (1951-2016)",
+                    "url": "https://www.findagrave.com/memorial/170691733/james-alva-bragg"
+                },
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06 — reports several wives; no children with Joyce to his knowledge",
+                    "url": null
                 }
             ]
         },
@@ -305,12 +313,16 @@
             "birth_place": null,
             "gender": "F",
             "generation": 2,
-            "bio": "Step-mother of Tawnya (Bragg) Jackson. Wife of James Alva Bragg; of Clinton, TN (2016).",
+            "bio": "Wife of James Alva Bragg at time of his death (Clinton, TN, 2016). Step-mother of Tawnya (Bragg) Jackson per family. No children with James Alva Bragg per family knowledge (unconfirmed).",
             "living": null,
             "sources": [
                 {
                     "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016) — survived by wife Joyce Bragg",
                     "url": "https://www.holleygamble.com/obituaries/james-bragg"
+                },
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06 — step-mother of Tawnya; no kids with Joyce to his knowledge",
+                    "url": null
                 }
             ]
         },
@@ -388,12 +400,16 @@
             "family_name": "Bragg",
             "gender": "M",
             "generation": 1,
-            "bio": "Son of James Alva Bragg and Joyce Bragg; brother of Tawnya Jackson. Of Knoxville, TN (2016).",
+            "bio": "Son of James Alva Bragg; brother of Tawnya Jackson. Of Knoxville, TN (2016). Mother not confirmed in public sources reviewed; Joyce Bragg was James's wife at death but family reports no children with Joyce.",
             "living": null,
             "sources": [
                 {
-                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016)",
+                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016) — names child",
                     "url": "https://www.holleygamble.com/obituaries/james-bragg"
+                },
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06 — no kids with Joyce to his knowledge; mother unconfirmed",
+                    "url": null
                 }
             ]
         },
@@ -404,12 +420,16 @@
             "family_name": "Bragg",
             "gender": "F",
             "generation": 1,
-            "bio": "Daughter of James Alva Bragg and Joyce Bragg; sister of Tawnya Jackson. Of Lakeview, OH (2016).",
+            "bio": "Daughter of James Alva Bragg; sister of Tawnya Jackson. Of Lakeview, OH (2016). Mother not confirmed in public sources reviewed; Joyce Bragg was James's wife at death but family reports no children with Joyce.",
             "living": null,
             "sources": [
                 {
-                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016)",
+                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016) — names child",
                     "url": "https://www.holleygamble.com/obituaries/james-bragg"
+                },
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06 — no kids with Joyce to his knowledge; mother unconfirmed",
+                    "url": null
                 }
             ]
         },
@@ -678,19 +698,7 @@
             "source": "James Alva Bragg obituary (Holley-Gamble, 2016)"
         },
         {
-            "parent_id": "joyce-bragg",
-            "child_id": "jason-bragg",
-            "relation_type": "parent",
-            "source": "James Alva Bragg obituary (Holley-Gamble, 2016)"
-        },
-        {
             "parent_id": "james-alva-bragg-1951",
-            "child_id": "tina-bragg",
-            "relation_type": "parent",
-            "source": "James Alva Bragg obituary (Holley-Gamble, 2016)"
-        },
-        {
-            "parent_id": "joyce-bragg",
             "child_id": "tina-bragg",
             "relation_type": "parent",
             "source": "James Alva Bragg obituary (Holley-Gamble, 2016)"
@@ -995,13 +1003,18 @@
             "person_id": "tawnya-jackson",
             "type": "birth",
             "label": "Birth of Tawnya (Bragg) Jackson",
-            "date_start": "1965",
-            "date_end": "1985",
-            "precision": "range",
-            "notes": "Approximate range placeholder (not confirmed). Replace with exact date when known.",
+            "precision": "unknown",
+            "notes": "Date unknown; recorded as daughter of James Alva Bragg (b.1951) and Martha Colegrove. Add exact/range when known.",
+            "relative": [
+                {
+                    "relation": "after",
+                    "event_ref": "evt-james-bragg-birth",
+                    "notes": "After father James Alva Bragg's birth (1951-08-22)."
+                }
+            ],
             "sources": [
                 {
-                    "citation": "Placeholder range — needs confirmation",
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
                     "url": null
                 }
             ]
@@ -1022,11 +1035,57 @@
                     "notes": "Occurred after James Bragg's birth (1951); exact Tawnya birth date unknown."
                 }
             ],
-            "notes": "Relationship confirmed by family; event date unknown.",
+            "notes": "Martha Colegrove confirmed by family as biological mother of Tawnya Jackson. Marital/partner relationship to James Alva Bragg unconfirmed; family reports James had several wives.",
             "sources": [
                 {
                     "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
                     "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-james-joyce-marriage",
+            "person_ids": [
+                "james-alva-bragg-1951",
+                "joyce-bragg"
+            ],
+            "type": "marriage",
+            "label": "Marriage of James Alva Bragg and Joyce Bragg",
+            "precision": "unknown",
+            "notes": "Joyce was wife of James Alva Bragg at time of death (2016 obit). Marriage date/place unknown. Family reports James had several wives; Joyce was not biological mother of Tawnya and had no children with James (unconfirmed).",
+            "relative": [
+                {
+                    "relation": "before",
+                    "event_ref": "evt-james-bragg-death",
+                    "notes": "Married by the time of James's death (2016-09-27)."
+                }
+            ],
+            "sources": [
+                {
+                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016)",
+                    "url": "https://www.holleygamble.com/obituaries/james-bragg"
+                },
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-james-bragg-other-marriages",
+            "person_id": "james-alva-bragg-1951",
+            "type": "marriage",
+            "label": "Other marriage(s) of James Alva Bragg (details unknown)",
+            "precision": "unknown",
+            "notes": "Family reports James Alva Bragg had several wives. Names/dates/places not confirmed in public sources searched (Holley-Gamble obit, Find a Grave). Martha Colegrove reported by family as biological mother of Tawnya; marital relationship to James unconfirmed.",
+            "sources": [
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06 — several wives afaik",
+                    "url": null
+                },
+                {
+                    "citation": "Search note: checked Holley-Gamble obit + Find a Grave memorial 170691733; no other spouses named",
+                    "url": "https://www.findagrave.com/memorial/170691733/james-alva-bragg"
                 }
             ]
         }
