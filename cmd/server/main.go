@@ -7,7 +7,6 @@ import (
 	"log"
 	"net/http"
 	"os"
-	"path/filepath"
 	"strings"
 	"time"
 
@@ -15,20 +14,25 @@ import (
 )
 
 type Person struct {
-	ID          string   `json:"id"`
-	Name        string   `json:"name"`
-	GivenName   string   `json:"given_name,omitempty"`
-	MiddleName  string   `json:"middle_name,omitempty"`
-	FamilyName  string   `json:"family_name,omitempty"`
-	BirthYear   *int     `json:"birth_year,omitempty"`
-	BirthPlace  string   `json:"birth_place,omitempty"`
-	DeathYear   *int     `json:"death_year,omitempty"`
-	DeathPlace  string   `json:"death_place,omitempty"`
-	Gender      string   `json:"gender,omitempty"`
-	Generation  *int     `json:"generation,omitempty"`
-	Bio         string   `json:"bio,omitempty"`
-	Living      bool     `json:"living"`
-	Sources     []Source `json:"sources,omitempty"`
+	ID         string   `json:"id"`
+	Name       string   `json:"name"`
+	GivenName  string   `json:"given_name,omitempty"`
+	MiddleName string   `json:"middle_name,omitempty"`
+	FamilyName string   `json:"family_name,omitempty"`
+	MaidenName string   `json:"maiden_name,omitempty"`
+	Nickname   string   `json:"nickname,omitempty"`
+	Suffix     string   `json:"suffix,omitempty"`
+	BirthYear  *int     `json:"birth_year,omitempty"`
+	BirthDate  string   `json:"birth_date,omitempty"`
+	BirthPlace string   `json:"birth_place,omitempty"`
+	DeathYear  *int     `json:"death_year,omitempty"`
+	DeathDate  string   `json:"death_date,omitempty"`
+	DeathPlace string   `json:"death_place,omitempty"`
+	Gender     string   `json:"gender,omitempty"`
+	Generation *int     `json:"generation,omitempty"`
+	Bio        string   `json:"bio,omitempty"`
+	Living     bool     `json:"living"`
+	Sources    []Source `json:"sources,omitempty"`
 }
 
 type Source struct {
@@ -45,10 +49,34 @@ type Relationship struct {
 	Source       string `json:"source,omitempty"`
 }
 
+type EventRelative struct {
+	Relation string `json:"relation,omitempty"`
+	EventRef string `json:"event_ref,omitempty"`
+	Notes    string `json:"notes,omitempty"`
+}
+
+type LifeEvent struct {
+	ID        string          `json:"id"`
+	PersonID  string          `json:"person_id,omitempty"`
+	PersonIDs []string        `json:"person_ids,omitempty"`
+	Type      string          `json:"type"`
+	Label     string          `json:"label,omitempty"`
+	Date      string          `json:"date,omitempty"`
+	DateStart string          `json:"date_start,omitempty"`
+	DateEnd   string          `json:"date_end,omitempty"`
+	Precision string          `json:"precision,omitempty"`
+	Place     string          `json:"place,omitempty"`
+	Notes     string          `json:"notes,omitempty"`
+	SortDate  string          `json:"sort_date,omitempty"`
+	Relative  []EventRelative `json:"relative,omitempty"`
+	Sources   []Source        `json:"sources,omitempty"`
+}
+
 type TreeResponse struct {
 	Meta          map[string]string `json:"meta"`
 	People        []Person          `json:"people"`
 	Relationships []Relationship    `json:"relationships"`
+	Events        []LifeEvent       `json:"events"`
 	GeneratedAt   string            `json:"generated_at"`
 }
 
@@ -191,6 +219,7 @@ func (s *Server) handleTree(w http.ResponseWriter, r *http.Request) {
 		Meta:          map[string]string{},
 		People:        []Person{},
 		Relationships: []Relationship{},
+		Events:        []LifeEvent{},
 		GeneratedAt:   time.Now().UTC().Format(time.RFC3339),
 	}
 
@@ -206,7 +235,8 @@ func (s *Server) handleTree(w http.ResponseWriter, r *http.Request) {
 	}
 
 	pRows, err := db.Query(`SELECT id, name, COALESCE(given_name,''), COALESCE(middle_name,''), COALESCE(family_name,''),
-		birth_year, COALESCE(birth_place,''), death_year, COALESCE(death_place,''),
+		COALESCE(maiden_name,''), COALESCE(nickname,''), COALESCE(suffix,''),
+		birth_year, COALESCE(birth_date,''), COALESCE(birth_place,''), death_year, COALESCE(death_date,''), COALESCE(death_place,''),
 		COALESCE(gender,''), generation, COALESCE(bio,''), COALESCE(living,0)
 		FROM people ORDER BY generation ASC, birth_year ASC, name ASC`)
 	if err != nil {
@@ -218,9 +248,8 @@ func (s *Server) handleTree(w http.ResponseWriter, r *http.Request) {
 		var p Person
 		var birthYear, deathYear, generation sql.NullInt64
 		var livingInt int
-		if err := pRows.Scan(&p.ID, &p.Name, &p.GivenName, &p.MiddleName, &p.FamilyName,
-			&birthYear, &p.BirthPlace, &deathYear, &p.DeathPlace,
-			&p.Gender, &generation, &p.Bio, &livingInt); err != nil {
+		if err := pRows.Scan(&p.ID, &p.Name, &p.GivenName, &p.MiddleName, &p.FamilyName, &p.MaidenName, &p.Nickname, &p.Suffix,
+			&birthYear, &p.BirthDate, &p.BirthPlace, &deathYear, &p.DeathDate, &p.DeathPlace, &p.Gender, &generation, &p.Bio, &livingInt); err != nil {
 			httpError(w, http.StatusInternalServerError, "scan person: "+err.Error())
 			return
 		}
@@ -236,13 +265,32 @@ func (s *Server) handleTree(w http.ResponseWriter, r *http.Request) {
 			v := int(generation.Int64)
 			p.Generation = &v
 		}
-		p.Living = livingInt == 1
-		p.Sources = loadSources(db, p.ID)
+		p.Living = livingInt != 0
+		p.Sources = []Source{}
 		resp.People = append(resp.People, p)
 	}
 	if err := pRows.Err(); err != nil {
 		httpError(w, http.StatusInternalServerError, "iterate people: "+err.Error())
 		return
+	}
+
+	// Attach sources
+	srcRows, err := db.Query(`SELECT person_id, citation, COALESCE(url,''), COALESCE(accessed_at,'') FROM sources ORDER BY id`)
+	if err == nil {
+		defer srcRows.Close()
+		srcMap := map[string][]Source{}
+		for srcRows.Next() {
+			var pid string
+			var srec Source
+			if err := srcRows.Scan(&pid, &srec.Citation, &srec.URL, &srec.AccessedAt); err == nil {
+				srcMap[pid] = append(srcMap[pid], srec)
+			}
+		}
+		for i := range resp.People {
+			if ss, ok := srcMap[resp.People[i].ID]; ok {
+				resp.People[i].Sources = ss
+			}
+		}
 	}
 
 	rRows, err := db.Query(`SELECT id, parent_id, child_id, relation_type, COALESCE(source,'') FROM relationships ORDER BY relation_type, parent_id, child_id`)
@@ -260,23 +308,13 @@ func (s *Server) handleTree(w http.ResponseWriter, r *http.Request) {
 		resp.Relationships = append(resp.Relationships, rel)
 	}
 
-	writeJSON(w, http.StatusOK, resp)
-}
+	resp.Events = loadEvents(db)
 
-func loadSources(db *sql.DB, personID string) []Source {
-	rows, err := db.Query(`SELECT citation, COALESCE(url,''), COALESCE(accessed_at,'') FROM sources WHERE person_id=? ORDER BY id`, personID)
-	if err != nil {
-		return nil
-	}
-	defer rows.Close()
-	var out []Source
-	for rows.Next() {
-		var src Source
-		if err := rows.Scan(&src.Citation, &src.URL, &src.AccessedAt); err == nil {
-			out = append(out, src)
-		}
-	}
-	return out
+	w.Header().Set("Content-Type", "application/json")
+	w.Header().Set("Cache-Control", "no-store")
+	enc := json.NewEncoder(w)
+	enc.SetIndent("", "  ")
+	_ = enc.Encode(resp)
 }
 
 func (s *Server) handlePerson(w http.ResponseWriter, r *http.Request) {
@@ -285,8 +323,9 @@ func (s *Server) handlePerson(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	id := strings.TrimPrefix(r.URL.Path, "/api/person/")
-	if id == "" || strings.Contains(id, "/") {
-		httpError(w, http.StatusBadRequest, "invalid id")
+	id = strings.TrimSpace(id)
+	if id == "" {
+		httpError(w, http.StatusBadRequest, "missing person id")
 		return
 	}
 	db, err := s.openDB()
@@ -295,20 +334,22 @@ func (s *Server) handlePerson(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	defer db.Close()
+
 	var p Person
 	var birthYear, deathYear, generation sql.NullInt64
 	var livingInt int
 	err = db.QueryRow(`SELECT id, name, COALESCE(given_name,''), COALESCE(middle_name,''), COALESCE(family_name,''),
-		birth_year, COALESCE(birth_place,''), death_year, COALESCE(death_place,''),
+		COALESCE(maiden_name,''), COALESCE(nickname,''), COALESCE(suffix,''),
+		birth_year, COALESCE(birth_date,''), COALESCE(birth_place,''), death_year, COALESCE(death_date,''), COALESCE(death_place,''),
 		COALESCE(gender,''), generation, COALESCE(bio,''), COALESCE(living,0)
-		FROM people WHERE id=?`, id).Scan(&p.ID, &p.Name, &p.GivenName, &p.MiddleName, &p.FamilyName,
-		&birthYear, &p.BirthPlace, &deathYear, &p.DeathPlace, &p.Gender, &generation, &p.Bio, &livingInt)
+		FROM people WHERE id = ?`, id).Scan(&p.ID, &p.Name, &p.GivenName, &p.MiddleName, &p.FamilyName, &p.MaidenName, &p.Nickname, &p.Suffix,
+		&birthYear, &p.BirthDate, &p.BirthPlace, &deathYear, &p.DeathDate, &p.DeathPlace, &p.Gender, &generation, &p.Bio, &livingInt)
 	if err == sql.ErrNoRows {
-		httpError(w, http.StatusNotFound, "not found")
+		httpError(w, http.StatusNotFound, "person not found")
 		return
 	}
 	if err != nil {
-		httpError(w, http.StatusInternalServerError, "query error")
+		httpError(w, http.StatusInternalServerError, "query person: "+err.Error())
 		return
 	}
 	if birthYear.Valid {
@@ -323,45 +364,145 @@ func (s *Server) handlePerson(w http.ResponseWriter, r *http.Request) {
 		v := int(generation.Int64)
 		p.Generation = &v
 	}
-	p.Living = livingInt == 1
-	p.Sources = loadSources(db, p.ID)
-	writeJSON(w, http.StatusOK, p)
+	p.Living = livingInt != 0
+	p.Sources = []Source{}
+	srcRows, err := db.Query(`SELECT citation, COALESCE(url,''), COALESCE(accessed_at,'') FROM sources WHERE person_id = ? ORDER BY id`, id)
+	if err == nil {
+		defer srcRows.Close()
+		for srcRows.Next() {
+			var srec Source
+			if err := srcRows.Scan(&srec.Citation, &srec.URL, &srec.AccessedAt); err == nil {
+				p.Sources = append(p.Sources, srec)
+			}
+		}
+	}
+
+	// include events for this person
+	events := loadEventsForPerson(db, id)
+
+	w.Header().Set("Content-Type", "application/json")
+	w.Header().Set("Cache-Control", "no-store")
+	_ = json.NewEncoder(w).Encode(map[string]any{"person": p, "events": events})
+}
+
+func loadEvents(db *sql.DB) []LifeEvent {
+	rows, err := db.Query(`SELECT id, COALESCE(person_id,''), type, COALESCE(label,''), COALESCE(date,''), COALESCE(date_start,''), COALESCE(date_end,''), COALESCE(precision,''), COALESCE(place,''), COALESCE(notes,''), COALESCE(sort_date,'')
+		FROM life_events ORDER BY COALESCE(sort_date,date,date_start,'9999-99-99'), id`)
+	if err != nil {
+		return []LifeEvent{}
+	}
+	defer rows.Close()
+	out := []LifeEvent{}
+	index := map[string]int{}
+	for rows.Next() {
+		var e LifeEvent
+		if err := rows.Scan(&e.ID, &e.PersonID, &e.Type, &e.Label, &e.Date, &e.DateStart, &e.DateEnd, &e.Precision, &e.Place, &e.Notes, &e.SortDate); err != nil {
+			continue
+		}
+		e.PersonIDs = []string{}
+		e.Relative = []EventRelative{}
+		e.Sources = []Source{}
+		index[e.ID] = len(out)
+		out = append(out, e)
+	}
+	attachEventDetails(db, out, index)
+	return out
+}
+
+func loadEventsForPerson(db *sql.DB, personID string) []LifeEvent {
+	rows, err := db.Query(`SELECT DISTINCT e.id, COALESCE(e.person_id,''), e.type, COALESCE(e.label,''), COALESCE(e.date,''), COALESCE(e.date_start,''), COALESCE(e.date_end,''), COALESCE(e.precision,''), COALESCE(e.place,''), COALESCE(e.notes,''), COALESCE(e.sort_date,'')
+		FROM life_events e
+		LEFT JOIN event_participants ep ON ep.event_id = e.id
+		WHERE e.person_id = ? OR ep.person_id = ?
+		ORDER BY COALESCE(e.sort_date,e.date,e.date_start,'9999-99-99'), e.id`, personID, personID)
+	if err != nil {
+		return []LifeEvent{}
+	}
+	defer rows.Close()
+	out := []LifeEvent{}
+	index := map[string]int{}
+	for rows.Next() {
+		var e LifeEvent
+		if err := rows.Scan(&e.ID, &e.PersonID, &e.Type, &e.Label, &e.Date, &e.DateStart, &e.DateEnd, &e.Precision, &e.Place, &e.Notes, &e.SortDate); err != nil {
+			continue
+		}
+		e.PersonIDs = []string{}
+		e.Relative = []EventRelative{}
+		e.Sources = []Source{}
+		index[e.ID] = len(out)
+		out = append(out, e)
+	}
+	attachEventDetails(db, out, index)
+	return out
+}
+
+func attachEventDetails(db *sql.DB, events []LifeEvent, index map[string]int) {
+	if len(events) == 0 {
+		return
+	}
+	pRows, err := db.Query(`SELECT event_id, person_id FROM event_participants ORDER BY event_id, person_id`)
+	if err == nil {
+		defer pRows.Close()
+		for pRows.Next() {
+			var eid, pid string
+			if err := pRows.Scan(&eid, &pid); err == nil {
+				if i, ok := index[eid]; ok {
+					events[i].PersonIDs = append(events[i].PersonIDs, pid)
+				}
+			}
+		}
+	}
+	rRows, err := db.Query(`SELECT event_id, COALESCE(relation,''), COALESCE(event_ref,''), COALESCE(notes,'') FROM event_relatives ORDER BY id`)
+	if err == nil {
+		defer rRows.Close()
+		for rRows.Next() {
+			var eid string
+			var rel EventRelative
+			if err := rRows.Scan(&eid, &rel.Relation, &rel.EventRef, &rel.Notes); err == nil {
+				if i, ok := index[eid]; ok {
+					events[i].Relative = append(events[i].Relative, rel)
+				}
+			}
+		}
+	}
+	sRows, err := db.Query(`SELECT event_id, citation, COALESCE(url,'') FROM event_sources ORDER BY id`)
+	if err == nil {
+		defer sRows.Close()
+		for sRows.Next() {
+			var eid string
+			var s Source
+			if err := sRows.Scan(&eid, &s.Citation, &s.URL); err == nil {
+				if i, ok := index[eid]; ok {
+					events[i].Sources = append(events[i].Sources, s)
+				}
+			}
+		}
+	}
+}
+
+func httpError(w http.ResponseWriter, code int, msg string) {
+	w.Header().Set("Content-Type", "application/json")
+	w.WriteHeader(code)
+	_ = json.NewEncoder(w).Encode(map[string]string{"error": msg})
 }
 
 func spaHandler(webDir string) http.Handler {
 	fileServer := http.FileServer(http.Dir(webDir))
-	indexPath := filepath.Join(webDir, "index.html")
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		p := filepath.Clean(r.URL.Path)
-		if p == "." || p == "/" {
-			http.ServeFile(w, r, indexPath)
+		// Clean path
+		p := r.URL.Path
+		if p == "" || p == "/" {
+			http.ServeFile(w, r, webDir+"/index.html")
 			return
 		}
-		full := filepath.Join(webDir, filepath.Clean("/"+p))
-		rel, err := filepath.Rel(webDir, full)
-		if err != nil || strings.HasPrefix(rel, "..") {
-			http.Error(w, "bad request", http.StatusBadRequest)
-			return
-		}
-		info, err := os.Stat(full)
-		if err == nil && !info.IsDir() {
+		// Try static file
+		clean := strings.TrimPrefix(p, "/")
+		full := webDir + "/" + clean
+		if fi, err := os.Stat(full); err == nil && !fi.IsDir() {
 			fileServer.ServeHTTP(w, r)
 			return
 		}
-		http.ServeFile(w, r, indexPath)
+		// SPA fallback
+		http.ServeFile(w, r, webDir+"/index.html")
 	})
-}
-
-func httpError(w http.ResponseWriter, status int, msg string) {
-	w.Header().Set("Content-Type", "application/json")
-	w.WriteHeader(status)
-	_ = json.NewEncoder(w).Encode(map[string]string{"error": msg})
-}
-
-func writeJSON(w http.ResponseWriter, status int, v any) {
-	w.Header().Set("Content-Type", "application/json")
-	w.WriteHeader(status)
-	enc := json.NewEncoder(w)
-	enc.SetIndent("", "  ")
-	_ = enc.Encode(v)
 }

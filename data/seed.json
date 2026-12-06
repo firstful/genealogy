@@ -4,7 +4,8 @@
         "root_person_id": "reed-sutliff-1996",
         "notes": "Seed compiled from public records indexes, obituaries, Find a Grave, and family-provided information. Birth years approximate where noted; living persons minimal. Some relationships inferred/uncertain and marked (e.g., Martha Colegrove placement, Bragg sibling parentage). Sutliff/Sutcliffe surname: Yorkshire, England origin ('south of the cliff/hill'). Reed reports Sutliff line traceable to 1300s England; specific ancestor chain not yet documented/verified in seed.",
         "surname_origin_sources": "https://en.wikipedia.org/wiki/Sutcliffe ; https://www.surnamedb.com/Surname/Sutcliffe",
-        "updated_at": "2026-12-06"
+        "updated_at": "2026-12-06",
+        "schema_notes": "life_events supports exact dates (date+precision=day/month/year), ranges (date_start/date_end, precision=range), approximate/unknown, and relative constraints (relative[].relation before/after/on_or_before/on_or_after/circa/during/same_as referencing event_ref)."
     },
     "people": [
         {
@@ -60,7 +61,7 @@
             "birth_place": "Ohio, USA",
             "gender": "M",
             "generation": 1,
-            "bio": "Father of Reed Sutliff. Westerville/Galena, Ohio area.",
+            "bio": "Father of Reed Sutliff (Sutliff/paternal line). Son of Clifford Stanley Sutliff Jr. and Frances Lonnelle \"Nell\" (Johnson) Sutliff. Westerville/Galena, Ohio area.",
             "living": true,
             "sources": [
                 {
@@ -82,7 +83,7 @@
             "birth_place": "Ohio, USA",
             "gender": "F",
             "generation": 1,
-            "bio": "Mother of Reed Sutliff. Galena, Ohio area.",
+            "bio": "Mother of Reed Sutliff (Conroy/maternal line). Daughter of James Conroy and Virginia Conroy. Galena, Ohio area.",
             "living": true,
             "sources": [
                 {
@@ -119,7 +120,7 @@
         },
         {
             "id": "clifford-stanley-sutliff",
-            "name": "Clifford Sutliff, Jr.",
+            "name": "Clifford Stanley Sutliff, Jr.",
             "given_name": "Clifford",
             "middle_name": "Stanley",
             "family_name": "Sutliff",
@@ -144,7 +145,7 @@
             "suffix": "Jr."
         },
         {
-            "id": "francis-lonnelle-sutliff",
+            "id": "frances-lonnelle-sutliff",
             "name": "Frances Lonnelle \"Nell\" Sutliff",
             "given_name": "Frances",
             "middle_name": "Lonnelle",
@@ -153,7 +154,7 @@
             "birth_place": "Meadville, Pennsylvania, USA",
             "gender": "F",
             "generation": 2,
-            "bio": "Paternal grandmother of Reed Sutliff (mother of Alec David Sutliff). Born in Meadville, PA; Meadville HS (1954); Keystone Junior College (Medical Secretary). Medical Secretary at Suburban General Hospital; co-owner of Strawberry Patch (Bellevue). Member of St. Stephen’s Church, Sewickley. Married Clifford Sutliff Jr. on 1957-05-08.",
+            "bio": "Paternal grandmother of Reed Sutliff (mother of Alec David Sutliff). Born in Meadville, PA; Meadville HS (1954); Keystone Junior College (Medical Secretary). Medical Secretary at Suburban General Hospital; co-owner of Strawberry Patch (Bellevue). Member of St. Stephen’s Church, Sewickley. Married Clifford Stanley Sutliff Jr. on 1957-05-08.",
             "living": false,
             "sources": [
                 {
@@ -240,7 +241,7 @@
             "birth_place": "Ohio, USA",
             "gender": "F",
             "generation": 1,
-            "bio": "Mother of Emilee Mae (Jackson) Sutliff. Daughter of James Alva Bragg and Joyce Bragg (per James Bragg obituary). Married to Thomas Lane Jackson; lived in Columbus, OH area.",
+            "bio": "Mother of Emilee Mae (Jackson) Sutliff. Daughter of James Alva Bragg and Martha Colegrove (biological); step-daughter of Joyce Bragg. Married to Thomas Lane Jackson; Columbus, OH area.",
             "living": true,
             "sources": [
                 {
@@ -262,8 +263,8 @@
             "birth_year": null,
             "birth_place": null,
             "gender": "F",
-            "generation": 3,
-            "bio": "Family-provided as Emilee Mae (Jackson) Sutliff's maternal grandmother. Exact placement unconfirmed: obituary evidence identifies Joyce Bragg as mother of Tawnya Jackson (Emilee's maternal grandmother). Martha Colegrove may be Joyce Bragg's mother or another maternal-line relative; needs confirmation.",
+            "generation": 2,
+            "bio": "Biological mother of Tawnya (Bragg) Jackson; maternal grandmother of Emilee Mae (Jackson) Sutliff.",
             "living": null,
             "sources": [
                 {
@@ -304,7 +305,7 @@
             "birth_place": null,
             "gender": "F",
             "generation": 2,
-            "bio": "Maternal grandmother of Emilee Mae (Jackson) Sutliff (mother of Tawnya Jackson). Wife of James Alva Bragg; of Clinton, TN (2016).",
+            "bio": "Step-mother of Tawnya (Bragg) Jackson. Wife of James Alva Bragg; of Clinton, TN (2016).",
             "living": null,
             "sources": [
                 {
@@ -599,14 +600,14 @@
             "source": "Family-provided (Reed Sutliff)"
         },
         {
-            "parent_id": "francis-lonnelle-sutliff",
+            "parent_id": "frances-lonnelle-sutliff",
             "child_id": "alec-sutliff-1963",
             "relation_type": "parent",
             "source": "Family-provided (Reed Sutliff)"
         },
         {
             "parent_id": "clifford-stanley-sutliff",
-            "child_id": "francis-lonnelle-sutliff",
+            "child_id": "frances-lonnelle-sutliff",
             "relation_type": "spouse",
             "source": "Family-provided (Reed Sutliff)"
         },
@@ -660,12 +661,6 @@
         },
         {
             "parent_id": "james-alva-bragg-1951",
-            "child_id": "tawnya-jackson",
-            "relation_type": "parent",
-            "source": "James Alva Bragg obituary (Holley-Gamble, 2016)"
-        },
-        {
-            "parent_id": "joyce-bragg",
             "child_id": "tawnya-jackson",
             "relation_type": "parent",
             "source": "James Alva Bragg obituary (Holley-Gamble, 2016)"
@@ -744,13 +739,13 @@
         },
         {
             "parent_id": "clarence-johnson",
-            "child_id": "francis-lonnelle-sutliff",
+            "child_id": "frances-lonnelle-sutliff",
             "relation_type": "parent",
             "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
         },
         {
             "parent_id": "virginia-faulkner-johnson",
-            "child_id": "francis-lonnelle-sutliff",
+            "child_id": "frances-lonnelle-sutliff",
             "relation_type": "parent",
             "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
         },
@@ -815,7 +810,7 @@
             "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
         },
         {
-            "parent_id": "francis-lonnelle-sutliff",
+            "parent_id": "frances-lonnelle-sutliff",
             "child_id": "eric-sutliff",
             "relation_type": "parent",
             "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
@@ -827,7 +822,7 @@
             "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
         },
         {
-            "parent_id": "francis-lonnelle-sutliff",
+            "parent_id": "frances-lonnelle-sutliff",
             "child_id": "katherine-wilson",
             "relation_type": "parent",
             "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
@@ -837,6 +832,203 @@
             "child_id": "john-wilson",
             "relation_type": "spouse",
             "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
+        },
+        {
+            "parent_id": "joyce-bragg",
+            "child_id": "tawnya-jackson",
+            "relation_type": "step_parent",
+            "source": "Family-provided (Reed Sutliff): Joyce Bragg is step-mother of Tawnya Jackson"
+        }
+    ],
+    "events": [
+        {
+            "id": "evt-reed-birth",
+            "person_id": "reed-sutliff-1996",
+            "type": "birth",
+            "label": "Birth of Reed Conroy Sutliff",
+            "date": "1996",
+            "precision": "year",
+            "place": "Pickerington, Ohio, USA",
+            "notes": "Exact day/month not recorded in seed; year from public record index.",
+            "sources": [
+                {
+                    "citation": "Public records index (FastPeopleSearch), accessed 2026-12-06",
+                    "url": "https://www.fastpeoplesearch.com/name/reed-sutliff_pickerington-oh"
+                }
+            ]
+        },
+        {
+            "id": "evt-alec-peggy-marriage",
+            "person_ids": [
+                "alec-sutliff-1963",
+                "peggy-sutliff-1963"
+            ],
+            "type": "marriage",
+            "label": "Marriage of Alec David Sutliff and Peggy S. Sutliff",
+            "precision": "before",
+            "relative": [
+                {
+                    "relation": "before",
+                    "event_ref": "evt-reed-birth",
+                    "notes": "Marriage occurred before birth of Reed (1996). Exact date unknown."
+                }
+            ],
+            "notes": "Exact date unknown; known to precede Reed's birth.",
+            "sources": [
+                {
+                    "citation": "Family-provided context / public records index (shared household)",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-frances-birth",
+            "person_id": "frances-lonnelle-sutliff",
+            "type": "birth",
+            "label": "Birth of Frances Lonnelle \"Nell\" (Johnson) Sutliff",
+            "date": "1936-07-23",
+            "precision": "day",
+            "place": "Meadville, Pennsylvania, USA",
+            "sources": [
+                {
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-frances-death",
+            "person_id": "frances-lonnelle-sutliff",
+            "type": "death",
+            "label": "Death of Frances Lonnelle \"Nell\" (Johnson) Sutliff",
+            "date": "2025-03-30",
+            "precision": "day",
+            "place": "Sewickley, Pennsylvania, USA (Masonic Village at Sewickley)",
+            "sources": [
+                {
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-clifford-frances-marriage",
+            "person_ids": [
+                "clifford-stanley-sutliff",
+                "frances-lonnelle-sutliff"
+            ],
+            "type": "marriage",
+            "label": "Marriage of Clifford Stanley Sutliff Jr. and Frances Lonnelle (Johnson) Sutliff",
+            "date": "1957-05-08",
+            "precision": "day",
+            "sources": [
+                {
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-james-bragg-birth",
+            "person_id": "james-alva-bragg-1951",
+            "type": "birth",
+            "label": "Birth of James Alva Bragg",
+            "date": "1951-08-22",
+            "precision": "day",
+            "place": "Knoxville, Tennessee, USA",
+            "sources": [
+                {
+                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016)",
+                    "url": "https://www.holleygamble.com/obituaries/james-bragg"
+                }
+            ]
+        },
+        {
+            "id": "evt-james-bragg-death",
+            "person_id": "james-alva-bragg-1951",
+            "type": "death",
+            "label": "Death of James Alva Bragg",
+            "date": "2016-09-27",
+            "precision": "day",
+            "place": "Clinton, Tennessee, USA",
+            "sources": [
+                {
+                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016)",
+                    "url": "https://www.holleygamble.com/obituaries/james-bragg"
+                }
+            ]
+        },
+        {
+            "id": "evt-frances-grad-hs",
+            "person_id": "frances-lonnelle-sutliff",
+            "type": "education",
+            "label": "Graduated Meadville High School",
+            "date": "1954",
+            "precision": "year",
+            "place": "Meadville, Pennsylvania, USA",
+            "sources": [
+                {
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-reed-emilee-marriage",
+            "person_ids": [
+                "reed-sutliff-1996",
+                "emilee-jackson-sutliff"
+            ],
+            "type": "marriage",
+            "label": "Marriage of Reed Conroy Sutliff and Emilee Mae (Jackson) Sutliff",
+            "precision": "unknown",
+            "notes": "Marriage recorded by family; date not provided.",
+            "sources": [
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-tawnya-birth-approx",
+            "person_id": "tawnya-jackson",
+            "type": "birth",
+            "label": "Birth of Tawnya (Bragg) Jackson",
+            "date_start": "1965",
+            "date_end": "1985",
+            "precision": "range",
+            "notes": "Approximate range placeholder (not confirmed). Replace with exact date when known.",
+            "sources": [
+                {
+                    "citation": "Placeholder range — needs confirmation",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-martha-colegrove-motherhood",
+            "person_ids": [
+                "martha-colegrove",
+                "tawnya-jackson"
+            ],
+            "type": "parent_child",
+            "label": "Martha Colegrove biological mother of Tawnya Jackson",
+            "precision": "after",
+            "relative": [
+                {
+                    "relation": "after",
+                    "event_ref": "evt-james-bragg-birth",
+                    "notes": "Occurred after James Bragg's birth (1951); exact Tawnya birth date unknown."
+                }
+            ],
+            "notes": "Relationship confirmed by family; event date unknown.",
+            "sources": [
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
+                    "url": null
+                }
+            ]
         }
     ]
 }
