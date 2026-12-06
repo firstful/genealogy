@@ -2,7 +2,8 @@
     "meta": {
         "project": "Sutliff Family Genealogy",
         "root_person_id": "reed-sutliff-1996",
-        "notes": "Seed data compiled from publicly available records indexes and family-provided information. Birth years are approximate where noted. Living persons shown with minimal details.",
+        "notes": "Seed compiled from public records indexes, obituaries, Find a Grave, and family-provided information. Birth years approximate where noted; living persons minimal. Some relationships inferred/uncertain and marked (e.g., Martha Colegrove placement, Bragg sibling parentage). Sutliff/Sutcliffe surname: Yorkshire, England origin ('south of the cliff/hill'). Reed reports Sutliff line traceable to 1300s England; specific ancestor chain not yet documented/verified in seed.",
+        "surname_origin_sources": "https://en.wikipedia.org/wiki/Sutcliffe ; https://www.surnamedb.com/Surname/Sutcliffe",
         "updated_at": "2026-12-06"
     },
     "people": [
@@ -103,11 +104,11 @@
             "birth_place": "Ohio, USA",
             "gender": "F",
             "generation": 0,
-            "bio": "Sibling of Reed Sutliff (listed as relative in public records).",
+            "bio": "Relative of Reed Sutliff (listed in public records). Relationship (sibling/other) unconfirmed.",
             "living": true,
             "sources": [
                 {
-                    "citation": "Public records index (FastPeopleSearch), accessed 2026-12-06",
+                    "citation": "Public records index (FastPeopleSearch), accessed 2026-12-06 — listed as relative; relationship unconfirmed",
                     "url": "https://www.fastpeoplesearch.com/name/jill-sutliff_oh"
                 }
             ]
@@ -122,14 +123,20 @@
             "birth_place": null,
             "gender": "M",
             "generation": 2,
-            "bio": "Paternal grandfather of Reed Sutliff (father of Alec David Sutliff).",
+            "bio": "Paternal grandfather of Reed Sutliff (father of Alec David Sutliff). (A PA Find a Grave record exists for a different/possible same-name Clifford Stanley Sutliff 1911-1990; not confirmed as this person.)",
             "living": null,
             "sources": [
                 {
                     "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
                     "url": null
+                },
+                {
+                    "citation": "Possible name match (UNCONFIRMED): Find a Grave memorial Clifford Stanley Sutliff (1911-1990), Meadville PA",
+                    "url": "https://www.findagrave.com/memorial/237259348/clifford-stanley-sutliff"
                 }
-            ]
+            ],
+            "death_year": null,
+            "death_place": null
         },
         {
             "id": "francis-lonnelle-sutliff",
@@ -196,12 +203,16 @@
             "birth_place": null,
             "gender": "M",
             "generation": 1,
-            "bio": "Father of Emilee Mae (Jackson) Sutliff.",
+            "bio": "Father of Emilee Mae (Jackson) Sutliff. Husband of Tawnya (Bragg) Jackson; Columbus, OH area.",
             "living": null,
             "sources": [
                 {
                     "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
                     "url": null
+                },
+                {
+                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016) — lists son-in-law Tom Jackson",
+                    "url": "https://www.holleygamble.com/obituaries/james-bragg"
                 }
             ]
         },
@@ -211,17 +222,22 @@
             "given_name": "Tawnya",
             "family_name": "Jackson",
             "birth_year": null,
-            "birth_place": null,
+            "birth_place": "Ohio, USA",
             "gender": "F",
             "generation": 1,
-            "bio": "Mother of Emilee Mae (Jackson) Sutliff (maiden name may be Lee; unconfirmed).",
-            "living": null,
+            "bio": "Mother of Emilee Mae (Jackson) Sutliff. Daughter of James Alva Bragg and Joyce Bragg (per James Bragg obituary). Married to Thomas Lane Jackson; lived in Columbus, OH area.",
+            "living": true,
             "sources": [
                 {
                     "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
                     "url": null
+                },
+                {
+                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016) — lists daughter Tawnya Jackson & husband Tom of Columbus, OH",
+                    "url": "https://www.holleygamble.com/obituaries/james-bragg"
                 }
-            ]
+            ],
+            "maiden_name": "Bragg"
         },
         {
             "id": "martha-colegrove",
@@ -231,13 +247,153 @@
             "birth_year": null,
             "birth_place": null,
             "gender": "F",
-            "generation": 2,
-            "bio": "Maternal grandmother of Emilee Mae (Jackson) Sutliff.",
+            "generation": 3,
+            "bio": "Family-provided as Emilee Mae (Jackson) Sutliff's maternal grandmother. Exact placement unconfirmed: obituary evidence identifies Joyce Bragg as mother of Tawnya Jackson (Emilee's maternal grandmother). Martha Colegrove may be Joyce Bragg's mother or another maternal-line relative; needs confirmation.",
             "living": null,
             "sources": [
                 {
                     "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
                     "url": null
+                }
+            ]
+        },
+        {
+            "id": "james-alva-bragg-1951",
+            "name": "James Alva Bragg",
+            "given_name": "James",
+            "middle_name": "Alva",
+            "family_name": "Bragg",
+            "birth_year": 1951,
+            "birth_date": "1951-08-22",
+            "death_year": 2016,
+            "death_date": "2016-09-27",
+            "birth_place": "Knoxville, Tennessee, USA",
+            "death_place": "Clinton, Tennessee, USA",
+            "gender": "M",
+            "generation": 2,
+            "bio": "Maternal grandfather of Emilee Mae (Jackson) Sutliff (father of Tawnya Jackson). US Air Force veteran. Of Clinton, TN.",
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, Sep 27, 2016)",
+                    "url": "https://www.holleygamble.com/obituaries/james-bragg"
+                }
+            ]
+        },
+        {
+            "id": "joyce-bragg",
+            "name": "Joyce Bragg",
+            "given_name": "Joyce",
+            "family_name": "Bragg",
+            "birth_year": null,
+            "birth_place": null,
+            "gender": "F",
+            "generation": 2,
+            "bio": "Maternal grandmother of Emilee Mae (Jackson) Sutliff (mother of Tawnya Jackson). Wife of James Alva Bragg; of Clinton, TN (2016).",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016) — survived by wife Joyce Bragg",
+                    "url": "https://www.holleygamble.com/obituaries/james-bragg"
+                }
+            ]
+        },
+        {
+            "id": "daniel-bragg",
+            "name": "Daniel Bragg",
+            "given_name": "Daniel",
+            "family_name": "Bragg",
+            "birth_year": null,
+            "gender": "M",
+            "generation": 3,
+            "bio": "Father of James Alva Bragg. Predeceased James (d. before 2016).",
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016) — preceded in death by father Daniel Bragg",
+                    "url": "https://www.holleygamble.com/obituaries/james-bragg"
+                }
+            ]
+        },
+        {
+            "id": "lucinda-brooks",
+            "name": "Lucinda Brooks",
+            "given_name": "Lucinda",
+            "family_name": "Brooks",
+            "birth_year": null,
+            "birth_place": null,
+            "gender": "F",
+            "generation": 3,
+            "bio": "Mother of James Alva Bragg. Of Zanesfield, OH (2016).",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016) — survived by mother Lucinda Brooks of Zanesfield, OH",
+                    "url": "https://www.holleygamble.com/obituaries/james-bragg"
+                }
+            ]
+        },
+        {
+            "id": "ronald-bragg",
+            "name": "Ronald Bragg",
+            "given_name": "Ronald",
+            "family_name": "Bragg",
+            "gender": "M",
+            "generation": 2,
+            "bio": "Brother of James Alva Bragg. Of Dublin, OH (2016).",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016)",
+                    "url": "https://www.holleygamble.com/obituaries/james-bragg"
+                }
+            ]
+        },
+        {
+            "id": "patricia-bragg",
+            "name": "Patricia Bragg",
+            "given_name": "Patricia",
+            "family_name": "Bragg",
+            "gender": "F",
+            "generation": 2,
+            "bio": "Sister of James Alva Bragg. Of Ohio (2016).",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016)",
+                    "url": "https://www.holleygamble.com/obituaries/james-bragg"
+                }
+            ]
+        },
+        {
+            "id": "jason-bragg",
+            "name": "Jason Bragg",
+            "given_name": "Jason",
+            "family_name": "Bragg",
+            "gender": "M",
+            "generation": 1,
+            "bio": "Son of James Alva Bragg and Joyce Bragg; brother of Tawnya Jackson. Of Knoxville, TN (2016).",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016)",
+                    "url": "https://www.holleygamble.com/obituaries/james-bragg"
+                }
+            ]
+        },
+        {
+            "id": "tina-bragg",
+            "name": "Tina Bragg",
+            "given_name": "Tina",
+            "family_name": "Bragg",
+            "gender": "F",
+            "generation": 1,
+            "bio": "Daughter of James Alva Bragg and Joyce Bragg; sister of Tawnya Jackson. Of Lakeview, OH (2016).",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016)",
+                    "url": "https://www.holleygamble.com/obituaries/james-bragg"
                 }
             ]
         }
@@ -338,6 +494,90 @@
             "child_id": "tawnya-jackson",
             "relation_type": "parent",
             "source": "Family-provided (Reed Sutliff)"
+        },
+        {
+            "parent_id": "james-alva-bragg-1951",
+            "child_id": "tawnya-jackson",
+            "relation_type": "parent",
+            "source": "James Alva Bragg obituary (Holley-Gamble, 2016)"
+        },
+        {
+            "parent_id": "joyce-bragg",
+            "child_id": "tawnya-jackson",
+            "relation_type": "parent",
+            "source": "James Alva Bragg obituary (Holley-Gamble, 2016)"
+        },
+        {
+            "parent_id": "james-alva-bragg-1951",
+            "child_id": "joyce-bragg",
+            "relation_type": "spouse",
+            "source": "James Alva Bragg obituary (Holley-Gamble, 2016)"
+        },
+        {
+            "parent_id": "james-alva-bragg-1951",
+            "child_id": "jason-bragg",
+            "relation_type": "parent",
+            "source": "James Alva Bragg obituary (Holley-Gamble, 2016)"
+        },
+        {
+            "parent_id": "joyce-bragg",
+            "child_id": "jason-bragg",
+            "relation_type": "parent",
+            "source": "James Alva Bragg obituary (Holley-Gamble, 2016)"
+        },
+        {
+            "parent_id": "james-alva-bragg-1951",
+            "child_id": "tina-bragg",
+            "relation_type": "parent",
+            "source": "James Alva Bragg obituary (Holley-Gamble, 2016)"
+        },
+        {
+            "parent_id": "joyce-bragg",
+            "child_id": "tina-bragg",
+            "relation_type": "parent",
+            "source": "James Alva Bragg obituary (Holley-Gamble, 2016)"
+        },
+        {
+            "parent_id": "daniel-bragg",
+            "child_id": "james-alva-bragg-1951",
+            "relation_type": "parent",
+            "source": "James Alva Bragg obituary (Holley-Gamble, 2016)"
+        },
+        {
+            "parent_id": "lucinda-brooks",
+            "child_id": "james-alva-bragg-1951",
+            "relation_type": "parent",
+            "source": "James Alva Bragg obituary (Holley-Gamble, 2016)"
+        },
+        {
+            "parent_id": "daniel-bragg",
+            "child_id": "lucinda-brooks",
+            "relation_type": "spouse",
+            "source": "Inferred (parents of James Alva Bragg); not explicitly stated"
+        },
+        {
+            "parent_id": "daniel-bragg",
+            "child_id": "ronald-bragg",
+            "relation_type": "parent",
+            "source": "Inferred (shared surname/family in obit); needs confirmation"
+        },
+        {
+            "parent_id": "lucinda-brooks",
+            "child_id": "ronald-bragg",
+            "relation_type": "parent",
+            "source": "Inferred (shared family in obit); needs confirmation"
+        },
+        {
+            "parent_id": "daniel-bragg",
+            "child_id": "patricia-bragg",
+            "relation_type": "parent",
+            "source": "Inferred (shared family in obit); needs confirmation"
+        },
+        {
+            "parent_id": "lucinda-brooks",
+            "child_id": "patricia-bragg",
+            "relation_type": "parent",
+            "source": "Inferred (shared family in obit); needs confirmation"
         }
     ]
 }
