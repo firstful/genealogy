@@ -104,18 +104,22 @@
             "birth_place": "Ohio, USA",
             "gender": "F",
             "generation": 0,
-            "bio": "Relative of Reed Sutliff (listed in public records). Relationship (sibling/other) unconfirmed.",
+            "bio": "Daughter of Alec David Sutliff and Peggy S. Sutliff; sister of Reed Sutliff. (Confirmed in Frances Sutliff obituary as grandchild.)",
             "living": true,
             "sources": [
                 {
-                    "citation": "Public records index (FastPeopleSearch), accessed 2026-12-06 — listed as relative; relationship unconfirmed",
+                    "citation": "Public records index (FastPeopleSearch), accessed 2026-12-06",
                     "url": "https://www.fastpeoplesearch.com/name/jill-sutliff_oh"
+                },
+                {
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
                 }
             ]
         },
         {
             "id": "clifford-stanley-sutliff",
-            "name": "Clifford Stanley Sutliff",
+            "name": "Clifford Sutliff, Jr.",
             "given_name": "Clifford",
             "middle_name": "Stanley",
             "family_name": "Sutliff",
@@ -123,7 +127,7 @@
             "birth_place": null,
             "gender": "M",
             "generation": 2,
-            "bio": "Paternal grandfather of Reed Sutliff (father of Alec David Sutliff). (A PA Find a Grave record exists for a different/possible same-name Clifford Stanley Sutliff 1911-1990; not confirmed as this person.)",
+            "bio": "Paternal grandfather of Reed Sutliff (father of Alec David Sutliff). Husband of Frances Lonnelle \"Nell\" (Johnson) Sutliff (m. 1957-05-08).",
             "living": null,
             "sources": [
                 {
@@ -131,31 +135,42 @@
                     "url": null
                 },
                 {
-                    "citation": "Possible name match (UNCONFIRMED): Find a Grave memorial Clifford Stanley Sutliff (1911-1990), Meadville PA",
-                    "url": "https://www.findagrave.com/memorial/237259348/clifford-stanley-sutliff"
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
                 }
             ],
             "death_year": null,
-            "death_place": null
+            "death_place": null,
+            "suffix": "Jr."
         },
         {
             "id": "francis-lonnelle-sutliff",
-            "name": "Francis Lonnelle Sutliff",
-            "given_name": "Francis",
+            "name": "Frances Lonnelle \"Nell\" Sutliff",
+            "given_name": "Frances",
             "middle_name": "Lonnelle",
             "family_name": "Sutliff",
-            "birth_year": null,
-            "birth_place": null,
+            "birth_year": 1936,
+            "birth_place": "Meadville, Pennsylvania, USA",
             "gender": "F",
             "generation": 2,
-            "bio": "Paternal grandmother of Reed Sutliff (mother of Alec David Sutliff).",
-            "living": null,
+            "bio": "Paternal grandmother of Reed Sutliff (mother of Alec David Sutliff). Born in Meadville, PA; Meadville HS (1954); Keystone Junior College (Medical Secretary). Medical Secretary at Suburban General Hospital; co-owner of Strawberry Patch (Bellevue). Member of St. Stephen’s Church, Sewickley. Married Clifford Sutliff Jr. on 1957-05-08.",
+            "living": false,
             "sources": [
                 {
                     "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
                     "url": null
+                },
+                {
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
                 }
-            ]
+            ],
+            "maiden_name": "Johnson",
+            "nickname": "Nell",
+            "birth_date": "1936-07-23",
+            "death_year": 2025,
+            "death_date": "2025-03-30",
+            "death_place": "Sewickley, Pennsylvania, USA"
         },
         {
             "id": "james-conroy",
@@ -396,6 +411,154 @@
                     "url": "https://www.holleygamble.com/obituaries/james-bragg"
                 }
             ]
+        },
+        {
+            "id": "clarence-johnson",
+            "name": "Clarence Johnson",
+            "given_name": "Clarence",
+            "family_name": "Johnson",
+            "gender": "M",
+            "generation": 3,
+            "bio": "Father of Frances Lonnelle \"Nell\" (Johnson) Sutliff. Of Meadville, PA.",
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
+                }
+            ]
+        },
+        {
+            "id": "virginia-faulkner-johnson",
+            "name": "Virginia Johnson",
+            "given_name": "Virginia",
+            "family_name": "Johnson",
+            "maiden_name": "Faulkner",
+            "gender": "F",
+            "generation": 3,
+            "bio": "Mother of Frances Lonnelle \"Nell\" (Johnson) Sutliff (née Faulkner). Of Meadville, PA.",
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
+                }
+            ]
+        },
+        {
+            "id": "barbee-johnson",
+            "name": "Barbee Johnson",
+            "given_name": "Barbee",
+            "family_name": "Johnson",
+            "gender": "F",
+            "generation": 2,
+            "bio": "Sibling of Frances Lonnelle \"Nell\" (Johnson) Sutliff.",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
+                }
+            ]
+        },
+        {
+            "id": "carolyn-ross",
+            "name": "Carolyn Ross",
+            "given_name": "Carolyn",
+            "family_name": "Ross",
+            "maiden_name": "Johnson",
+            "gender": "F",
+            "generation": 2,
+            "bio": "Sibling of Frances Lonnelle \"Nell\" (Johnson) Sutliff (deceased).",
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
+                }
+            ]
+        },
+        {
+            "id": "clarence-bo-johnson",
+            "name": "Clarence \"Bo\" Johnson",
+            "given_name": "Clarence",
+            "nickname": "Bo",
+            "family_name": "Johnson",
+            "gender": "M",
+            "generation": 2,
+            "bio": "Sibling of Frances Lonnelle \"Nell\" (Johnson) Sutliff (deceased).",
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
+                }
+            ]
+        },
+        {
+            "id": "david-johnson",
+            "name": "David Johnson",
+            "given_name": "David",
+            "family_name": "Johnson",
+            "gender": "M",
+            "generation": 2,
+            "bio": "Sibling of Frances Lonnelle \"Nell\" (Johnson) Sutliff (deceased).",
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
+                }
+            ]
+        },
+        {
+            "id": "eric-sutliff",
+            "name": "Eric Sutliff",
+            "given_name": "Eric",
+            "family_name": "Sutliff",
+            "gender": "M",
+            "generation": 1,
+            "bio": "Son of Clifford Sutliff Jr. and Frances (Johnson) Sutliff; brother of Alec David Sutliff; uncle of Reed.",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
+                }
+            ]
+        },
+        {
+            "id": "katherine-wilson",
+            "name": "Katherine Wilson",
+            "given_name": "Katherine",
+            "family_name": "Wilson",
+            "maiden_name": "Sutliff",
+            "gender": "F",
+            "generation": 1,
+            "bio": "Daughter of Clifford Sutliff Jr. and Frances (Johnson) Sutliff; sister of Alec David Sutliff; aunt of Reed. Married to John Wilson.",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
+                }
+            ]
+        },
+        {
+            "id": "john-wilson",
+            "name": "John Wilson",
+            "given_name": "John",
+            "family_name": "Wilson",
+            "gender": "M",
+            "generation": 1,
+            "bio": "Husband of Katherine (Sutliff) Wilson.",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
+                }
+            ]
         }
     ],
     "relationships": [
@@ -578,6 +741,102 @@
             "child_id": "patricia-bragg",
             "relation_type": "parent",
             "source": "Inferred (shared family in obit); needs confirmation"
+        },
+        {
+            "parent_id": "clarence-johnson",
+            "child_id": "francis-lonnelle-sutliff",
+            "relation_type": "parent",
+            "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
+        },
+        {
+            "parent_id": "virginia-faulkner-johnson",
+            "child_id": "francis-lonnelle-sutliff",
+            "relation_type": "parent",
+            "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
+        },
+        {
+            "parent_id": "clarence-johnson",
+            "child_id": "virginia-faulkner-johnson",
+            "relation_type": "spouse",
+            "source": "Inferred (parents of Frances Sutliff); not explicitly stated"
+        },
+        {
+            "parent_id": "clarence-johnson",
+            "child_id": "barbee-johnson",
+            "relation_type": "parent",
+            "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
+        },
+        {
+            "parent_id": "virginia-faulkner-johnson",
+            "child_id": "barbee-johnson",
+            "relation_type": "parent",
+            "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
+        },
+        {
+            "parent_id": "clarence-johnson",
+            "child_id": "carolyn-ross",
+            "relation_type": "parent",
+            "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
+        },
+        {
+            "parent_id": "virginia-faulkner-johnson",
+            "child_id": "carolyn-ross",
+            "relation_type": "parent",
+            "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
+        },
+        {
+            "parent_id": "clarence-johnson",
+            "child_id": "clarence-bo-johnson",
+            "relation_type": "parent",
+            "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
+        },
+        {
+            "parent_id": "virginia-faulkner-johnson",
+            "child_id": "clarence-bo-johnson",
+            "relation_type": "parent",
+            "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
+        },
+        {
+            "parent_id": "clarence-johnson",
+            "child_id": "david-johnson",
+            "relation_type": "parent",
+            "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
+        },
+        {
+            "parent_id": "virginia-faulkner-johnson",
+            "child_id": "david-johnson",
+            "relation_type": "parent",
+            "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
+        },
+        {
+            "parent_id": "clifford-stanley-sutliff",
+            "child_id": "eric-sutliff",
+            "relation_type": "parent",
+            "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
+        },
+        {
+            "parent_id": "francis-lonnelle-sutliff",
+            "child_id": "eric-sutliff",
+            "relation_type": "parent",
+            "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
+        },
+        {
+            "parent_id": "clifford-stanley-sutliff",
+            "child_id": "katherine-wilson",
+            "relation_type": "parent",
+            "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
+        },
+        {
+            "parent_id": "francis-lonnelle-sutliff",
+            "child_id": "katherine-wilson",
+            "relation_type": "parent",
+            "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
+        },
+        {
+            "parent_id": "katherine-wilson",
+            "child_id": "john-wilson",
+            "relation_type": "spouse",
+            "source": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)"
         }
     ]
 }
