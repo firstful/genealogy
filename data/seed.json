@@ -2,7 +2,7 @@
     "meta": {
         "project": "Sutliff Family Genealogy",
         "root_person_id": "reed-sutliff-1996",
-        "notes": "Seed data compiled from publicly available records indexes. Birth years are approximate (derived from reported ages). Living persons shown with minimal details.",
+        "notes": "Seed data compiled from publicly available records indexes and family-provided information. Birth years are approximate where noted. Living persons shown with minimal details.",
         "updated_at": "2026-12-06"
     },
     "people": [
@@ -22,6 +22,30 @@
                 {
                     "citation": "Public records index (FastPeopleSearch), accessed 2026-12-06",
                     "url": "https://www.fastpeoplesearch.com/name/reed-sutliff_pickerington-oh"
+                },
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "emilee-jackson-sutliff",
+            "name": "Emilee Mae Sutliff",
+            "given_name": "Emilee",
+            "middle_name": "Mae",
+            "family_name": "Sutliff",
+            "maiden_name": "Jackson",
+            "birth_year": null,
+            "birth_place": null,
+            "gender": "F",
+            "generation": 0,
+            "bio": "Wife of Reed Sutliff (maiden name: Emilee Mae Jackson).",
+            "living": true,
+            "sources": [
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
+                    "url": null
                 }
             ]
         },
@@ -41,6 +65,10 @@
                 {
                     "citation": "Public records index (FastPeopleSearch), accessed 2026-12-06",
                     "url": "https://www.fastpeoplesearch.com/name/alec-sutliff_westerville-oh"
+                },
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
+                    "url": null
                 }
             ]
         },
@@ -59,24 +87,10 @@
                 {
                     "citation": "Public records index (FastPeopleSearch), accessed 2026-12-06",
                     "url": "https://www.fastpeoplesearch.com/name/peggy-sutliff_galena-oh"
-                }
-            ]
-        },
-        {
-            "id": "emilee-sutliff-1997",
-            "name": "Emilee M. Sutliff",
-            "given_name": "Emilee",
-            "family_name": "Sutliff",
-            "birth_year": 1997,
-            "birth_place": "Ohio, USA",
-            "gender": "F",
-            "generation": 0,
-            "bio": "Sibling of Reed Sutliff. Also known as Emilee Jackson.",
-            "living": true,
-            "sources": [
+                },
                 {
-                    "citation": "Public records index (FastPeopleSearch), accessed 2026-12-06",
-                    "url": "https://www.fastpeoplesearch.com/name/emilee-sutliff_pickerington-oh"
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
+                    "url": null
                 }
             ]
         },
@@ -97,6 +111,135 @@
                     "url": "https://www.fastpeoplesearch.com/name/jill-sutliff_oh"
                 }
             ]
+        },
+        {
+            "id": "clifford-stanley-sutliff",
+            "name": "Clifford Stanley Sutliff",
+            "given_name": "Clifford",
+            "middle_name": "Stanley",
+            "family_name": "Sutliff",
+            "birth_year": null,
+            "birth_place": null,
+            "gender": "M",
+            "generation": 2,
+            "bio": "Paternal grandfather of Reed Sutliff (father of Alec David Sutliff).",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "francis-lonnelle-sutliff",
+            "name": "Francis Lonnelle Sutliff",
+            "given_name": "Francis",
+            "middle_name": "Lonnelle",
+            "family_name": "Sutliff",
+            "birth_year": null,
+            "birth_place": null,
+            "gender": "F",
+            "generation": 2,
+            "bio": "Paternal grandmother of Reed Sutliff (mother of Alec David Sutliff).",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "james-conroy",
+            "name": "James Conroy",
+            "given_name": "James",
+            "family_name": "Conroy",
+            "birth_year": null,
+            "birth_place": null,
+            "gender": "M",
+            "generation": 2,
+            "bio": "Maternal grandfather of Reed Sutliff (father of Peggy S. Sutliff).",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "virginia-conroy",
+            "name": "Virginia Conroy",
+            "given_name": "Virginia",
+            "family_name": "Conroy",
+            "birth_year": null,
+            "birth_place": null,
+            "gender": "F",
+            "generation": 2,
+            "bio": "Maternal grandmother of Reed Sutliff (mother of Peggy S. Sutliff).",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "thomas-lane-jackson",
+            "name": "Thomas Lane Jackson",
+            "given_name": "Thomas",
+            "middle_name": "Lane",
+            "family_name": "Jackson",
+            "birth_year": null,
+            "birth_place": null,
+            "gender": "M",
+            "generation": 1,
+            "bio": "Father of Emilee Mae (Jackson) Sutliff.",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "tawnya-jackson",
+            "name": "Tawnya Jackson",
+            "given_name": "Tawnya",
+            "family_name": "Jackson",
+            "birth_year": null,
+            "birth_place": null,
+            "gender": "F",
+            "generation": 1,
+            "bio": "Mother of Emilee Mae (Jackson) Sutliff (maiden name may be Lee; unconfirmed).",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "martha-colegrove",
+            "name": "Martha Colegrove",
+            "given_name": "Martha",
+            "family_name": "Colegrove",
+            "birth_year": null,
+            "birth_place": null,
+            "gender": "F",
+            "generation": 2,
+            "bio": "Maternal grandmother of Emilee Mae (Jackson) Sutliff.",
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
+                    "url": null
+                }
+            ]
         }
     ],
     "relationships": [
@@ -104,25 +247,13 @@
             "parent_id": "alec-sutliff-1963",
             "child_id": "reed-sutliff-1996",
             "relation_type": "parent",
-            "source": "Public records index"
+            "source": "Public records index / family-provided"
         },
         {
             "parent_id": "peggy-sutliff-1963",
             "child_id": "reed-sutliff-1996",
             "relation_type": "parent",
-            "source": "Public records index"
-        },
-        {
-            "parent_id": "alec-sutliff-1963",
-            "child_id": "emilee-sutliff-1997",
-            "relation_type": "parent",
-            "source": "Public records index"
-        },
-        {
-            "parent_id": "peggy-sutliff-1963",
-            "child_id": "emilee-sutliff-1997",
-            "relation_type": "parent",
-            "source": "Public records index"
+            "source": "Public records index / family-provided"
         },
         {
             "parent_id": "alec-sutliff-1963",
@@ -140,7 +271,73 @@
             "parent_id": "alec-sutliff-1963",
             "child_id": "peggy-sutliff-1963",
             "relation_type": "spouse",
-            "source": "Public records index (shared household/relatives)"
+            "source": "Family-provided / public records index"
+        },
+        {
+            "parent_id": "clifford-stanley-sutliff",
+            "child_id": "alec-sutliff-1963",
+            "relation_type": "parent",
+            "source": "Family-provided (Reed Sutliff)"
+        },
+        {
+            "parent_id": "francis-lonnelle-sutliff",
+            "child_id": "alec-sutliff-1963",
+            "relation_type": "parent",
+            "source": "Family-provided (Reed Sutliff)"
+        },
+        {
+            "parent_id": "clifford-stanley-sutliff",
+            "child_id": "francis-lonnelle-sutliff",
+            "relation_type": "spouse",
+            "source": "Family-provided (Reed Sutliff)"
+        },
+        {
+            "parent_id": "james-conroy",
+            "child_id": "peggy-sutliff-1963",
+            "relation_type": "parent",
+            "source": "Family-provided (Reed Sutliff)"
+        },
+        {
+            "parent_id": "virginia-conroy",
+            "child_id": "peggy-sutliff-1963",
+            "relation_type": "parent",
+            "source": "Family-provided (Reed Sutliff)"
+        },
+        {
+            "parent_id": "james-conroy",
+            "child_id": "virginia-conroy",
+            "relation_type": "spouse",
+            "source": "Family-provided (Reed Sutliff)"
+        },
+        {
+            "parent_id": "reed-sutliff-1996",
+            "child_id": "emilee-jackson-sutliff",
+            "relation_type": "spouse",
+            "source": "Family-provided (Reed Sutliff)"
+        },
+        {
+            "parent_id": "thomas-lane-jackson",
+            "child_id": "emilee-jackson-sutliff",
+            "relation_type": "parent",
+            "source": "Family-provided (Reed Sutliff)"
+        },
+        {
+            "parent_id": "tawnya-jackson",
+            "child_id": "emilee-jackson-sutliff",
+            "relation_type": "parent",
+            "source": "Family-provided (Reed Sutliff)"
+        },
+        {
+            "parent_id": "thomas-lane-jackson",
+            "child_id": "tawnya-jackson",
+            "relation_type": "spouse",
+            "source": "Family-provided (Reed Sutliff)"
+        },
+        {
+            "parent_id": "martha-colegrove",
+            "child_id": "tawnya-jackson",
+            "relation_type": "parent",
+            "source": "Family-provided (Reed Sutliff)"
         }
     ]
 }
