@@ -1,0 +1,5 @@
+.git
+.gitea
+data/genealogy.sqlite
+data/genealogy.sqlite.tmp
+*.md

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sutliff Family Genealogy</title>
+  <meta name="description" content="Sutliff family genealogy map — starting with Reed Sutliff (b. 1996, Pickerington OH) and working backwards." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="page-bg"></div>
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="5" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/>
+          <path d="M12 7.5v3M12 10.5L7.5 15.5M12 10.5l4.5 5"/>
+        </svg>
+      </div>
+      <div>
+        <p class="brand-eyebrow">Family Archive</p>
+        <h1 class="brand-title">Sutliff <span class="brand-italic">Genealogy</span></h1>
+      </div>
+    </div>
+    <div class="header-meta">
+      <span class="meta-pill" id="meta-count">Loading…</span>
+      <span class="meta-pill muted" id="meta-updated"></span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="intro card">
+      <p class="eyebrow">The Map</p>
+      <h2 class="intro-title">A living record, starting with <span class="accent">Reed</span>.</h2>
+      <p class="intro-body">
+        This site maps the Sutliff family line backward from <strong>Reed Conroy Sutliff</strong> (b. 1996, Pickerington, Ohio).
+        Each person is a node; lines show parent &amp; family relationships. Click any person to see details and sources.
+        The dataset is stored in SQLite and served by a small Go API.
+      </p>
+      <div class="intro-stats">
+        <div class="stat"><div class="stat-num" id="stat-people">—</div><div class="stat-label">People</div></div>
+        <div class="stat"><div class="stat-num" id="stat-generations">—</div><div class="stat-label">Generations</div></div>
+        <div class="stat"><div class="stat-num" id="stat-relations">—</div><div class="stat-label">Relationships</div></div>
+      </div>
+    </section>
+
+    <section class="tree-card card">
+      <div class="card-header">
+        <div>
+          <p class="eyebrow">Family Tree</p>
+          <h3 class="card-title">Lineage view</h3>
+        </div>
+        <div class="legend">
+          <span class="legend-item"><span class="dot dot-root"></span>Root</span>
+          <span class="legend-item"><span class="dot dot-parent"></span>Parent</span>
+          <span class="legend-item"><span class="dot dot-sibling"></span>Same generation</span>
+        </div>
+      </div>
+      <div id="tree-container" class="tree-container" aria-label="Family tree visualization">
+        <div class="loading-state" id="loading-state">
+          <div class="spinner"></div>
+          <p>Loading family records…</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-card card" id="detail-card">
+      <div class="card-header">
+        <div>
+          <p class="eyebrow">Person Record</p>
+          <h3 class="card-title" id="detail-title">Select a person</h3>
+        </div>
+        <span class="badge" id="detail-badge" style="display:none"></span>
+      </div>
+      <div id="detail-body" class="detail-body">
+        <p class="muted">Click a node in the tree to see their details, relationships, and sources.</p>
+      </div>
+    </section>
+
+    <section class="list-card card">
+      <div class="card-header">
+        <div>
+          <p class="eyebrow">Index</p>
+          <h3 class="card-title">All people</h3>
+        </div>
+        <input id="search" class="search" type="search" placeholder="Filter by name…" aria-label="Filter people by name" />
+      </div>
+      <div class="table-wrap">
+        <table class="people-table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Born</th>
+              <th>Place</th>
+              <th>Generation</th>
+              <th>Relation</th>
+            </tr>
+          </thead>
+          <tbody id="people-tbody">
+            <tr><td colspan="5" class="muted">Loading…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><span class="footer-brand">Sutliff Genealogy</span> &middot; Built on the Sutliff homelab &middot; Data served from SQLite</p>
+    <p class="muted small" id="footer-meta">genealogy.ffilt.us</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
