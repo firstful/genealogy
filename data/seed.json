@@ -4,7 +4,7 @@
         "root_person_id": "reed-sutliff-1996",
         "notes": "Exploratory expansion: Sutliff line extended to Edgar C. Sutliff and Olive Amelia (Clute) Sutliff via NY marriage record plus Find a Grave. Clifford Jr/Sr distinction clarified. Data-only; not deployed.",
         "surname_origin_sources": "https://en.wikipedia.org/wiki/Sutcliffe ; https://www.surnamedb.com/Surname/Sutcliffe",
-        "updated_at": "2026-12-06",
+        "updated_at": "2026-12-07",
         "schema_notes": "life_events supports exact dates (date+precision=day/month/year), ranges (date_start/date_end, precision=range), approximate/unknown, and relative constraints (relative[].relation before/after/on_or_before/on_or_after/circa/during/same_as referencing event_ref)."
     },
     "people": [
@@ -601,7 +601,7 @@
             "death_date": "1990-11-14",
             "death_place": "Meadville, Crawford County, Pennsylvania, USA",
             "gender": "M",
-            "bio": "Great-grandfather of Reed Conroy Sutliff. Son of Edgar C. Sutliff and Olive Amelia (Clute) Sutliff (per NY County marriage record). Married Ruby Mae Geer 1929-11-21 (Chautauqua Co, NY; divorced Oct 1937); later married Anna Margaret (Mosier) Prall/Sutliff. Buried Roselawn Memorial Gardens, Meadville PA.",
+            "bio": "Great-grandfather of Reed Conroy Sutliff. Son of Edgar Chauncy Sutliff and Olive Amelia (Clute) Sutliff (per NY County marriage record). Married Ruby Mae Geer 1929-11-21 (Chautauqua Co, NY; divorced Oct 1937); later married Anna Margaret (Mosier) Prall/Sutliff. Buried Roselawn Memorial Gardens, Meadville PA. NOTE: Birth date conflict — Find a Grave gives 1911-03-27; family/FamSearch lead reported by Reed gives 1910-03-27 (Harmonsburg area). Keep 1911-03-27 as primary (Find a Grave) until confirmed.",
             "generation": 3,
             "living": false,
             "sources": [
@@ -612,6 +612,10 @@
                 {
                     "citation": "NY County Marriages record (as cited on Ruby Mae Geer Sutliff Find a Grave): Clifford S. Sufliff, son of Edgar and Olive Clute Sutliff, m. Ruby Mae Geer 1929-11-21",
                     "url": "https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff"
+                },
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): gives Clifford Stanley Sutliff Sr. birth 1910-03-27 (conflicts with Find a Grave 1911-03-27); Harmonsburg area.",
+                    "url": null
                 }
             ]
         },
@@ -695,21 +699,21 @@
         },
         {
             "id": "edgar-c-sutliff-1872",
-            "name": "Edgar C. Sutliff",
+            "name": "Edgar Chauncy Sutliff",
             "given_name": "Edgar",
-            "middle_name": "C.",
+            "middle_name": "Chauncy",
             "family_name": "Sutliff",
             "maiden_name": "",
             "nickname": "",
             "suffix": "",
             "birth_year": 1872,
-            "birth_date": "1872-04",
-            "birth_place": "Pennsylvania, USA",
+            "birth_date": "1872-04-27",
+            "birth_place": "Summit Township, Crawford County, Pennsylvania, USA",
             "death_year": 1944,
             "death_date": "1944",
             "death_place": "",
             "gender": "M",
-            "bio": "2nd-great-grandfather of Reed Conroy Sutliff (Sutliff line). Father of Clifford Stanley Sutliff (1911-1990) per NY County marriage record; husband of Olive Amelia \"Birdie\" (Clute) Sutliff.",
+            "bio": "2nd-great-grandfather of Reed Conroy Sutliff (Sutliff line). Born in Summit Township, Crawford County, PA; raised family in Harmonsburg area. Son of Chauncey Rogers Sutliff (per family/FamSearch lead reported by Reed). Married Olive (Clute) Sutliff. Father of Clifford Stanley Sutliff Sr. and Carl Nelson Sutliff Sr.",
             "generation": 4,
             "living": false,
             "sources": [
@@ -720,6 +724,10 @@
                 {
                     "citation": "NY County Marriages record (as cited on Ruby Mae Geer Sutliff Find a Grave): names Edgar and Olive Clute Sutliff as parents of Clifford S. Sutliff",
                     "url": "https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff"
+                },
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): Edgar Chauncy Sutliff b. 1872-04-27 Summit Twp Crawford Co PA to Chauncey Rogers Sutliff; m. Olive Clute Sutliff; Harmonsburg area; son Clifford Stanley Sutliff Sr. (b. 1910-03-27 per that lead).",
+                    "url": null
                 }
             ]
         },
@@ -739,7 +747,7 @@
             "death_date": "1943-07-09",
             "death_place": "Meadville, Crawford County, Pennsylvania, USA",
             "gender": "F",
-            "bio": "2nd-great-grandmother of Reed Conroy Sutliff. Daughter of Nixon M. Clute and Olive Amelia (Munger) Clute. Married Edgar C. Sutliff ~1897; divorced between 1920-1930 (per Find a Grave note).",
+            "bio": "2nd-great-grandmother of Reed Conroy Sutliff. Daughter of Nixon M. Clute and Olive Amelia (Munger) Clute. Married Edgar Chauncy Sutliff ~1897; divorced between 1920-1930 (per Find a Grave note). Raised family in Harmonsburg area, Crawford Co, PA (reported).",
             "generation": 4,
             "living": false,
             "sources": [
@@ -1006,6 +1014,32 @@
                 {
                     "citation": "Find a Grave: Anna Margaret Mosier Sutliff (1907-1961) — names spouse Clarence Albert \"Red\" Prall",
                     "url": "https://www.findagrave.com/memorial/200947423/anna-margaret-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "chauncey-rogers-sutliff",
+            "name": "Chauncey Rogers Sutliff",
+            "given_name": "Chauncey",
+            "middle_name": "Rogers",
+            "family_name": "Sutliff",
+            "maiden_name": "",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": null,
+            "birth_date": "",
+            "birth_place": "Pennsylvania, USA (reported)",
+            "death_year": null,
+            "death_date": "",
+            "death_place": "",
+            "gender": "M",
+            "bio": "Reported father of Edgar Chauncy Sutliff (1872-1944). 3rd-great-grandfather of Reed Conroy Sutliff (Sutliff line). Details unverified in independent public sources so far; added from family/FamSearch lead reported by Reed.",
+            "generation": 5,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): names Chauncey Rogers Sutliff as father of Edgar Chauncy Sutliff (b. 1872-04-27 Summit Twp, Crawford Co, PA).",
+                    "url": null
                 }
             ]
         }
@@ -1442,6 +1476,13 @@
             "child_id": "anna-margaret-mosier-sutliff-1907",
             "relation_type": "spouse",
             "source": "Find a Grave: Anna Margaret Mosier Sutliff memorial (m. 1926)"
+        },
+        {
+            "id": "parent-chauncey-rogers-sutliff-edgar-c-sutliff-1872",
+            "parent_id": "chauncey-rogers-sutliff",
+            "child_id": "edgar-c-sutliff-1872",
+            "relation_type": "parent",
+            "source": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)"
         }
     ],
     "events": [
@@ -1686,21 +1727,6 @@
             ]
         },
         {
-            "id": "evt-clifford-sr-birth",
-            "person_id": "clifford-stanley-sutliff-sr-1911",
-            "type": "birth",
-            "label": "Birth of Clifford Stanley Sutliff (Sr.)",
-            "date": "1911-03-27",
-            "precision": "day",
-            "place": "Summit Township, Crawford County, Pennsylvania, USA",
-            "sources": [
-                {
-                    "citation": "Find a Grave memorial: Clifford Stanley Sutliff (1911-1990)",
-                    "url": "https://www.findagrave.com/memorial/237259348/clifford-stanley-sutliff"
-                }
-            ]
-        },
-        {
             "id": "evt-clifford-sr-death",
             "person_id": "clifford-stanley-sutliff-sr-1911",
             "type": "death",
@@ -1834,16 +1860,21 @@
             "id": "evt-edgar-sutliff-birth",
             "person_id": "edgar-c-sutliff-1872",
             "type": "birth",
-            "label": "Birth of Edgar C. Sutliff",
-            "date": "1872-04",
-            "precision": "month",
-            "place": "Pennsylvania, USA",
+            "label": "Birth of Edgar Chauncy Sutliff",
+            "date": "1872-04-27",
+            "precision": "day",
+            "place": "Summit Township, Crawford County, Pennsylvania, USA",
             "sources": [
                 {
-                    "citation": "Find a Grave: Edgar C. Sutliff (1872-1944)",
+                    "citation": "Find a Grave: Edgar C. Sutliff (1872-1944) — Apr 1872",
                     "url": "https://www.findagrave.com/memorial/127455777/edgar-c-sutliff"
+                },
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): 1872-04-27 Summit Twp, Crawford Co, PA",
+                    "url": null
                 }
-            ]
+            ],
+            "notes": "Date reported by family/FamSearch lead (2026-12-07); month/year also supported by Find a Grave (Apr 1872)."
         },
         {
             "id": "evt-edgar-sutliff-death",
@@ -1961,6 +1992,46 @@
                 {
                     "citation": "Find a Grave: Carl Nelson Sutliff Sr. (1899-1977)",
                     "url": "https://www.findagrave.com/memorial/154457144/carl-nelson-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-clifford-sr-birth-conflict-note",
+            "person_id": "clifford-stanley-sutliff-sr-1911",
+            "type": "birth",
+            "label": "Birth of Clifford Stanley Sutliff (Sr.) — date conflict noted",
+            "date": "1911-03-27",
+            "precision": "day",
+            "place": "Summit Township, Crawford County, Pennsylvania, USA",
+            "notes": "Primary: 1911-03-27 per Find a Grave. Conflicting report: 1910-03-27 per family/FamSearch lead (Reed, 2026-12-07). Needs confirmation.",
+            "sources": [
+                {
+                    "citation": "Find a Grave memorial: Clifford Stanley Sutliff (1911-1990)",
+                    "url": "https://www.findagrave.com/memorial/237259348/clifford-stanley-sutliff"
+                },
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07) — reports 1910-03-27",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-edgar-family-harmonsburg",
+            "person_ids": [
+                "edgar-c-sutliff-1872",
+                "olive-amelia-clute-sutliff-1876"
+            ],
+            "type": "residence",
+            "label": "Edgar & Olive Sutliff family in Harmonsburg area",
+            "date_start": "1897",
+            "date_end": "1944",
+            "precision": "range",
+            "place": "Harmonsburg area, Crawford County, Pennsylvania, USA",
+            "notes": "Approximate range based on marriage ~1897 and Edgar's death 1944; 'Harmonsburg area' per family-reported lead.",
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)",
+                    "url": null
                 }
             ]
         }
