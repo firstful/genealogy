@@ -774,6 +774,240 @@
                     "url": "https://www.findagrave.com/memorial/154457144/carl-nelson-sutliff"
                 }
             ]
+        },
+        {
+            "id": "nixon-m-clute-1847",
+            "name": "Nixon M. Clute",
+            "given_name": "Nixon",
+            "middle_name": "M.",
+            "family_name": "Clute",
+            "maiden_name": "",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": 1847,
+            "birth_date": "1847",
+            "birth_place": "",
+            "death_year": 1914,
+            "death_date": "1914",
+            "death_place": "",
+            "gender": "M",
+            "bio": "Father of Olive Amelia \"Birdie\" (Clute) Sutliff. 3rd-great-grandfather of Reed Conroy Sutliff (Clute line).",
+            "generation": 5,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Find a Grave: Olive Amelia \"Birdie\" Clute Sutliff (1876-1943) — names parents Nixon M. Clute and Olive Amelia Munger Clute",
+                    "url": "https://www.findagrave.com/memorial/175396127/olive-amelia-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "olive-amelia-munger-clute-1857",
+            "name": "Olive Amelia (Munger) Clute",
+            "given_name": "Olive",
+            "middle_name": "Amelia",
+            "family_name": "Clute",
+            "maiden_name": "Munger",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": 1857,
+            "birth_date": "1857",
+            "birth_place": "",
+            "death_year": 1876,
+            "death_date": "1876",
+            "death_place": "",
+            "gender": "F",
+            "bio": "Mother of Olive Amelia \"Birdie\" (Clute) Sutliff. 3rd-great-grandmother of Reed Conroy Sutliff (Munger/Clute line).",
+            "generation": 5,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Find a Grave: Olive Amelia \"Birdie\" Clute Sutliff (1876-1943) — names parents Nixon M. Clute and Olive Amelia Munger Clute",
+                    "url": "https://www.findagrave.com/memorial/175396127/olive-amelia-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "perry-everett-geer-1883",
+            "name": "Perry Everett Geer",
+            "given_name": "Perry",
+            "middle_name": "Everett",
+            "family_name": "Geer",
+            "maiden_name": "",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": 1883,
+            "birth_date": "1883",
+            "birth_place": "",
+            "death_year": 1937,
+            "death_date": "1937",
+            "death_place": "",
+            "gender": "M",
+            "bio": "Father of Ruby Mae (Geer) Sutliff. 3rd-great-grandfather of Reed Conroy Sutliff (Geer line).",
+            "generation": 4,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Find a Grave: Ruby Mae Geer Sutliff (1908-1982) — names parents Perry Everett Geer and Edith Emily Ecklund Geer",
+                    "url": "https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "edith-emily-ecklund-geer-1886",
+            "name": "Edith Emily (Ecklund) Geer",
+            "given_name": "Edith",
+            "middle_name": "Emily",
+            "family_name": "Geer",
+            "maiden_name": "Ecklund",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": 1886,
+            "birth_date": "1886",
+            "birth_place": "",
+            "death_year": 1972,
+            "death_date": "1972",
+            "death_place": "",
+            "gender": "F",
+            "bio": "Mother of Ruby Mae (Geer) Sutliff. 3rd-great-grandmother of Reed Conroy Sutliff (Ecklund/Geer line).",
+            "generation": 4,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Find a Grave: Ruby Mae Geer Sutliff (1908-1982) — names parents Perry Everett Geer and Edith Emily Ecklund Geer",
+                    "url": "https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "james-harvey-mosier-1883",
+            "name": "James Harvey Mosier",
+            "given_name": "James",
+            "middle_name": "Harvey",
+            "family_name": "Mosier",
+            "maiden_name": "",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": 1883,
+            "birth_date": "1883",
+            "birth_place": "",
+            "death_year": 1930,
+            "death_date": "1930",
+            "death_place": "",
+            "gender": "M",
+            "bio": "Father of Anna Margaret (Mosier) Sutliff. Of Mosiertown/Boughton, PA area (per Anna's memorial).",
+            "generation": 4,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Find a Grave: Anna Margaret Mosier Sutliff (1907-1961) — names parents James Harvey Mosier and Bertha M. Snyder Mosier",
+                    "url": "https://www.findagrave.com/memorial/200947423/anna-margaret-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "bertha-m-snyder-mosier-1885",
+            "name": "Bertha M. (Snyder) Mosier Rodgers",
+            "given_name": "Bertha",
+            "middle_name": "M.",
+            "family_name": "Rodgers",
+            "maiden_name": "Snyder",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": 1885,
+            "birth_date": "1885",
+            "birth_place": "",
+            "death_year": 1970,
+            "death_date": "1970",
+            "death_place": "",
+            "gender": "F",
+            "bio": "Mother of Anna Margaret (Mosier) Sutliff. Later surname Rodgers per Find a Grave.",
+            "generation": 4,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Find a Grave: Anna Margaret Mosier Sutliff (1907-1961) — names parents James Harvey Mosier and Bertha M. Snyder Mosier/Rodgers",
+                    "url": "https://www.findagrave.com/memorial/200947423/anna-margaret-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "ida-eleanor-sidler-sutliff-1895",
+            "name": "Ida Eleanor (Sidler) Sutliff",
+            "given_name": "Ida",
+            "middle_name": "Eleanor",
+            "family_name": "Sutliff",
+            "maiden_name": "Sidler",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": 1895,
+            "birth_date": "1895",
+            "birth_place": "",
+            "death_year": 1984,
+            "death_date": "1984",
+            "death_place": "",
+            "gender": "F",
+            "bio": "Wife of Carl Nelson Sutliff Sr.",
+            "generation": 3,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Find a Grave: Carl Nelson Sutliff Sr. (1899-1977) — names spouse Ida Eleanor Sidler Sutliff",
+                    "url": "https://www.findagrave.com/memorial/154457144/carl-nelson-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "richard-a-sutliff-1927",
+            "name": "Richard A. \"Dick\" Sutliff",
+            "given_name": "Richard",
+            "middle_name": "A.",
+            "family_name": "Sutliff",
+            "maiden_name": "",
+            "nickname": "Dick",
+            "suffix": "",
+            "birth_year": 1927,
+            "birth_date": "1927",
+            "birth_place": "",
+            "death_year": 2022,
+            "death_date": "2022",
+            "death_place": "",
+            "gender": "M",
+            "bio": "Son of Carl Nelson Sutliff Sr. and Ida Eleanor (Sidler) Sutliff.",
+            "generation": 2,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Find a Grave: Carl Nelson Sutliff Sr. (1899-1977) — names child Richard A. \"Dick\" Sutliff",
+                    "url": "https://www.findagrave.com/memorial/154457144/carl-nelson-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "clarence-albert-prall-1903",
+            "name": "Clarence Albert \"Red\" Prall",
+            "given_name": "Clarence",
+            "middle_name": "Albert",
+            "family_name": "Prall",
+            "maiden_name": "",
+            "nickname": "Red",
+            "suffix": "",
+            "birth_year": 1903,
+            "birth_date": "1903",
+            "birth_place": "",
+            "death_year": 1981,
+            "death_date": "1981",
+            "death_place": "",
+            "gender": "M",
+            "bio": "First husband of Anna Margaret (Mosier) Sutliff (m. 1926-04-17 Jamestown, NY). Not a Sutliff-line ancestor; included for context.",
+            "generation": 3,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Find a Grave: Anna Margaret Mosier Sutliff (1907-1961) — names spouse Clarence Albert \"Red\" Prall",
+                    "url": "https://www.findagrave.com/memorial/200947423/anna-margaret-sutliff"
+                }
+            ]
         }
     ],
     "relationships": [
@@ -1117,6 +1351,97 @@
             "child_id": "olive-amelia-clute-sutliff-1876",
             "relation_type": "spouse",
             "source": "Find a Grave memorials (Edgar C. Sutliff / Olive Amelia Clute Sutliff; m. ~1897)"
+        },
+        {
+            "id": "parent-nixon-m-clute-1847-olive-amelia-clute-sutliff-1876",
+            "parent_id": "nixon-m-clute-1847",
+            "child_id": "olive-amelia-clute-sutliff-1876",
+            "relation_type": "parent",
+            "source": "Find a Grave: Olive Amelia \"Birdie\" Clute Sutliff memorial"
+        },
+        {
+            "id": "parent-olive-amelia-munger-clute-1857-olive-amelia-clute-sutliff-1876",
+            "parent_id": "olive-amelia-munger-clute-1857",
+            "child_id": "olive-amelia-clute-sutliff-1876",
+            "relation_type": "parent",
+            "source": "Find a Grave: Olive Amelia \"Birdie\" Clute Sutliff memorial"
+        },
+        {
+            "id": "spouse-nixon-m-clute-1847-olive-amelia-munger-clute-1857",
+            "parent_id": "nixon-m-clute-1847",
+            "child_id": "olive-amelia-munger-clute-1857",
+            "relation_type": "spouse",
+            "source": "Find a Grave: Olive Amelia \"Birdie\" Clute Sutliff memorial (parents)"
+        },
+        {
+            "id": "parent-perry-everett-geer-1883-ruby-mae-geer-sutliff-1908",
+            "parent_id": "perry-everett-geer-1883",
+            "child_id": "ruby-mae-geer-sutliff-1908",
+            "relation_type": "parent",
+            "source": "Find a Grave: Ruby Mae Geer Sutliff memorial"
+        },
+        {
+            "id": "parent-edith-emily-ecklund-geer-1886-ruby-mae-geer-sutliff-1908",
+            "parent_id": "edith-emily-ecklund-geer-1886",
+            "child_id": "ruby-mae-geer-sutliff-1908",
+            "relation_type": "parent",
+            "source": "Find a Grave: Ruby Mae Geer Sutliff memorial"
+        },
+        {
+            "id": "spouse-perry-everett-geer-1883-edith-emily-ecklund-geer-1886",
+            "parent_id": "perry-everett-geer-1883",
+            "child_id": "edith-emily-ecklund-geer-1886",
+            "relation_type": "spouse",
+            "source": "Find a Grave: Ruby Mae Geer Sutliff memorial (parents)"
+        },
+        {
+            "id": "parent-james-harvey-mosier-1883-anna-margaret-mosier-sutliff-1907",
+            "parent_id": "james-harvey-mosier-1883",
+            "child_id": "anna-margaret-mosier-sutliff-1907",
+            "relation_type": "parent",
+            "source": "Find a Grave: Anna Margaret Mosier Sutliff memorial"
+        },
+        {
+            "id": "parent-bertha-m-snyder-mosier-1885-anna-margaret-mosier-sutliff-1907",
+            "parent_id": "bertha-m-snyder-mosier-1885",
+            "child_id": "anna-margaret-mosier-sutliff-1907",
+            "relation_type": "parent",
+            "source": "Find a Grave: Anna Margaret Mosier Sutliff memorial"
+        },
+        {
+            "id": "spouse-james-harvey-mosier-1883-bertha-m-snyder-mosier-1885",
+            "parent_id": "james-harvey-mosier-1883",
+            "child_id": "bertha-m-snyder-mosier-1885",
+            "relation_type": "spouse",
+            "source": "Find a Grave: Anna Margaret Mosier Sutliff memorial (parents)"
+        },
+        {
+            "id": "spouse-carl-nelson-sutliff-sr-1899-ida-eleanor-sidler-sutliff-1895",
+            "parent_id": "carl-nelson-sutliff-sr-1899",
+            "child_id": "ida-eleanor-sidler-sutliff-1895",
+            "relation_type": "spouse",
+            "source": "Find a Grave: Carl Nelson Sutliff Sr. memorial"
+        },
+        {
+            "id": "parent-carl-nelson-sutliff-sr-1899-richard-a-sutliff-1927",
+            "parent_id": "carl-nelson-sutliff-sr-1899",
+            "child_id": "richard-a-sutliff-1927",
+            "relation_type": "parent",
+            "source": "Find a Grave: Carl Nelson Sutliff Sr. memorial"
+        },
+        {
+            "id": "parent-ida-eleanor-sidler-sutliff-1895-richard-a-sutliff-1927",
+            "parent_id": "ida-eleanor-sidler-sutliff-1895",
+            "child_id": "richard-a-sutliff-1927",
+            "relation_type": "parent",
+            "source": "Find a Grave: Carl Nelson Sutliff Sr. memorial"
+        },
+        {
+            "id": "spouse-clarence-albert-prall-1903-anna-margaret-mosier-sutliff-1907",
+            "parent_id": "clarence-albert-prall-1903",
+            "child_id": "anna-margaret-mosier-sutliff-1907",
+            "relation_type": "spouse",
+            "source": "Find a Grave: Anna Margaret Mosier Sutliff memorial (m. 1926)"
         }
     ],
     "events": [
