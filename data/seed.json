@@ -2,7 +2,7 @@
     "meta": {
         "project": "Sutliff Family Genealogy",
         "root_person_id": "reed-sutliff-1996",
-        "notes": "Seed compiled from public records indexes, obituaries, Find a Grave, and family-provided information. Birth years approximate where noted; living persons minimal. Some relationships inferred/uncertain and marked (e.g., Martha Colegrove placement, Bragg sibling parentage). Sutliff/Sutcliffe surname: Yorkshire, England origin ('south of the cliff/hill'). Reed reports Sutliff line traceable to 1300s England; specific ancestor chain not yet documented/verified in seed.",
+        "notes": "Exploratory expansion: Sutliff line extended to Edgar C. Sutliff and Olive Amelia (Clute) Sutliff via NY marriage record plus Find a Grave. Clifford Jr/Sr distinction clarified. Data-only; not deployed.",
         "surname_origin_sources": "https://en.wikipedia.org/wiki/Sutcliffe ; https://www.surnamedb.com/Surname/Sutcliffe",
         "updated_at": "2026-12-06",
         "schema_notes": "life_events supports exact dates (date+precision=day/month/year), ranges (date_start/date_end, precision=range), approximate/unknown, and relative constraints (relative[].relation before/after/on_or_before/on_or_after/circa/during/same_as referencing event_ref)."
@@ -128,16 +128,20 @@
             "birth_place": null,
             "gender": "M",
             "generation": 2,
-            "bio": "Paternal grandfather of Reed Sutliff (father of Alec David Sutliff). Husband of Frances Lonnelle \"Nell\" (Johnson) Sutliff (m. 1957-05-08).",
+            "bio": "Paternal grandfather of Reed Conroy Sutliff. Son of Clifford Stanley Sutliff (1911-1990) and Ruby Mae (Geer) Sutliff (per NY marriage record / Ruby's obit). Married Frances Lonnelle \"Nell\" (Johnson) Sutliff on 1957-05-08 (per Frances's obit). Of Meadville/Pittsburgh area, PA. Birth/death dates not confirmed in public sources reviewed.",
             "living": null,
             "sources": [
                 {
-                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06",
-                    "url": null
+                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (married Clifford Sutliff, Jr. May 8, 1957)",
+                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
                 },
                 {
-                    "citation": "Obituary: Frances Lonnelle \"Nell\" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)",
-                    "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
+                    "citation": "Find a Grave: Ruby Mae Geer Sutliff (1908-1982) — names son Clifford Sutliff Jr. of Pittsburgh; marriage record names Clifford S. Sutliff, son of Edgar and Olive Clute Sutliff",
+                    "url": "https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff"
+                },
+                {
+                    "citation": "Family-provided information (Reed Sutliff), 2026-12-06 — middle name Stanley; paternal grandfather",
+                    "url": null
                 }
             ],
             "death_year": null,
@@ -580,6 +584,196 @@
                     "url": "https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff"
                 }
             ]
+        },
+        {
+            "id": "clifford-stanley-sutliff-sr-1911",
+            "name": "Clifford Stanley Sutliff",
+            "given_name": "Clifford",
+            "middle_name": "Stanley",
+            "family_name": "Sutliff",
+            "maiden_name": "",
+            "nickname": "",
+            "suffix": "Sr.",
+            "birth_year": 1911,
+            "birth_date": "1911-03-27",
+            "birth_place": "Summit Township, Crawford County, Pennsylvania, USA",
+            "death_year": 1990,
+            "death_date": "1990-11-14",
+            "death_place": "Meadville, Crawford County, Pennsylvania, USA",
+            "gender": "M",
+            "bio": "Great-grandfather of Reed Conroy Sutliff. Son of Edgar C. Sutliff and Olive Amelia (Clute) Sutliff (per NY County marriage record). Married Ruby Mae Geer 1929-11-21 (Chautauqua Co, NY; divorced Oct 1937); later married Anna Margaret (Mosier) Prall/Sutliff. Buried Roselawn Memorial Gardens, Meadville PA.",
+            "generation": 3,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Find a Grave memorial: Clifford Stanley Sutliff (1911-1990), Roselawn Memorial Gardens, Meadville PA",
+                    "url": "https://www.findagrave.com/memorial/237259348/clifford-stanley-sutliff"
+                },
+                {
+                    "citation": "NY County Marriages record (as cited on Ruby Mae Geer Sutliff Find a Grave): Clifford S. Sufliff, son of Edgar and Olive Clute Sutliff, m. Ruby Mae Geer 1929-11-21",
+                    "url": "https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "ruby-mae-geer-sutliff-1908",
+            "name": "Ruby Mae (Geer) Sutliff",
+            "given_name": "Ruby",
+            "middle_name": "Mae",
+            "family_name": "Sutliff",
+            "maiden_name": "Geer",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": 1908,
+            "birth_date": "1908-07-13",
+            "birth_place": "Hallton, Pennsylvania, USA",
+            "death_year": 1982,
+            "death_date": "1982-08-17",
+            "death_place": "Meadville, Crawford County, Pennsylvania, USA",
+            "gender": "F",
+            "bio": "Great-grandmother of Reed Conroy Sutliff. Daughter of Perry Everett Geer and Edith Emily (Ecklund) Geer. Married Clifford S. Sutliff 1929-11-21 (Chautauqua Co, NY); divorced Oct 1937. Children included Clifford Sutliff Jr. (Pittsburgh) and Shirley (Sutliff) Baker (Meadville) per obit.",
+            "generation": 3,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Find a Grave memorial: Ruby Mae Geer Sutliff (1908-1982), Lake City Cemetery, PA (includes obit/marriage notes)",
+                    "url": "https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "anna-margaret-mosier-sutliff-1907",
+            "name": "Anna Margaret (Mosier) Sutliff",
+            "given_name": "Anna",
+            "middle_name": "Margaret",
+            "family_name": "Sutliff",
+            "maiden_name": "Mosier",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": 1907,
+            "birth_date": "1907-04-20",
+            "birth_place": "Cherrytree Township, Venango County, Pennsylvania, USA",
+            "death_year": 1961,
+            "death_date": "1961-03-16",
+            "death_place": "Meadville, Crawford County, Pennsylvania, USA",
+            "gender": "F",
+            "bio": "Second wife of Clifford Stanley Sutliff (1911-1990) (per Find a Grave). Daughter of James Harvey Mosier and Bertha M. (Snyder) Mosier. Previously married Clarence Albert \"Red\" Prall (1926).",
+            "generation": 3,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Find a Grave memorial: Anna Margaret Mosier Sutliff (1907-1961), Roselawn Memorial Gardens",
+                    "url": "https://www.findagrave.com/memorial/200947423/anna-margaret-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "shirley-sutliff-baker",
+            "name": "Shirley (Sutliff) Baker",
+            "given_name": "Shirley",
+            "middle_name": "",
+            "family_name": "Baker",
+            "maiden_name": "Sutliff",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": null,
+            "birth_date": "",
+            "birth_place": "",
+            "death_year": null,
+            "death_date": "",
+            "death_place": "",
+            "gender": "F",
+            "bio": "Daughter of Clifford Stanley Sutliff (1911-1990) and Ruby Mae (Geer) Sutliff; sister of Clifford Stanley Sutliff Jr. Of Meadville, PA (per Ruby's 1982 obit). Details unconfirmed.",
+            "generation": 2,
+            "living": null,
+            "sources": [
+                {
+                    "citation": "Find a Grave: Ruby Mae Geer Sutliff obituary text (survived by daughter Shirley Baker of Meadville)",
+                    "url": "https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "edgar-c-sutliff-1872",
+            "name": "Edgar C. Sutliff",
+            "given_name": "Edgar",
+            "middle_name": "C.",
+            "family_name": "Sutliff",
+            "maiden_name": "",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": 1872,
+            "birth_date": "1872-04",
+            "birth_place": "Pennsylvania, USA",
+            "death_year": 1944,
+            "death_date": "1944",
+            "death_place": "",
+            "gender": "M",
+            "bio": "2nd-great-grandfather of Reed Conroy Sutliff (Sutliff line). Father of Clifford Stanley Sutliff (1911-1990) per NY County marriage record; husband of Olive Amelia \"Birdie\" (Clute) Sutliff.",
+            "generation": 4,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Find a Grave memorial: Edgar C. Sutliff (1872-1944), Linesville Cemetery, PA",
+                    "url": "https://www.findagrave.com/memorial/127455777/edgar-c-sutliff"
+                },
+                {
+                    "citation": "NY County Marriages record (as cited on Ruby Mae Geer Sutliff Find a Grave): names Edgar and Olive Clute Sutliff as parents of Clifford S. Sutliff",
+                    "url": "https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "olive-amelia-clute-sutliff-1876",
+            "name": "Olive Amelia \"Birdie\" (Clute) Sutliff",
+            "given_name": "Olive",
+            "middle_name": "Amelia",
+            "family_name": "Sutliff",
+            "maiden_name": "Clute",
+            "nickname": "Birdie",
+            "suffix": "",
+            "birth_year": 1876,
+            "birth_date": "1876-06-26",
+            "birth_place": "Conneautville, Crawford County, Pennsylvania, USA",
+            "death_year": 1943,
+            "death_date": "1943-07-09",
+            "death_place": "Meadville, Crawford County, Pennsylvania, USA",
+            "gender": "F",
+            "bio": "2nd-great-grandmother of Reed Conroy Sutliff. Daughter of Nixon M. Clute and Olive Amelia (Munger) Clute. Married Edgar C. Sutliff ~1897; divorced between 1920-1930 (per Find a Grave note).",
+            "generation": 4,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Find a Grave memorial: Olive Amelia \"Birdie\" Clute Sutliff (1876-1943), Roselawn Memorial Gardens",
+                    "url": "https://www.findagrave.com/memorial/175396127/olive-amelia-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "carl-nelson-sutliff-sr-1899",
+            "name": "Carl Nelson Sutliff, Sr.",
+            "given_name": "Carl",
+            "middle_name": "Nelson",
+            "family_name": "Sutliff",
+            "maiden_name": "",
+            "nickname": "",
+            "suffix": "Sr.",
+            "birth_year": 1899,
+            "birth_date": "1899-08-12",
+            "birth_place": "Pennsylvania, USA",
+            "death_year": 1977,
+            "death_date": "1977-08-29",
+            "death_place": "Meadville, Crawford County, Pennsylvania, USA",
+            "gender": "M",
+            "bio": "Brother of Clifford Stanley Sutliff (1911-1990). Son of Edgar C. Sutliff and Olive Amelia (Clute) Sutliff. Married Ida Eleanor (Sidler) Sutliff.",
+            "generation": 3,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Find a Grave memorial: Carl Nelson Sutliff Sr. (1899-1977), Roselawn Memorial Gardens",
+                    "url": "https://www.findagrave.com/memorial/154457144/carl-nelson-sutliff"
+                }
+            ]
         }
     ],
     "relationships": [
@@ -846,6 +1040,83 @@
             "child_id": "tawnya-jackson",
             "relation_type": "step_parent",
             "source": "Family-provided (Reed Sutliff): Joyce Bragg is step-mother of Tawnya Jackson"
+        },
+        {
+            "id": "parent-clifford-stanley-sutliff-sr-1911-clifford-stanley-sutliff",
+            "parent_id": "clifford-stanley-sutliff-sr-1911",
+            "child_id": "clifford-stanley-sutliff",
+            "relation_type": "parent",
+            "source": "Ruby Mae Geer Sutliff obit / NY County marriage record (Clifford S. Sutliff son of Edgar and Olive Clute Sutliff; son Clifford Sutliff Jr.)"
+        },
+        {
+            "id": "parent-ruby-mae-geer-sutliff-1908-clifford-stanley-sutliff",
+            "parent_id": "ruby-mae-geer-sutliff-1908",
+            "child_id": "clifford-stanley-sutliff",
+            "relation_type": "parent",
+            "source": "Ruby Mae Geer Sutliff obit (survived by son Clifford Sutliff Jr.)"
+        },
+        {
+            "id": "parent-clifford-stanley-sutliff-sr-1911-shirley-sutliff-baker",
+            "parent_id": "clifford-stanley-sutliff-sr-1911",
+            "child_id": "shirley-sutliff-baker",
+            "relation_type": "parent",
+            "source": "Ruby Mae Geer Sutliff obit (survived by daughter Shirley Baker of Meadville)"
+        },
+        {
+            "id": "parent-ruby-mae-geer-sutliff-1908-shirley-sutliff-baker",
+            "parent_id": "ruby-mae-geer-sutliff-1908",
+            "child_id": "shirley-sutliff-baker",
+            "relation_type": "parent",
+            "source": "Ruby Mae Geer Sutliff obit (survived by daughter Shirley Baker of Meadville)"
+        },
+        {
+            "id": "spouse-clifford-stanley-sutliff-sr-1911-ruby-mae-geer-sutliff-1908",
+            "parent_id": "clifford-stanley-sutliff-sr-1911",
+            "child_id": "ruby-mae-geer-sutliff-1908",
+            "relation_type": "spouse",
+            "source": "NY County Marriages: m. 1929-11-21 Chautauqua Co NY; divorced Oct 1937"
+        },
+        {
+            "id": "spouse-clifford-stanley-sutliff-sr-1911-anna-margaret-mosier-sutliff-1907",
+            "parent_id": "clifford-stanley-sutliff-sr-1911",
+            "child_id": "anna-margaret-mosier-sutliff-1907",
+            "relation_type": "spouse",
+            "source": "Find a Grave memorials (Clifford Stanley Sutliff / Anna Margaret Mosier Sutliff)"
+        },
+        {
+            "id": "parent-edgar-c-sutliff-1872-clifford-stanley-sutliff-sr-1911",
+            "parent_id": "edgar-c-sutliff-1872",
+            "child_id": "clifford-stanley-sutliff-sr-1911",
+            "relation_type": "parent",
+            "source": "NY County Marriages record (Clifford S. Sutliff son of Edgar and Olive Clute Sutliff)"
+        },
+        {
+            "id": "parent-olive-amelia-clute-sutliff-1876-clifford-stanley-sutliff-sr-1911",
+            "parent_id": "olive-amelia-clute-sutliff-1876",
+            "child_id": "clifford-stanley-sutliff-sr-1911",
+            "relation_type": "parent",
+            "source": "NY County Marriages record (Clifford S. Sutliff son of Edgar and Olive Clute Sutliff)"
+        },
+        {
+            "id": "parent-edgar-c-sutliff-1872-carl-nelson-sutliff-sr-1899",
+            "parent_id": "edgar-c-sutliff-1872",
+            "child_id": "carl-nelson-sutliff-sr-1899",
+            "relation_type": "parent",
+            "source": "Find a Grave: Carl Nelson Sutliff Sr. (parents Edgar C. and Olive Amelia Clute Sutliff)"
+        },
+        {
+            "id": "parent-olive-amelia-clute-sutliff-1876-carl-nelson-sutliff-sr-1899",
+            "parent_id": "olive-amelia-clute-sutliff-1876",
+            "child_id": "carl-nelson-sutliff-sr-1899",
+            "relation_type": "parent",
+            "source": "Find a Grave: Carl Nelson Sutliff Sr. (parents Edgar C. and Olive Amelia Clute Sutliff)"
+        },
+        {
+            "id": "spouse-edgar-c-sutliff-1872-olive-amelia-clute-sutliff-1876",
+            "parent_id": "edgar-c-sutliff-1872",
+            "child_id": "olive-amelia-clute-sutliff-1876",
+            "relation_type": "spouse",
+            "source": "Find a Grave memorials (Edgar C. Sutliff / Olive Amelia Clute Sutliff; m. ~1897)"
         }
     ],
     "events": [
@@ -1086,6 +1357,285 @@
                 {
                     "citation": "Search note: checked Holley-Gamble obit + Find a Grave memorial 170691733; no other spouses named",
                     "url": "https://www.findagrave.com/memorial/170691733/james-alva-bragg"
+                }
+            ]
+        },
+        {
+            "id": "evt-clifford-sr-birth",
+            "person_id": "clifford-stanley-sutliff-sr-1911",
+            "type": "birth",
+            "label": "Birth of Clifford Stanley Sutliff (Sr.)",
+            "date": "1911-03-27",
+            "precision": "day",
+            "place": "Summit Township, Crawford County, Pennsylvania, USA",
+            "sources": [
+                {
+                    "citation": "Find a Grave memorial: Clifford Stanley Sutliff (1911-1990)",
+                    "url": "https://www.findagrave.com/memorial/237259348/clifford-stanley-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-clifford-sr-death",
+            "person_id": "clifford-stanley-sutliff-sr-1911",
+            "type": "death",
+            "label": "Death of Clifford Stanley Sutliff (Sr.)",
+            "date": "1990-11-14",
+            "precision": "day",
+            "place": "Meadville, Crawford County, Pennsylvania, USA",
+            "sources": [
+                {
+                    "citation": "Find a Grave memorial: Clifford Stanley Sutliff (1911-1990)",
+                    "url": "https://www.findagrave.com/memorial/237259348/clifford-stanley-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-clifford-sr-ruby-marriage",
+            "person_ids": [
+                "clifford-stanley-sutliff-sr-1911",
+                "ruby-mae-geer-sutliff-1908"
+            ],
+            "type": "marriage",
+            "label": "Marriage of Clifford Stanley Sutliff and Ruby Mae Geer",
+            "date": "1929-11-21",
+            "precision": "day",
+            "place": "Chautauqua County, New York, USA",
+            "notes": "First marriage for both (per NY County Marriages record as cited on Ruby's memorial).",
+            "sources": [
+                {
+                    "citation": "Find a Grave: Ruby Mae Geer Sutliff (1908-1982) — cites NY County Marriages",
+                    "url": "https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-clifford-sr-ruby-divorce",
+            "person_ids": [
+                "clifford-stanley-sutliff-sr-1911",
+                "ruby-mae-geer-sutliff-1908"
+            ],
+            "type": "divorce",
+            "label": "Divorce of Clifford Stanley Sutliff and Ruby Mae Geer",
+            "date": "1937-10",
+            "precision": "month",
+            "notes": "Divorced Oct 1937 (per Ruby's memorial).",
+            "sources": [
+                {
+                    "citation": "Find a Grave: Ruby Mae Geer Sutliff (1908-1982)",
+                    "url": "https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-ruby-birth",
+            "person_id": "ruby-mae-geer-sutliff-1908",
+            "type": "birth",
+            "label": "Birth of Ruby Mae Geer",
+            "date": "1908-07-13",
+            "precision": "day",
+            "place": "Hallton, Pennsylvania, USA",
+            "sources": [
+                {
+                    "citation": "Find a Grave: Ruby Mae Geer Sutliff (1908-1982)",
+                    "url": "https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-ruby-death",
+            "person_id": "ruby-mae-geer-sutliff-1908",
+            "type": "death",
+            "label": "Death of Ruby Mae Geer Sutliff",
+            "date": "1982-08-17",
+            "precision": "day",
+            "place": "Meadville, Crawford County, Pennsylvania, USA",
+            "sources": [
+                {
+                    "citation": "Find a Grave: Ruby Mae Geer Sutliff (1908-1982)",
+                    "url": "https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-anna-mosier-birth",
+            "person_id": "anna-margaret-mosier-sutliff-1907",
+            "type": "birth",
+            "label": "Birth of Anna Margaret Mosier",
+            "date": "1907-04-20",
+            "precision": "day",
+            "place": "Cherrytree Township, Venango County, Pennsylvania, USA",
+            "sources": [
+                {
+                    "citation": "Find a Grave: Anna Margaret Mosier Sutliff (1907-1961)",
+                    "url": "https://www.findagrave.com/memorial/200947423/anna-margaret-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-anna-mosier-death",
+            "person_id": "anna-margaret-mosier-sutliff-1907",
+            "type": "death",
+            "label": "Death of Anna Margaret Mosier Sutliff",
+            "date": "1961-03-16",
+            "precision": "day",
+            "place": "Meadville, Crawford County, Pennsylvania, USA",
+            "sources": [
+                {
+                    "citation": "Find a Grave: Anna Margaret Mosier Sutliff (1907-1961)",
+                    "url": "https://www.findagrave.com/memorial/200947423/anna-margaret-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-anna-prall-marriage",
+            "person_ids": [
+                "anna-margaret-mosier-sutliff-1907"
+            ],
+            "type": "marriage",
+            "label": "Marriage of Anna Margaret Mosier and Clarence Albert \"Red\" Prall",
+            "date": "1926-04-17",
+            "precision": "day",
+            "place": "Jamestown, New York, USA",
+            "notes": "First marriage for both (per NY State Marriage Index cited on memorial). Spouse Clarence A. Prall not yet added as person.",
+            "sources": [
+                {
+                    "citation": "Find a Grave: Anna Margaret Mosier Sutliff (1907-1961) — cites NY State Marriage Index",
+                    "url": "https://www.findagrave.com/memorial/200947423/anna-margaret-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-edgar-sutliff-birth",
+            "person_id": "edgar-c-sutliff-1872",
+            "type": "birth",
+            "label": "Birth of Edgar C. Sutliff",
+            "date": "1872-04",
+            "precision": "month",
+            "place": "Pennsylvania, USA",
+            "sources": [
+                {
+                    "citation": "Find a Grave: Edgar C. Sutliff (1872-1944)",
+                    "url": "https://www.findagrave.com/memorial/127455777/edgar-c-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-edgar-sutliff-death",
+            "person_id": "edgar-c-sutliff-1872",
+            "type": "death",
+            "label": "Death of Edgar C. Sutliff",
+            "date": "1944",
+            "precision": "year",
+            "sources": [
+                {
+                    "citation": "Find a Grave: Edgar C. Sutliff (1872-1944)",
+                    "url": "https://www.findagrave.com/memorial/127455777/edgar-c-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-olive-clute-birth",
+            "person_id": "olive-amelia-clute-sutliff-1876",
+            "type": "birth",
+            "label": "Birth of Olive Amelia \"Birdie\" Clute",
+            "date": "1876-06-26",
+            "precision": "day",
+            "place": "Conneautville, Crawford County, Pennsylvania, USA",
+            "sources": [
+                {
+                    "citation": "Find a Grave: Olive Amelia \"Birdie\" Clute Sutliff (1876-1943)",
+                    "url": "https://www.findagrave.com/memorial/175396127/olive-amelia-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-olive-clute-death",
+            "person_id": "olive-amelia-clute-sutliff-1876",
+            "type": "death",
+            "label": "Death of Olive Amelia \"Birdie\" Clute Sutliff",
+            "date": "1943-07-09",
+            "precision": "day",
+            "place": "Meadville, Crawford County, Pennsylvania, USA",
+            "sources": [
+                {
+                    "citation": "Find a Grave: Olive Amelia \"Birdie\" Clute Sutliff (1876-1943)",
+                    "url": "https://www.findagrave.com/memorial/175396127/olive-amelia-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-edgar-olive-marriage",
+            "person_ids": [
+                "edgar-c-sutliff-1872",
+                "olive-amelia-clute-sutliff-1876"
+            ],
+            "type": "marriage",
+            "label": "Marriage of Edgar C. Sutliff and Olive Amelia Clute",
+            "date_start": "1897",
+            "date_end": "1897",
+            "precision": "approx",
+            "notes": "Married about 1897 (per Olive's Find a Grave memorial). Divorced between 1920-1930 (per memorial).",
+            "sources": [
+                {
+                    "citation": "Find a Grave: Olive Amelia \"Birdie\" Clute Sutliff (1876-1943)",
+                    "url": "https://www.findagrave.com/memorial/175396127/olive-amelia-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-edgar-olive-divorce",
+            "person_ids": [
+                "edgar-c-sutliff-1872",
+                "olive-amelia-clute-sutliff-1876"
+            ],
+            "type": "divorce",
+            "label": "Divorce of Edgar C. Sutliff and Olive Amelia Clute",
+            "date_start": "1920",
+            "date_end": "1930",
+            "precision": "range",
+            "notes": "Divorced between 1920-1930 (per Olive's Find a Grave memorial).",
+            "relative": [
+                {
+                    "relation": "after",
+                    "event_ref": "evt-edgar-olive-marriage",
+                    "notes": "After marriage ~1897."
+                }
+            ],
+            "sources": [
+                {
+                    "citation": "Find a Grave: Olive Amelia \"Birdie\" Clute Sutliff (1876-1943)",
+                    "url": "https://www.findagrave.com/memorial/175396127/olive-amelia-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-carl-sutliff-sr-birth",
+            "person_id": "carl-nelson-sutliff-sr-1899",
+            "type": "birth",
+            "label": "Birth of Carl Nelson Sutliff Sr.",
+            "date": "1899-08-12",
+            "precision": "day",
+            "place": "Pennsylvania, USA",
+            "sources": [
+                {
+                    "citation": "Find a Grave: Carl Nelson Sutliff Sr. (1899-1977)",
+                    "url": "https://www.findagrave.com/memorial/154457144/carl-nelson-sutliff"
+                }
+            ]
+        },
+        {
+            "id": "evt-carl-sutliff-sr-death",
+            "person_id": "carl-nelson-sutliff-sr-1899",
+            "type": "death",
+            "label": "Death of Carl Nelson Sutliff Sr.",
+            "date": "1977-08-29",
+            "precision": "day",
+            "place": "Meadville, Crawford County, Pennsylvania, USA",
+            "sources": [
+                {
+                    "citation": "Find a Grave: Carl Nelson Sutliff Sr. (1899-1977)",
+                    "url": "https://www.findagrave.com/memorial/154457144/carl-nelson-sutliff"
                 }
             ]
         }
