@@ -1779,6 +1779,110 @@
                     "url": null
                 }
             ]
+        },
+        {
+            "id": "matthew-sutcliffe-dean-exeter",
+            "name": "Matthew Sutcliffe (Dean of Exeter)",
+            "given_name": "Matthew",
+            "middle_name": "",
+            "family_name": "Sutcliffe",
+            "suffix": "",
+            "maiden_name": "",
+            "nickname": "",
+            "birth_year": 1550,
+            "birth_date": "1550",
+            "birth_place": "Mairoyd, Halifax parish, Yorkshire, England (about)",
+            "death_year": null,
+            "death_date": "",
+            "death_place": "England",
+            "gender": "M",
+            "generation": 15,
+            "living": false,
+            "bio": "Son of John Sutcliffe Sr. and Margaret (Owlsworth/Holdsworth) of Astey. Dean of Exeter; Archdeacon of Taunton; Provost of Chelsea; royal chaplain to Queen Elizabeth and King James. Married Anne Bradley (dau. of John Bradley, Esq. of Louth, Lincoln; Frances Fairfax of Denton). Brother of John Sutcliffe Jr. (direct ancestor line). (1909 Sutliff genealogy prefix/biography).",
+            "sources": [
+                {
+                    "citation": "Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "adam-sutcliffe-eng",
+            "name": "Adam Sutcliffe",
+            "given_name": "Adam",
+            "middle_name": "",
+            "family_name": "Sutcliffe",
+            "suffix": "",
+            "maiden_name": "",
+            "nickname": "",
+            "birth_year": null,
+            "birth_date": "",
+            "birth_place": "Mairoyd, Yorkshire, England",
+            "death_year": null,
+            "death_date": "",
+            "death_place": "Grimsby/Lincolnshire, England (reported)",
+            "gender": "M",
+            "generation": 15,
+            "living": false,
+            "bio": "Son of John Sutcliffe Sr. and Margaret (Owlsworth/Holdsworth). Moved to Grimsby, Lincolnshire; married daughter of the constable of Yorkshire. Had Judith. (1909 Sutliff genealogy prefix).",
+            "sources": [
+                {
+                    "citation": "Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "solomon-sutcliffe-eng",
+            "name": "Solomon Sutcliffe",
+            "given_name": "Solomon",
+            "middle_name": "",
+            "family_name": "Sutcliffe",
+            "suffix": "",
+            "maiden_name": "",
+            "nickname": "",
+            "birth_year": null,
+            "birth_date": "",
+            "birth_place": "Mairoyd, Yorkshire, England",
+            "death_year": null,
+            "death_date": "",
+            "death_place": "England",
+            "gender": "M",
+            "generation": 15,
+            "living": false,
+            "bio": "Son of John Sutcliffe Sr. and Margaret (Owlsworth/Holdsworth). Married Elizabeth Bradley (sister of Anne, wife of Matthew). Children named: John (Esquire of the body of King James; m. Alice Woodhouse), Lucy, Ann, Debora, Susan. (1909 Sutliff genealogy prefix).",
+            "sources": [
+                {
+                    "citation": "Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "luke-sutcliffe-eng",
+            "name": "Luke Sutcliffe",
+            "given_name": "Luke",
+            "middle_name": "",
+            "family_name": "Sutcliffe",
+            "suffix": "",
+            "maiden_name": "",
+            "nickname": "",
+            "birth_year": null,
+            "birth_date": "",
+            "birth_place": "Mairoyd, Yorkshire, England",
+            "death_year": null,
+            "death_date": "",
+            "death_place": "England",
+            "gender": "M",
+            "generation": 15,
+            "living": false,
+            "bio": "Son of John Sutcliffe Sr. and Margaret (Owlsworth/Holdsworth). Named in 1909 Sutliff genealogy prefix (no issue recorded).",
+            "sources": [
+                {
+                    "citation": "Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf",
+                    "url": null
+                }
+            ]
         }
     ],
     "relationships": [
@@ -2542,6 +2646,62 @@
             "child_id": "kirton-wife-of-john-sutcliffe-jr",
             "relation_type": "spouse",
             "source": "1909 Sutliff genealogy prefix"
+        },
+        {
+            "id": "parent-john-sutcliffe-sr-eng-adam-sutcliffe-eng",
+            "parent_id": "john-sutcliffe-sr-eng",
+            "child_id": "adam-sutcliffe-eng",
+            "relation_type": "parent",
+            "source": "1909 Sutliff genealogy prefix (England)"
+        },
+        {
+            "id": "parent-margaret-holdsworth-sutcliffe-adam-sutcliffe-eng",
+            "parent_id": "margaret-holdsworth-sutcliffe",
+            "child_id": "adam-sutcliffe-eng",
+            "relation_type": "parent",
+            "source": "1909 Sutliff genealogy prefix (England)"
+        },
+        {
+            "id": "parent-john-sutcliffe-sr-eng-matthew-sutcliffe-dean-exeter",
+            "parent_id": "john-sutcliffe-sr-eng",
+            "child_id": "matthew-sutcliffe-dean-exeter",
+            "relation_type": "parent",
+            "source": "1909 Sutliff genealogy prefix (England)"
+        },
+        {
+            "id": "parent-margaret-holdsworth-sutcliffe-matthew-sutcliffe-dean-exeter",
+            "parent_id": "margaret-holdsworth-sutcliffe",
+            "child_id": "matthew-sutcliffe-dean-exeter",
+            "relation_type": "parent",
+            "source": "1909 Sutliff genealogy prefix (England)"
+        },
+        {
+            "id": "parent-john-sutcliffe-sr-eng-solomon-sutcliffe-eng",
+            "parent_id": "john-sutcliffe-sr-eng",
+            "child_id": "solomon-sutcliffe-eng",
+            "relation_type": "parent",
+            "source": "1909 Sutliff genealogy prefix (England)"
+        },
+        {
+            "id": "parent-margaret-holdsworth-sutcliffe-solomon-sutcliffe-eng",
+            "parent_id": "margaret-holdsworth-sutcliffe",
+            "child_id": "solomon-sutcliffe-eng",
+            "relation_type": "parent",
+            "source": "1909 Sutliff genealogy prefix (England)"
+        },
+        {
+            "id": "parent-john-sutcliffe-sr-eng-luke-sutcliffe-eng",
+            "parent_id": "john-sutcliffe-sr-eng",
+            "child_id": "luke-sutcliffe-eng",
+            "relation_type": "parent",
+            "source": "1909 Sutliff genealogy prefix (England)"
+        },
+        {
+            "id": "parent-margaret-holdsworth-sutcliffe-luke-sutcliffe-eng",
+            "parent_id": "margaret-holdsworth-sutcliffe",
+            "child_id": "luke-sutcliffe-eng",
+            "relation_type": "parent",
+            "source": "1909 Sutliff genealogy prefix (England)"
         }
     ],
     "events": [
