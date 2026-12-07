@@ -6,7 +6,10 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"strings"
 	"time"
+
+	seedpkg "gitea.ffilt.us/reeds/genealogy/internal/seed"
 
 	_ "modernc.org/sqlite"
 )
@@ -161,13 +164,26 @@ CREATE TABLE IF NOT EXISTS meta (
 `
 
 func runBuild(seedPath, dbPath string) error {
-	b, err := os.ReadFile(seedPath)
-	if err != nil {
-		return fmt.Errorf("read seed: %w", err)
-	}
+	// seedPath is a YAML data directory (people/, events/, relationships.yaml, meta.yaml).
+	// A legacy seed.json file is still accepted so older checkouts keep building.
 	var seed SeedFile
-	if err := json.Unmarshal(b, &seed); err != nil {
-		return fmt.Errorf("parse seed: %w", err)
+	if fi, err := os.Stat(seedPath); err == nil && fi.IsDir() {
+		loaded, err := seedpkg.Load(seedPath)
+		if err != nil {
+			return fmt.Errorf("load yaml: %w", err)
+		}
+		if errs := seedpkg.Validate(loaded); len(errs) > 0 {
+			return fmt.Errorf("seed validation failed (%d problems):\n  %s", len(errs), strings.Join(errs, "\n  "))
+		}
+		seed = fromPkg(loaded)
+	} else {
+		b, err := os.ReadFile(seedPath)
+		if err != nil {
+			return fmt.Errorf("read seed: %w", err)
+		}
+		if err := json.Unmarshal(b, &seed); err != nil {
+			return fmt.Errorf("parse seed: %w", err)
+		}
 	}
 	if err := os.MkdirAll(filepath.Dir(dbPath), 0o755); err != nil {
 		return fmt.Errorf("mkdir db dir: %w", err)
@@ -405,4 +421,35 @@ func inferPrecision(e SeedEvent) string {
 		return "relative"
 	}
 	return "unknown"
+}
+
+// fromPkg converts the validated YAML seed into the build's SeedFile shape.
+func fromPkg(in *seedpkg.Seed) SeedFile {
+	out := SeedFile{Meta: in.Meta}
+	for _, p := range in.People {
+		sp := SeedPerson{ID: p.ID, Name: p.Name, GivenName: p.GivenName, MiddleName: p.MiddleName, FamilyName: p.FamilyName,
+			MaidenName: p.MaidenName, Nickname: p.Nickname, Suffix: p.Suffix, BirthYear: p.BirthYear, BirthDate: p.BirthDate,
+			BirthPlace: p.BirthPlace, DeathYear: p.DeathYear, DeathDate: p.DeathDate, DeathPlace: p.DeathPlace, Gender: p.Gender,
+			Bio: p.Bio, Generation: p.Generation, Living: p.Living}
+		for _, s := range p.Sources {
+			sp.Sources = append(sp.Sources, SeedSource{Citation: s.Citation, URL: s.URL})
+		}
+		out.People = append(out.People, sp)
+	}
+	for _, r := range in.Relationships {
+		out.Relationships = append(out.Relationships, SeedRel{ID: r.ID, ParentID: r.ParentID, ChildID: r.ChildID, RelationType: r.RelationType, Source: r.Source})
+	}
+	for _, e := range in.Events {
+		se := SeedEvent{ID: e.ID, PersonID: e.PersonID, PersonIDs: e.PersonIDs, Type: e.Type, Label: e.Label, Date: e.Date,
+			DateStart: e.DateStart, DateEnd: e.DateEnd, Precision: e.Precision, Status: e.Status, Confidence: e.Confidence,
+			Place: e.Place, Notes: e.Notes, SortDate: e.SortDate}
+		for _, r := range e.Relative {
+			se.Relative = append(se.Relative, EventRelative{Relation: r.Relation, EventRef: r.EventRef, Notes: r.Notes})
+		}
+		for _, s := range e.Sources {
+			se.Sources = append(se.Sources, SeedSource{Citation: s.Citation, URL: s.URL})
+		}
+		out.Events = append(out.Events, se)
+	}
+	return out
 }

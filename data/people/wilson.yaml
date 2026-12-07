@@ -1,0 +1,25 @@
+people:
+- id: katherine-wilson
+  name: Katherine Wilson
+  given_name: Katherine
+  family_name: Wilson
+  maiden_name: Sutliff
+  gender: F
+  generation: 1
+  bio: Daughter of Clifford Sutliff Jr. and Frances (Johnson) Sutliff; sister of Alec David Sutliff; aunt of Reed. Married
+    to John Wilson.
+  living: null
+  sources:
+  - citation: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+    url: https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff
+- id: john-wilson
+  name: John Wilson
+  given_name: John
+  family_name: Wilson
+  gender: M
+  generation: 1
+  bio: Husband of Katherine (Sutliff) Wilson.
+  living: null
+  sources:
+  - citation: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+    url: https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff

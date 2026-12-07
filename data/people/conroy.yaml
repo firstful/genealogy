@@ -1,0 +1,27 @@
+people:
+- id: james-conroy
+  name: James Conroy
+  given_name: James
+  family_name: Conroy
+  birth_year: null
+  birth_place: null
+  gender: M
+  generation: 2
+  bio: Maternal grandfather of Reed Sutliff (father of Peggy S. Sutliff).
+  living: null
+  sources:
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06
+    url: null
+- id: virginia-conroy
+  name: Virginia Conroy
+  given_name: Virginia
+  family_name: Conroy
+  birth_year: null
+  birth_place: null
+  gender: F
+  generation: 2
+  bio: Maternal grandmother of Reed Sutliff (mother of Peggy S. Sutliff).
+  living: null
+  sources:
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06
+    url: null

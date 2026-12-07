@@ -1,0 +1,13 @@
+meta:
+  project: Sutliff Family Genealogy
+  root_person_id: reed-sutliff-1996
+  notes: 'Exploratory expansion: Sutliff line extended to Edgar C. Sutliff and Olive Amelia (Clute) Sutliff via NY marriage
+    record plus Find a Grave. Clifford Jr/Sr distinction clarified. Data-only; not deployed.'
+  surname_origin_sources: https://en.wikipedia.org/wiki/Sutcliffe ; https://www.surnamedb.com/Surname/Sutcliffe
+  updated_at: '2026-12-07'
+  schema_notes: 'life_events supports exact dates (date+precision=day/month/year), ranges (date_start/date_end, precision=range),
+    approximate/unknown, relative constraints (relative[].relation before/after/on_or_before/on_or_after/circa/during/same_as
+    referencing event_ref). Ambiguity: use multiple events with status=primary|alternate|disputed|retracted and confidence=confirmed|high|medium|low|unconfirmed|unknown;
+    keep conflicting claims as separate cited events.'
+  sutliff_lineage_source: Samuel Milton Sutliff Jr., A History of the American and Puritanical Family of Sutliff or Sutliffe,
+    Spelled Sutcliffe in England (Kelmscott Press, 1909) — treated as authoritative for Sutliff line; PDF stored at sources/Sutliff-American-Puritanical-Family-History-1909.pdf

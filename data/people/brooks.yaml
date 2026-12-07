@@ -1,0 +1,15 @@
+people:
+- id: lucinda-brooks
+  name: Lucinda Brooks
+  given_name: Lucinda
+  family_name: Brooks
+  birth_year: null
+  birth_place: null
+  gender: F
+  generation: 3
+  bio: Mother of James Alva Bragg. Of Zanesfield, OH (2016).
+  living: null
+  sources:
+  - citation: 'Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016) — survived by mother Lucinda Brooks of Zanesfield,
+      OH'
+    url: https://www.holleygamble.com/obituaries/james-bragg

@@ -1,0 +1,105 @@
+people:
+- id: james-alva-bragg-1951
+  name: James Alva Bragg
+  given_name: James
+  middle_name: Alva
+  family_name: Bragg
+  birth_year: 1951
+  birth_date: '1951-08-22'
+  death_year: 2016
+  death_date: '2016-09-27'
+  birth_place: Knoxville, Tennessee, USA
+  death_place: Clinton, Tennessee, USA
+  gender: M
+  generation: 2
+  bio: Maternal grandfather of Emilee Mae (Jackson) Sutliff (father of Tawnya Jackson). US Air Force veteran. Of Clinton,
+    TN. Obituary (2016) names wife Joyce Bragg and children Jason, Tawnya (Jackson), Tina; family reports James had several
+    wives and that Joyce was not the biological mother of Tawnya and had no children with James (details unconfirmed; other
+    spouse names not found in public sources searched).
+  living: false
+  sources:
+  - citation: 'Obituary: James Alva Bragg (Holley-Gamble Funeral Home, Sep 27, 2016)'
+    url: https://www.holleygamble.com/obituaries/james-bragg
+  - citation: 'Find a Grave memorial: James Alva Bragg (1951-2016)'
+    url: https://www.findagrave.com/memorial/170691733/james-alva-bragg
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06 — reports several wives; no children with Joyce to his
+      knowledge
+    url: null
+- id: joyce-bragg
+  name: Joyce Bragg
+  given_name: Joyce
+  family_name: Bragg
+  birth_year: null
+  birth_place: null
+  gender: F
+  generation: 2
+  bio: Wife of James Alva Bragg at time of his death (Clinton, TN, 2016). Step-mother of Tawnya (Bragg) Jackson per family.
+    No children with James Alva Bragg per family knowledge (unconfirmed).
+  living: null
+  sources:
+  - citation: 'Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016) — survived by wife Joyce Bragg'
+    url: https://www.holleygamble.com/obituaries/james-bragg
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06 — step-mother of Tawnya; no kids with Joyce to his knowledge
+    url: null
+- id: daniel-bragg
+  name: Daniel Bragg
+  given_name: Daniel
+  family_name: Bragg
+  birth_year: null
+  gender: M
+  generation: 3
+  bio: Father of James Alva Bragg. Predeceased James (d. before 2016).
+  living: false
+  sources:
+  - citation: 'Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016) — preceded in death by father Daniel Bragg'
+    url: https://www.holleygamble.com/obituaries/james-bragg
+- id: ronald-bragg
+  name: Ronald Bragg
+  given_name: Ronald
+  family_name: Bragg
+  gender: M
+  generation: 2
+  bio: Brother of James Alva Bragg. Of Dublin, OH (2016).
+  living: null
+  sources:
+  - citation: 'Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016)'
+    url: https://www.holleygamble.com/obituaries/james-bragg
+- id: patricia-bragg
+  name: Patricia Bragg
+  given_name: Patricia
+  family_name: Bragg
+  gender: F
+  generation: 2
+  bio: Sister of James Alva Bragg. Of Ohio (2016).
+  living: null
+  sources:
+  - citation: 'Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016)'
+    url: https://www.holleygamble.com/obituaries/james-bragg
+- id: jason-bragg
+  name: Jason Bragg
+  given_name: Jason
+  family_name: Bragg
+  gender: M
+  generation: 1
+  bio: Son of James Alva Bragg; brother of Tawnya Jackson. Of Knoxville, TN (2016). Mother not confirmed in public sources
+    reviewed; Joyce Bragg was James's wife at death but family reports no children with Joyce.
+  living: null
+  sources:
+  - citation: 'Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016) — names child'
+    url: https://www.holleygamble.com/obituaries/james-bragg
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06 — no kids with Joyce to his knowledge; mother unconfirmed
+    url: null
+- id: tina-bragg
+  name: Tina Bragg
+  given_name: Tina
+  family_name: Bragg
+  gender: F
+  generation: 1
+  bio: Daughter of James Alva Bragg; sister of Tawnya Jackson. Of Lakeview, OH (2016). Mother not confirmed in public sources
+    reviewed; Joyce Bragg was James's wife at death but family reports no children with Joyce.
+  living: null
+  sources:
+  - citation: 'Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016) — names child'
+    url: https://www.holleygamble.com/obituaries/james-bragg
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06 — no kids with Joyce to his knowledge; mother unconfirmed
+    url: null

@@ -4,3 +4,4 @@ data/genealogy.sqlite
 data/genealogy.sqlite.tmp
 vendor
 *.md
+sources

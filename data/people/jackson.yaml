@@ -1,0 +1,35 @@
+people:
+- id: thomas-lane-jackson
+  name: Thomas Lane Jackson
+  given_name: Thomas
+  middle_name: Lane
+  family_name: Jackson
+  birth_year: null
+  birth_place: null
+  gender: M
+  generation: 1
+  bio: Father of Emilee Mae (Jackson) Sutliff. Husband of Tawnya (Bragg) Jackson; Columbus, OH area.
+  living: null
+  sources:
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06
+    url: null
+  - citation: 'Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016) — lists son-in-law Tom Jackson'
+    url: https://www.holleygamble.com/obituaries/james-bragg
+- id: tawnya-jackson
+  name: Tawnya Jackson
+  given_name: Tawnya
+  family_name: Jackson
+  birth_year: null
+  birth_place: Ohio, USA
+  gender: F
+  generation: 1
+  bio: Mother of Emilee Mae (Jackson) Sutliff. Daughter of James Alva Bragg and Martha Colegrove (biological, per family);
+    step-daughter of Joyce Bragg (James's wife at death, per obit/family). Married to Thomas Lane Jackson; Columbus, OH area.
+  living: true
+  sources:
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06
+    url: null
+  - citation: 'Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016) — lists daughter Tawnya Jackson & husband Tom
+      of Columbus, OH'
+    url: https://www.holleygamble.com/obituaries/james-bragg
+  maiden_name: Bragg

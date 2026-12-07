@@ -1,0 +1,1108 @@
+people:
+- id: reed-sutliff-1996
+  name: Reed Conroy Sutliff
+  given_name: Reed
+  middle_name: Conroy
+  family_name: Sutliff
+  birth_year: 1996
+  birth_place: Pickerington, Ohio, USA
+  gender: M
+  generation: 0
+  bio: Root person for this family tree. Grew up in the Pickerington, Ohio area.
+  living: true
+  sources:
+  - citation: Public records index (FastPeopleSearch), accessed 2026-12-06
+    url: https://www.fastpeoplesearch.com/name/reed-sutliff_pickerington-oh
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06
+    url: null
+- id: emilee-jackson-sutliff
+  name: Emilee Mae Sutliff
+  given_name: Emilee
+  middle_name: Mae
+  family_name: Sutliff
+  maiden_name: Jackson
+  birth_year: null
+  birth_place: null
+  gender: F
+  generation: 0
+  bio: 'Wife of Reed Sutliff (maiden name: Emilee Mae Jackson).'
+  living: true
+  sources:
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06
+    url: null
+- id: alec-sutliff-1963
+  name: Alec David Sutliff
+  given_name: Alec
+  middle_name: David
+  family_name: Sutliff
+  birth_year: 1963
+  birth_place: Ohio, USA
+  gender: M
+  generation: 1
+  bio: Father of Reed Sutliff (Sutliff/paternal line). Son of Clifford Stanley Sutliff Jr. and Frances Lonnelle "Nell" (Johnson)
+    Sutliff. Westerville/Galena, Ohio area.
+  living: true
+  sources:
+  - citation: Public records index (FastPeopleSearch), accessed 2026-12-06
+    url: https://www.fastpeoplesearch.com/name/alec-sutliff_westerville-oh
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06
+    url: null
+- id: peggy-sutliff-1963
+  name: Peggy S. Sutliff
+  given_name: Peggy
+  family_name: Sutliff
+  birth_year: 1963
+  birth_place: Ohio, USA
+  gender: F
+  generation: 1
+  bio: Mother of Reed Sutliff (Conroy/maternal line). Daughter of James Conroy and Virginia Conroy. Galena, Ohio area.
+  living: true
+  sources:
+  - citation: Public records index (FastPeopleSearch), accessed 2026-12-06
+    url: https://www.fastpeoplesearch.com/name/peggy-sutliff_galena-oh
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06
+    url: null
+- id: jill-sutliff
+  name: Jill Sutliff
+  given_name: Jill
+  family_name: Sutliff
+  birth_year: null
+  birth_place: Ohio, USA
+  gender: F
+  generation: 0
+  bio: Daughter of Alec David Sutliff and Peggy S. Sutliff; sister of Reed Sutliff. (Confirmed in Frances Sutliff obituary
+    as grandchild.)
+  living: true
+  sources:
+  - citation: Public records index (FastPeopleSearch), accessed 2026-12-06
+    url: https://www.fastpeoplesearch.com/name/jill-sutliff_oh
+  - citation: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+    url: https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff
+- id: clifford-stanley-sutliff
+  name: Clifford Stanley Sutliff, Jr.
+  given_name: Clifford
+  middle_name: Stanley
+  family_name: Sutliff
+  birth_year: null
+  birth_place: null
+  gender: M
+  generation: 2
+  bio: Paternal grandfather of Reed Conroy Sutliff. Son of Clifford Stanley Sutliff (1911-1990) and Ruby Mae (Geer) Sutliff
+    (per NY marriage record / Ruby's obit). Married Frances Lonnelle "Nell" (Johnson) Sutliff on 1957-05-08 (per Frances's
+    obit). Of Meadville/Pittsburgh area, PA. Birth/death dates not confirmed in public sources reviewed.
+  living: null
+  sources:
+  - citation: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (married Clifford Sutliff, Jr.
+      May 8, 1957)'
+    url: https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff
+  - citation: 'Find a Grave: Ruby Mae Geer Sutliff (1908-1982) — names son Clifford Sutliff Jr. of Pittsburgh; marriage record
+      names Clifford S. Sutliff, son of Edgar and Olive Clute Sutliff'
+    url: https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06 — middle name Stanley; paternal grandfather
+    url: null
+  death_year: null
+  death_place: null
+  suffix: Jr.
+- id: frances-lonnelle-sutliff
+  name: Frances Lonnelle "Nell" Sutliff
+  given_name: Frances
+  middle_name: Lonnelle
+  family_name: Sutliff
+  birth_year: 1936
+  birth_place: Meadville, Pennsylvania, USA
+  gender: F
+  generation: 2
+  bio: Paternal grandmother of Reed Sutliff (mother of Alec David Sutliff). Born in Meadville, PA; Meadville HS (1954); Keystone
+    Junior College (Medical Secretary). Medical Secretary at Suburban General Hospital; co-owner of Strawberry Patch (Bellevue).
+    Member of St. Stephen’s Church, Sewickley. Married Clifford Stanley Sutliff Jr. on 1957-05-08.
+  living: false
+  sources:
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06
+    url: null
+  - citation: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+    url: https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff
+  maiden_name: Johnson
+  nickname: Nell
+  birth_date: '1936-07-23'
+  death_year: 2025
+  death_date: '2025-03-30'
+  death_place: Sewickley, Pennsylvania, USA
+- id: eric-sutliff
+  name: Eric Sutliff
+  given_name: Eric
+  family_name: Sutliff
+  gender: M
+  generation: 1
+  bio: Son of Clifford Sutliff Jr. and Frances (Johnson) Sutliff; brother of Alec David Sutliff; uncle of Reed.
+  living: null
+  sources:
+  - citation: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+    url: https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff
+- id: clifford-stanley-sutliff-sr-1911
+  name: Clifford Stanley Sutliff
+  given_name: Clifford
+  middle_name: Stanley
+  family_name: Sutliff
+  maiden_name: ''
+  nickname: ''
+  suffix: Sr.
+  birth_year: 1911
+  birth_date: '1911-03-27'
+  birth_place: Summit Township, Crawford County, Pennsylvania, USA
+  death_year: 1990
+  death_date: '1990-11-14'
+  death_place: Meadville, Crawford County, Pennsylvania, USA
+  gender: M
+  bio: 'Great-grandfather of Reed Conroy Sutliff. Son of Edgar Chauncy Sutliff and Olive Amelia (Clute) Sutliff (per NY County
+    marriage record). Married Ruby Mae Geer 1929-11-21 (Chautauqua Co, NY; divorced Oct 1937); later married Anna Margaret
+    (Mosier) Prall/Sutliff. Buried Roselawn Memorial Gardens, Meadville PA. NOTE: Birth date conflict — Find a Grave gives
+    1911-03-27; family/FamSearch lead reported by Reed gives 1910-03-27 (Harmonsburg area). Keep 1911-03-27 as primary (Find
+    a Grave) until confirmed.'
+  generation: 3
+  living: false
+  sources:
+  - citation: 'Find a Grave memorial: Clifford Stanley Sutliff (1911-1990), Roselawn Memorial Gardens, Meadville PA'
+    url: https://www.findagrave.com/memorial/237259348/clifford-stanley-sutliff
+  - citation: 'NY County Marriages record (as cited on Ruby Mae Geer Sutliff Find a Grave): Clifford S. Sufliff, son of Edgar
+      and Olive Clute Sutliff, m. Ruby Mae Geer 1929-11-21'
+    url: https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff
+  - citation: 'Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): gives Clifford Stanley Sutliff Sr. birth 1910-03-27
+      (conflicts with Find a Grave 1911-03-27); Harmonsburg area.'
+    url: null
+- id: ruby-mae-geer-sutliff-1908
+  name: Ruby Mae (Geer) Sutliff
+  given_name: Ruby
+  middle_name: Mae
+  family_name: Sutliff
+  maiden_name: Geer
+  nickname: ''
+  suffix: ''
+  birth_year: 1908
+  birth_date: '1908-07-13'
+  birth_place: Hallton, Pennsylvania, USA
+  death_year: 1982
+  death_date: '1982-08-17'
+  death_place: Meadville, Crawford County, Pennsylvania, USA
+  gender: F
+  bio: Great-grandmother of Reed Conroy Sutliff. Daughter of Perry Everett Geer and Edith Emily (Ecklund) Geer. Married Clifford
+    S. Sutliff 1929-11-21 (Chautauqua Co, NY); divorced Oct 1937. Children included Clifford Sutliff Jr. (Pittsburgh) and
+    Shirley (Sutliff) Baker (Meadville) per obit.
+  generation: 3
+  living: false
+  sources:
+  - citation: 'Find a Grave memorial: Ruby Mae Geer Sutliff (1908-1982), Lake City Cemetery, PA (includes obit/marriage notes)'
+    url: https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff
+- id: anna-margaret-mosier-sutliff-1907
+  name: Anna Margaret (Mosier) Sutliff
+  given_name: Anna
+  middle_name: Margaret
+  family_name: Sutliff
+  maiden_name: Mosier
+  nickname: ''
+  suffix: ''
+  birth_year: 1907
+  birth_date: '1907-04-20'
+  birth_place: Cherrytree Township, Venango County, Pennsylvania, USA
+  death_year: 1961
+  death_date: '1961-03-16'
+  death_place: Meadville, Crawford County, Pennsylvania, USA
+  gender: F
+  bio: Second wife of Clifford Stanley Sutliff (1911-1990) (per Find a Grave). Daughter of James Harvey Mosier and Bertha
+    M. (Snyder) Mosier. Previously married Clarence Albert "Red" Prall (1926).
+  generation: 3
+  living: false
+  sources:
+  - citation: 'Find a Grave memorial: Anna Margaret Mosier Sutliff (1907-1961), Roselawn Memorial Gardens'
+    url: https://www.findagrave.com/memorial/200947423/anna-margaret-sutliff
+- id: shirley-sutliff-baker
+  name: Shirley (Sutliff) Baker
+  given_name: Shirley
+  middle_name: ''
+  family_name: Baker
+  maiden_name: Sutliff
+  nickname: ''
+  suffix: ''
+  birth_year: null
+  birth_date: ''
+  birth_place: ''
+  death_year: null
+  death_date: ''
+  death_place: ''
+  gender: F
+  bio: Daughter of Clifford Stanley Sutliff (1911-1990) and Ruby Mae (Geer) Sutliff; sister of Clifford Stanley Sutliff Jr.
+    Of Meadville, PA (per Ruby's 1982 obit). Details unconfirmed.
+  generation: 2
+  living: null
+  sources:
+  - citation: 'Find a Grave: Ruby Mae Geer Sutliff obituary text (survived by daughter Shirley Baker of Meadville)'
+    url: https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff
+- id: edgar-c-sutliff-1872
+  name: Edgar C. Sutliff
+  given_name: Edgar
+  middle_name: C.
+  family_name: Sutliff
+  maiden_name: ''
+  nickname: ''
+  suffix: ''
+  birth_year: 1872
+  birth_date: '1872-04-27'
+  birth_place: Summit Township, Crawford County, Pennsylvania, USA
+  death_year: 1944
+  death_date: '1944'
+  death_place: ''
+  gender: M
+  bio: '2nd-great-grandfather of Reed Conroy Sutliff (Sutliff line). Son of Chauncey Rogers Sutliff and Hannah T. (Garwood)
+    Sutliff. Married Olive Amelia "Birdie" (Clute) 1893-09-28. (1909 Sutliff genealogy #1382; death year from Find a Grave/family
+    records).'
+  generation: 4
+  living: false
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+  - citation: 'Find a Grave memorial: Edgar C. Sutliff (1872-1944)'
+    url: https://www.findagrave.com/memorial/127455777/edgar-c-sutliff
+- id: olive-amelia-clute-sutliff-1876
+  name: Olive Amelia "Birdie" (Clute) Sutliff
+  given_name: Olive
+  middle_name: Amelia
+  family_name: Sutliff
+  maiden_name: Clute
+  nickname: Birdie
+  suffix: ''
+  birth_year: 1876
+  birth_date: '1876-06-26'
+  birth_place: Conneautville, Crawford County, Pennsylvania, USA
+  death_year: 1943
+  death_date: '1943-07-09'
+  death_place: Meadville, Crawford County, Pennsylvania, USA
+  gender: F
+  bio: '2nd-great-grandmother of Reed Conroy Sutliff. Daughter of Nixon M. Clute and Olive Amelia (Munger) Clute. Married
+    Edgar C. Sutliff 1893-09-28 (per 1909 Sutliff genealogy #1382); divorced between 1920-1930 (per Find a Grave note).'
+  generation: 4
+  living: false
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+  - citation: 'Find a Grave memorial: Olive Amelia "Birdie" Clute Sutliff (1876-1943)'
+    url: https://www.findagrave.com/memorial/175396127/olive-amelia-sutliff
+- id: carl-nelson-sutliff-sr-1899
+  name: Carl Nelson Sutliff, Sr.
+  given_name: Carl
+  middle_name: Nelson
+  family_name: Sutliff
+  maiden_name: ''
+  nickname: ''
+  suffix: Sr.
+  birth_year: 1899
+  birth_date: '1899-08-12'
+  birth_place: Conneautville, Pennsylvania, USA
+  death_year: 1977
+  death_date: '1977-08-29'
+  death_place: Meadville, Crawford County, Pennsylvania, USA
+  gender: M
+  bio: 'Son of Edgar C. Sutliff (#1382) and Olive Amelia (Clute) Sutliff. (1909 Sutliff genealogy #1386). Later married Ida
+    Eleanor (Sidler) Sutliff; son Richard A. "Dick" Sutliff.'
+  generation: 3
+  living: false
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+  - citation: 'Find a Grave memorial: Carl Nelson Sutliff Sr. (1899-1977)'
+    url: https://www.findagrave.com/memorial/154457144/carl-nelson-sutliff
+- id: ida-eleanor-sidler-sutliff-1895
+  name: Ida Eleanor (Sidler) Sutliff
+  given_name: Ida
+  middle_name: Eleanor
+  family_name: Sutliff
+  maiden_name: Sidler
+  nickname: ''
+  suffix: ''
+  birth_year: 1895
+  birth_date: '1895'
+  birth_place: ''
+  death_year: 1984
+  death_date: '1984'
+  death_place: ''
+  gender: F
+  bio: Wife of Carl Nelson Sutliff Sr.
+  generation: 3
+  living: false
+  sources:
+  - citation: 'Find a Grave: Carl Nelson Sutliff Sr. (1899-1977) — names spouse Ida Eleanor Sidler Sutliff'
+    url: https://www.findagrave.com/memorial/154457144/carl-nelson-sutliff
+- id: richard-a-sutliff-1927
+  name: Richard A. "Dick" Sutliff
+  given_name: Richard
+  middle_name: A.
+  family_name: Sutliff
+  maiden_name: ''
+  nickname: Dick
+  suffix: ''
+  birth_year: 1927
+  birth_date: '1927'
+  birth_place: ''
+  death_year: 2022
+  death_date: '2022'
+  death_place: ''
+  gender: M
+  bio: Son of Carl Nelson Sutliff Sr. and Ida Eleanor (Sidler) Sutliff.
+  generation: 2
+  living: false
+  sources:
+  - citation: 'Find a Grave: Carl Nelson Sutliff Sr. (1899-1977) — names child Richard A. "Dick" Sutliff'
+    url: https://www.findagrave.com/memorial/154457144/carl-nelson-sutliff
+- id: chauncey-rogers-sutliff
+  name: Chauncey Rogers Sutliff
+  given_name: Chauncey
+  middle_name: Rogers
+  family_name: Sutliff
+  maiden_name: ''
+  nickname: ''
+  suffix: ''
+  birth_year: 1838
+  birth_date: '1838-04-16'
+  birth_place: Conneautville, Pennsylvania, USA
+  death_year: null
+  death_date: ''
+  death_place: ''
+  gender: M
+  bio: '3rd-great-grandfather of Reed Conroy Sutliff (Sutliff line). Son of Samuel Curtiss Sutliff and Sarah M. (Wier) Sutliff.
+    Married Hannah T. Garwood 1858-06-21 Summit Twp, Crawford Co, PA. Lived Conneautville, PA. (1909 Sutliff genealogy #1363).'
+  generation: 5
+  living: false
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+  - citation: Family-reported/FamSearch/census lead (Reed Sutliff, 2026-12-07) — corroborates family grouping.
+    url: null
+- id: sarah-m-wier-sutliff-1812
+  name: Sarah M. (Wier) Sutliff
+  given_name: Sarah
+  middle_name: M.
+  family_name: Sutliff
+  maiden_name: Wier
+  nickname: ''
+  suffix: ''
+  birth_year: 1812
+  birth_date: '1812-07-08'
+  birth_place: Dryden, New York, USA
+  death_year: 1850
+  death_date: '1850-12-10'
+  death_place: ''
+  gender: F
+  bio: Wife of Samuel Curtiss Sutliff (#929); mother of Chauncey Rogers Sutliff. (1909 Sutliff genealogy).
+  generation: 6
+  living: false
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: hannah-t-garwood-sutliff-1837
+  name: Hannah T. (Garwood) Sutliff
+  given_name: Hannah
+  middle_name: T.
+  family_name: Sutliff
+  maiden_name: Garwood
+  nickname: ''
+  suffix: ''
+  birth_year: 1837
+  birth_date: '1837-12-31'
+  birth_place: ''
+  death_year: null
+  death_date: ''
+  death_place: ''
+  gender: F
+  bio: Wife of Chauncey Rogers Sutliff (#1363). Married 1858-06-21 in Summit Township, Crawford County, PA. (1909 Sutliff
+    genealogy).
+  generation: 5
+  living: false
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: herman-sutliff-1861
+  name: Herman Sutliff
+  given_name: Herman
+  middle_name: ''
+  family_name: Sutliff
+  maiden_name: ''
+  nickname: ''
+  suffix: ''
+  birth_year: 1861
+  birth_date: '1861'
+  birth_place: Crawford County, Pennsylvania, USA (reported)
+  death_year: null
+  death_date: ''
+  death_place: ''
+  gender: M
+  bio: Son of Chauncey Rogers Sutliff and Hannah T. (Garwood) Sutliff. (Reported by Reed/FamSearch lead; details unverified.)
+  generation: 4
+  living: false
+  sources:
+  - citation: 'Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): child of Chauncey Rogers Sutliff and Hannah T. Garwood.'
+    url: null
+- id: julia-m-sutliff-1864
+  name: Julia M. Sutliff
+  given_name: Julia
+  middle_name: M.
+  family_name: Sutliff
+  maiden_name: ''
+  nickname: ''
+  suffix: ''
+  birth_year: 1864
+  birth_date: '1864'
+  birth_place: Crawford County, Pennsylvania, USA (reported)
+  death_year: null
+  death_date: ''
+  death_place: ''
+  gender: F
+  bio: Daughter of Chauncey Rogers Sutliff and Hannah T. (Garwood) Sutliff. (Reported by Reed/FamSearch lead; details unverified.)
+  generation: 4
+  living: false
+  sources:
+  - citation: 'Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): child of Chauncey Rogers Sutliff and Hannah T. Garwood.'
+    url: null
+- id: esther-b-sutliff-1866
+  name: Esther B. Sutliff
+  given_name: Esther
+  middle_name: B.
+  family_name: Sutliff
+  maiden_name: ''
+  nickname: ''
+  suffix: ''
+  birth_year: 1866
+  birth_date: '1866'
+  birth_place: Crawford County, Pennsylvania, USA (reported)
+  death_year: null
+  death_date: ''
+  death_place: ''
+  gender: F
+  bio: Daughter of Chauncey Rogers Sutliff and Hannah T. (Garwood) Sutliff. (Reported by Reed/FamSearch lead; details unverified.)
+  generation: 4
+  living: false
+  sources:
+  - citation: 'Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): child of Chauncey Rogers Sutliff and Hannah T. Garwood.'
+    url: null
+- id: forest-l-sutliff-1877
+  name: Forest L. Sutliff
+  given_name: Forest
+  middle_name: L.
+  family_name: Sutliff
+  maiden_name: ''
+  nickname: ''
+  suffix: ''
+  birth_year: 1877
+  birth_date: '1877'
+  birth_place: Crawford County, Pennsylvania, USA (reported)
+  death_year: null
+  death_date: ''
+  death_place: ''
+  gender: M
+  bio: Son of Chauncey Rogers Sutliff and Hannah T. (Garwood) Sutliff. (Reported by Reed/FamSearch lead; details unverified.)
+  generation: 4
+  living: false
+  sources:
+  - citation: 'Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): child of Chauncey Rogers Sutliff and Hannah T. Garwood.'
+    url: null
+- id: herman-sutliff-1895
+  name: Herman Sutliff
+  given_name: Herman
+  middle_name: ''
+  family_name: Sutliff
+  maiden_name: ''
+  nickname: ''
+  suffix: ''
+  birth_year: 1895
+  birth_date: '1895-09-02'
+  birth_place: Conneautville, Pennsylvania, USA
+  death_year: null
+  death_date: ''
+  death_place: ''
+  gender: M
+  bio: 'Son of Edgar C. Sutliff (#1382) and Olive Amelia (Clute) Sutliff. (1909 Sutliff genealogy #1384).'
+  generation: 3
+  living: false
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: elton-r-sutliff-1897
+  name: Elton R. Sutliff
+  given_name: Elton
+  middle_name: R.
+  family_name: Sutliff
+  maiden_name: ''
+  nickname: ''
+  suffix: ''
+  birth_year: 1897
+  birth_date: '1897-12-04'
+  birth_place: Conneautville, Pennsylvania, USA
+  death_year: null
+  death_date: ''
+  death_place: ''
+  gender: M
+  bio: 'Son of Edgar C. Sutliff (#1382) and Olive Amelia (Clute) Sutliff. (1909 Sutliff genealogy #1385).'
+  generation: 3
+  living: false
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: ralph-e-sutliff-1902
+  name: Ralph E. Sutliff
+  given_name: Ralph
+  middle_name: E.
+  family_name: Sutliff
+  maiden_name: ''
+  nickname: ''
+  suffix: ''
+  birth_year: 1902
+  birth_date: '1902-07-08'
+  birth_place: Conneautville, Pennsylvania, USA
+  death_year: null
+  death_date: ''
+  death_place: ''
+  gender: M
+  bio: 'Son of Edgar C. Sutliff (#1382) and Olive Amelia (Clute) Sutliff. (1909 Sutliff genealogy #1387).'
+  generation: 3
+  living: false
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: milford-c-sutliff-1905
+  name: Milford C. Sutliff
+  given_name: Milford
+  middle_name: C.
+  family_name: Sutliff
+  maiden_name: ''
+  nickname: ''
+  suffix: ''
+  birth_year: 1905
+  birth_date: '1905-06-27'
+  birth_place: Conneautville, Pennsylvania, USA
+  death_year: null
+  death_date: ''
+  death_place: ''
+  gender: M
+  bio: 'Son of Edgar C. Sutliff (#1382) and Olive Amelia (Clute) Sutliff. (1909 Sutliff genealogy #1388).'
+  generation: 3
+  living: false
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: velma-a-sutliff-1908
+  name: Velma A. Sutliff
+  given_name: Velma
+  middle_name: A.
+  family_name: Sutliff
+  maiden_name: ''
+  nickname: ''
+  suffix: ''
+  birth_year: 1908
+  birth_date: '1908-01-27'
+  birth_place: Conneautville, Pennsylvania, USA
+  death_year: null
+  death_date: ''
+  death_place: ''
+  gender: F
+  bio: 'Daughter of Edgar C. Sutliff (#1382) and Olive Amelia (Clute) Sutliff. (1909 Sutliff genealogy #1389).'
+  generation: 3
+  living: false
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: samuel-curtiss-sutliff-1811
+  name: Samuel Curtiss Sutliff
+  given_name: Samuel
+  middle_name: Curtiss
+  family_name: Sutliff
+  suffix: ''
+  maiden_name: ''
+  nickname: ''
+  birth_year: 1811
+  birth_date: '1811-03-05'
+  birth_place: Dryden, New York, USA
+  death_year: 1847
+  death_date: '1847-12-18'
+  death_place: Conneautville, Pennsylvania, USA
+  gender: M
+  generation: 6
+  living: false
+  bio: '4th-great-grandfather of Reed Conroy Sutliff. Son of David Sutliff (#909) and Sylvia (Case) Tuller. Carpenter. Married
+    Sarah M. Wier 1831-02-22. (1909 Sutliff genealogy #929).'
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: david-sutliff-1760
+  name: David Sutliff
+  given_name: David
+  middle_name: ''
+  family_name: Sutliff
+  suffix: ''
+  maiden_name: ''
+  nickname: ''
+  birth_year: 1760
+  birth_date: '1760-07-16'
+  birth_place: Durham, Connecticut, USA
+  death_year: 1843
+  death_date: 1843-05
+  death_place: Vernon, Trumbull County, Ohio, USA
+  gender: M
+  generation: 7
+  living: false
+  bio: '5th-great-grandfather of Reed Conroy Sutliff. Son of Samuel Sutliff (#56) and Eunice (Curtiss) Sutliff. Revolutionary
+    War service (short levy). Married (1) Jemima Williams 1786-09-13; (2) Sylvia Case Tuller 1799-06-26. Migrated CT->NY->OH.
+    (1909 #909).'
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: sylvia-case-tuller-sutliff
+  name: Sylvia (Case) Tuller Sutliff
+  given_name: Sylvia
+  middle_name: ''
+  family_name: Sutliff
+  maiden_name: Case
+  suffix: ''
+  nickname: ''
+  birth_year: null
+  birth_date: ''
+  birth_place: ''
+  death_year: 1842
+  death_date: '1842-01-11'
+  death_place: ''
+  gender: F
+  generation: 7
+  living: false
+  bio: '2nd wife of David Sutliff (#909); mother of Samuel Curtiss Sutliff (#929). Married 1799-06-26 Hartland, CT. (1909
+    #909).'
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: samuel-sutliff-sr-1733
+  name: Samuel Sutliff, Sr.
+  given_name: Samuel
+  middle_name: ''
+  family_name: Sutliff
+  suffix: Sr.
+  maiden_name: ''
+  nickname: ''
+  birth_year: 1733
+  birth_date: '1733-09-18'
+  birth_place: Wallingford, Connecticut, USA
+  death_year: 1799
+  death_date: '1799-05-06'
+  death_place: Hartland, Connecticut, USA
+  gender: M
+  generation: 8
+  living: false
+  bio: '6th-great-grandfather of Reed Conroy Sutliff. Son of Serj. John Sutliff (#19) and Mehitable. Married Eunice Curtiss
+    1755-03-21 Durham CT. Revolutionary War service. (1909 #56).'
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: eunice-curtiss-sutliff-1734
+  name: Eunice (Curtiss) Sutliff
+  given_name: Eunice
+  middle_name: ''
+  family_name: Sutliff
+  maiden_name: Curtiss
+  suffix: ''
+  nickname: ''
+  birth_year: 1734
+  birth_date: '1734-06-23'
+  birth_place: Durham, Connecticut, USA
+  death_year: null
+  death_date: ''
+  death_place: ''
+  gender: F
+  generation: 8
+  living: false
+  bio: 'Wife of Samuel Sutliff Sr. (#56); mother of David Sutliff (#909). Daughter of James Curtiss and Hannah (Coe) Curtiss
+    (per book note). (1909 #56).'
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: john-sutliff-1697
+  name: Serj. John Sutliff
+  given_name: John
+  middle_name: ''
+  family_name: Sutliff
+  suffix: ''
+  maiden_name: ''
+  nickname: ''
+  birth_year: 1697
+  birth_date: '1697'
+  birth_place: Deerfield, Massachusetts, USA
+  death_year: 1757
+  death_date: '1757-05-18'
+  death_place: Durham, Connecticut, USA
+  gender: M
+  generation: 9
+  living: false
+  bio: '7th-great-grandfather of Reed Conroy Sutliff. Son of Serj. Nathaniel Sutliff Jr. (#8) and Sarah (Savage). Married
+    (1) Mehitable; (2) Sarah Squires 1754-01-19. (1909 #19).'
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: mehitable-sutliff
+  name: Mehitable Sutliff
+  given_name: Mehitable
+  middle_name: ''
+  family_name: Sutliff
+  maiden_name: ''
+  suffix: ''
+  nickname: ''
+  birth_year: null
+  birth_date: ''
+  birth_place: ''
+  death_year: 1751
+  death_date: '1751-08-17'
+  death_place: Durham, Connecticut, USA
+  gender: F
+  generation: 9
+  living: false
+  bio: 'First wife of Serj. John Sutliff (#19); mother of Samuel Sutliff Sr. (#56). (1909 #19).'
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: nathaniel-sutliff-jr-1672
+  name: Serj. Nathaniel Sutliff, Jr.
+  given_name: Nathaniel
+  middle_name: ''
+  family_name: Sutliff
+  suffix: Jr.
+  maiden_name: ''
+  nickname: ''
+  birth_year: 1672
+  birth_date: '1672-07-27'
+  birth_place: Medfield, Massachusetts, USA
+  death_year: 1762
+  death_date: '1762-04-01'
+  death_place: Durham, Connecticut, USA
+  gender: M
+  generation: 10
+  living: false
+  bio: '8th-great-grandfather of Reed Conroy Sutliff. Son of Nathaniel Sutliff Sr. (#5) and Hannah (Plympton). Married Sarah
+    Savage of Rehoboth MA. First constable of Durham CT; representative 4 terms. (1909 #8).'
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: sarah-savage-sutliff-1674
+  name: Sarah (Savage) Sutliff
+  given_name: Sarah
+  middle_name: ''
+  family_name: Sutliff
+  maiden_name: Savage
+  suffix: ''
+  nickname: ''
+  birth_year: 1674
+  birth_date: '1674-03-10'
+  birth_place: Rehoboth, Massachusetts, USA
+  death_year: 1733
+  death_date: '1733-07-04'
+  death_place: Durham, Connecticut, USA
+  gender: F
+  generation: 10
+  living: false
+  bio: 'Wife of Serj. Nathaniel Sutliff Jr. (#8); mother of Serj. John Sutliff (#19). (1909 #8).'
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: nathaniel-sutliff-sr-1638
+  name: Nathaniel Sutliff, Sr.
+  given_name: Nathaniel
+  middle_name: ''
+  family_name: Sutliff
+  suffix: Sr.
+  maiden_name: ''
+  nickname: ''
+  birth_year: 1638
+  birth_date: '1638'
+  birth_place: Scituate, Massachusetts, USA (about)
+  death_year: 1676
+  death_date: '1676-05-19'
+  death_place: Deerfield, Massachusetts, USA
+  gender: M
+  generation: 11
+  living: false
+  bio: '9th-great-grandfather of Reed Conroy Sutliff. Son of Abraham Sutliff Jr. (#2). Married Hannah Plympton 1665-01-31
+    Medfield MA. Killed at Battle of Deerfield (Capt. Turner) 1676-05-19. (1909 #5).'
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: hannah-plympton-sutliff-1645
+  name: Hannah (Plympton) Sutliff Harrington
+  given_name: Hannah
+  middle_name: ''
+  family_name: Harrington
+  maiden_name: Plympton
+  suffix: ''
+  nickname: ''
+  birth_year: 1645
+  birth_date: '1645-03-01'
+  birth_place: Dedham, Massachusetts, USA
+  death_year: null
+  death_date: ''
+  death_place: Branford, Connecticut, USA
+  gender: F
+  generation: 11
+  living: false
+  bio: 'Wife of Nathaniel Sutliff Sr. (#5); later married Samuel Harrington. Mother of Nathaniel Sutliff Jr. (#8). Daughter
+    of Serj. John Plympton. (1909 #5).'
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: abraham-sutliff-jr
+  name: Abraham Sutliff, Jr.
+  given_name: Abraham
+  middle_name: ''
+  family_name: Sutliff
+  suffix: Jr.
+  maiden_name: ''
+  nickname: ''
+  birth_year: null
+  birth_date: ''
+  birth_place: England (prob.)
+  death_year: null
+  death_date: ''
+  death_place: Scituate, Massachusetts, USA (area)
+  gender: M
+  generation: 12
+  living: false
+  bio: '10th-great-grandfather of Reed Conroy Sutliff. Son of Abraham Sutliff Sr. (#1). Constable of Scituate MA 1656; took
+    oath at Plymouth 1657. (1909 #2).'
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: abraham-sutliff-sr-1574
+  name: Abraham Sutliff, Sr.
+  given_name: Abraham
+  middle_name: ''
+  family_name: Sutliff
+  suffix: Sr.
+  maiden_name: ''
+  nickname: ''
+  birth_year: 1574
+  birth_date: '1574'
+  birth_place: Mairoyd/Halifax parish area, Yorkshire, England (probably; about 1574)
+  death_year: null
+  death_date: ''
+  death_place: Plymouth/Scituate, Massachusetts, USA (area)
+  gender: M
+  generation: 13
+  living: false
+  bio: '11th-great-grandfather of Reed Conroy Sutliff (direct line per 1909 Sutliff genealogy #1). Born about 1574, probably
+    Mairoyd, Yorkshire, England. Son of John Sutcliffe Jr. and his wife (daughter of John Kirton, Esq., of Lincolnshire) per
+    book prefix. Nephew of Matthew Sutcliffe, Dean of Exeter (brother of John Sutcliffe Jr.) and of Solomon Sutcliffe of Heptonstall.
+    Migrated from Plymouth, England to New World; settled ~1623 Plymouth MA; then Scituate MA. Surname spelled Sutcliffe in
+    England.'
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled
+      Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: john-sutcliffe-jr-eng
+  name: John Sutcliffe, Jr.
+  given_name: John
+  middle_name: ''
+  family_name: Sutcliffe
+  suffix: Jr.
+  maiden_name: ''
+  nickname: ''
+  birth_year: null
+  birth_date: ''
+  birth_place: Mairoyd, Halifax parish, Yorkshire, England
+  death_year: null
+  death_date: ''
+  death_place: England
+  gender: M
+  generation: 14
+  living: false
+  bio: 12th-great-grandfather of Reed Conroy Sutliff (direct line per 1909 Sutliff genealogy prefix). Son of John Sutcliffe
+    Sr. and Margaret (Owlsworth/Holdsworth) of Astey. Married a daughter of John Kirton, Esq., of Lincolnshire. Gentleman;
+    Groom of the Bedchamber to King Charles I. Brother of Matthew Sutcliffe (Dean of Exeter).
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled
+      Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: kirton-wife-of-john-sutcliffe-jr
+  name: Unknown (Kirton), wife of John Sutcliffe Jr.
+  given_name: Unknown
+  middle_name: ''
+  family_name: Sutcliffe
+  maiden_name: Kirton
+  suffix: ''
+  nickname: ''
+  birth_year: null
+  birth_date: ''
+  birth_place: Lincolnshire, England (reported)
+  death_year: null
+  death_date: ''
+  death_place: England
+  gender: F
+  generation: 14
+  living: false
+  bio: Wife of John Sutcliffe Jr.; mother of Abraham Sutliff Sr. Named in 1909 book only as daughter of John Kirton, Esq.,
+    of Lincolnshire (given name not recorded).
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled
+      Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: john-sutcliffe-sr-eng
+  name: John Sutcliffe, Sr.
+  given_name: John
+  middle_name: ''
+  family_name: Sutcliffe
+  suffix: Sr.
+  maiden_name: ''
+  nickname: ''
+  birth_year: null
+  birth_date: ''
+  birth_place: Mairoyd, Halifax parish, Yorkshire, England
+  death_year: null
+  death_date: ''
+  death_place: Yorkshire, England
+  gender: M
+  generation: 15
+  living: false
+  bio: '13th-great-grandfather of Reed Conroy Sutliff (direct line per 1909 Sutliff genealogy prefix). Of Mairoyd, Halifax
+    parish, Yorkshire, England. Married Margaret Owlsworth (error for Holdsworth) of Astey. Children named in book: Adam,
+    Matthew, Solomon, Luke, John.'
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled
+      Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: margaret-holdsworth-sutcliffe
+  name: Margaret (Owlsworth/Holdsworth) Sutcliffe
+  given_name: Margaret
+  middle_name: ''
+  family_name: Sutcliffe
+  maiden_name: Holdsworth
+  suffix: ''
+  nickname: ''
+  birth_year: null
+  birth_date: ''
+  birth_place: Astey, Halifax parish, Yorkshire, England
+  death_year: null
+  death_date: ''
+  death_place: Yorkshire, England
+  gender: F
+  generation: 15
+  living: false
+  bio: Wife of John Sutcliffe Sr. of Mairoyd. Book records name as Margaret Owlsworth (error for Holdsworth) of Astey. Mother
+    of John Sutcliffe Jr. (and Adam, Matthew, Solomon, Luke).
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled
+      Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: matthew-sutcliffe-dean-exeter
+  name: Matthew Sutcliffe (Dean of Exeter)
+  given_name: Matthew
+  middle_name: ''
+  family_name: Sutcliffe
+  suffix: ''
+  maiden_name: ''
+  nickname: ''
+  birth_year: 1550
+  birth_date: '1550'
+  birth_place: Mairoyd, Halifax parish, Yorkshire, England (about)
+  death_year: null
+  death_date: ''
+  death_place: England
+  gender: M
+  generation: 15
+  living: false
+  bio: Son of John Sutcliffe Sr. and Margaret (Owlsworth/Holdsworth) of Astey. Dean of Exeter; Archdeacon of Taunton; Provost
+    of Chelsea; royal chaplain to Queen Elizabeth and King James. Married Anne Bradley (dau. of John Bradley, Esq. of Louth,
+    Lincoln; Frances Fairfax of Denton). Brother of John Sutcliffe Jr. (direct ancestor line). (1909 Sutliff genealogy prefix/biography).
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled
+      Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: adam-sutcliffe-eng
+  name: Adam Sutcliffe
+  given_name: Adam
+  middle_name: ''
+  family_name: Sutcliffe
+  suffix: ''
+  maiden_name: ''
+  nickname: ''
+  birth_year: null
+  birth_date: ''
+  birth_place: Mairoyd, Yorkshire, England
+  death_year: null
+  death_date: ''
+  death_place: Grimsby/Lincolnshire, England (reported)
+  gender: M
+  generation: 15
+  living: false
+  bio: Son of John Sutcliffe Sr. and Margaret (Owlsworth/Holdsworth). Moved to Grimsby, Lincolnshire; married daughter of
+    the constable of Yorkshire. Had Judith. (1909 Sutliff genealogy prefix).
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled
+      Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: solomon-sutcliffe-eng
+  name: Solomon Sutcliffe
+  given_name: Solomon
+  middle_name: ''
+  family_name: Sutcliffe
+  suffix: ''
+  maiden_name: ''
+  nickname: ''
+  birth_year: null
+  birth_date: ''
+  birth_place: Mairoyd, Yorkshire, England
+  death_year: null
+  death_date: ''
+  death_place: England
+  gender: M
+  generation: 15
+  living: false
+  bio: 'Son of John Sutcliffe Sr. and Margaret (Owlsworth/Holdsworth). Married Elizabeth Bradley (sister of Anne, wife of
+    Matthew). Children named: John (Esquire of the body of King James; m. Alice Woodhouse), Lucy, Ann, Debora, Susan. (1909
+    Sutliff genealogy prefix).'
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled
+      Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: luke-sutcliffe-eng
+  name: Luke Sutcliffe
+  given_name: Luke
+  middle_name: ''
+  family_name: Sutcliffe
+  suffix: ''
+  maiden_name: ''
+  nickname: ''
+  birth_year: null
+  birth_date: ''
+  birth_place: Mairoyd, Yorkshire, England
+  death_year: null
+  death_date: ''
+  death_place: England
+  gender: M
+  generation: 15
+  living: false
+  bio: Son of John Sutcliffe Sr. and Margaret (Owlsworth/Holdsworth). Named in 1909 Sutliff genealogy prefix (no issue recorded).
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled
+      Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null

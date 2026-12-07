@@ -1,0 +1,907 @@
+events:
+- id: evt-reed-birth
+  person_id: reed-sutliff-1996
+  type: birth
+  label: Birth of Reed Conroy Sutliff
+  date: '1996'
+  precision: year
+  place: Pickerington, Ohio, USA
+  notes: Exact day/month not recorded in seed; year from public record index.
+  sources:
+  - citation: Public records index (FastPeopleSearch), accessed 2026-12-06
+    url: https://www.fastpeoplesearch.com/name/reed-sutliff_pickerington-oh
+- id: evt-alec-peggy-marriage
+  person_ids:
+  - alec-sutliff-1963
+  - peggy-sutliff-1963
+  type: marriage
+  label: Marriage of Alec David Sutliff and Peggy S. Sutliff
+  precision: before
+  relative:
+  - relation: before
+    event_ref: evt-reed-birth
+    notes: Marriage occurred before birth of Reed (1996). Exact date unknown.
+  notes: Exact date unknown; known to precede Reed's birth.
+  sources:
+  - citation: Family-provided context / public records index (shared household)
+    url: null
+- id: evt-frances-birth
+  person_id: frances-lonnelle-sutliff
+  type: birth
+  label: Birth of Frances Lonnelle "Nell" (Johnson) Sutliff
+  date: '1936-07-23'
+  precision: day
+  place: Meadville, Pennsylvania, USA
+  sources:
+  - citation: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes'
+    url: https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff
+- id: evt-frances-death
+  person_id: frances-lonnelle-sutliff
+  type: death
+  label: Death of Frances Lonnelle "Nell" (Johnson) Sutliff
+  date: '2025-03-30'
+  precision: day
+  place: Sewickley, Pennsylvania, USA (Masonic Village at Sewickley)
+  sources:
+  - citation: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes'
+    url: https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff
+- id: evt-clifford-frances-marriage
+  person_ids:
+  - clifford-stanley-sutliff
+  - frances-lonnelle-sutliff
+  type: marriage
+  label: Marriage of Clifford Stanley Sutliff Jr. and Frances Lonnelle (Johnson) Sutliff
+  date: '1957-05-08'
+  precision: day
+  sources:
+  - citation: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes'
+    url: https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff
+- id: evt-james-bragg-birth
+  person_id: james-alva-bragg-1951
+  type: birth
+  label: Birth of James Alva Bragg
+  date: '1951-08-22'
+  precision: day
+  place: Knoxville, Tennessee, USA
+  sources:
+  - citation: 'Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016)'
+    url: https://www.holleygamble.com/obituaries/james-bragg
+- id: evt-james-bragg-death
+  person_id: james-alva-bragg-1951
+  type: death
+  label: Death of James Alva Bragg
+  date: '2016-09-27'
+  precision: day
+  place: Clinton, Tennessee, USA
+  sources:
+  - citation: 'Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016)'
+    url: https://www.holleygamble.com/obituaries/james-bragg
+- id: evt-frances-grad-hs
+  person_id: frances-lonnelle-sutliff
+  type: education
+  label: Graduated Meadville High School
+  date: '1954'
+  precision: year
+  place: Meadville, Pennsylvania, USA
+  sources:
+  - citation: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes'
+    url: https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff
+- id: evt-reed-emilee-marriage
+  person_ids:
+  - reed-sutliff-1996
+  - emilee-jackson-sutliff
+  type: marriage
+  label: Marriage of Reed Conroy Sutliff and Emilee Mae (Jackson) Sutliff
+  precision: unknown
+  notes: Marriage recorded by family; date not provided.
+  sources:
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06
+    url: null
+- id: evt-tawnya-birth-approx
+  person_id: tawnya-jackson
+  type: birth
+  label: Birth of Tawnya (Bragg) Jackson
+  precision: unknown
+  notes: Date unknown; recorded as daughter of James Alva Bragg (b.1951) and Martha Colegrove. Add exact/range when known.
+  relative:
+  - relation: after
+    event_ref: evt-james-bragg-birth
+    notes: After father James Alva Bragg's birth (1951-08-22).
+  sources:
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06
+    url: null
+- id: evt-martha-colegrove-motherhood
+  person_ids:
+  - martha-colegrove
+  - tawnya-jackson
+  type: parent_child
+  label: Martha Colegrove biological mother of Tawnya Jackson
+  precision: after
+  relative:
+  - relation: after
+    event_ref: evt-james-bragg-birth
+    notes: Occurred after James Bragg's birth (1951); exact Tawnya birth date unknown.
+  notes: Martha Colegrove confirmed by family as biological mother of Tawnya Jackson. Marital/partner relationship to James
+    Alva Bragg unconfirmed; family reports James had several wives.
+  sources:
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06
+    url: null
+- id: evt-james-joyce-marriage
+  person_ids:
+  - james-alva-bragg-1951
+  - joyce-bragg
+  type: marriage
+  label: Marriage of James Alva Bragg and Joyce Bragg
+  precision: unknown
+  notes: Joyce was wife of James Alva Bragg at time of death (2016 obit). Marriage date/place unknown. Family reports James
+    had several wives; Joyce was not biological mother of Tawnya and had no children with James (unconfirmed).
+  relative:
+  - relation: before
+    event_ref: evt-james-bragg-death
+    notes: Married by the time of James's death (2016-09-27).
+  sources:
+  - citation: 'Obituary: James Alva Bragg (Holley-Gamble Funeral Home, 2016)'
+    url: https://www.holleygamble.com/obituaries/james-bragg
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06
+    url: null
+- id: evt-james-bragg-other-marriages
+  person_id: james-alva-bragg-1951
+  type: marriage
+  label: Other marriage(s) of James Alva Bragg (details unknown)
+  precision: unknown
+  notes: Family reports James Alva Bragg had several wives. Names/dates/places not confirmed in public sources searched (Holley-Gamble
+    obit, Find a Grave). Martha Colegrove reported by family as biological mother of Tawnya; marital relationship to James
+    unconfirmed.
+  sources:
+  - citation: Family-provided information (Reed Sutliff), 2026-12-06 — several wives afaik
+    url: null
+  - citation: 'Search note: checked Holley-Gamble obit + Find a Grave memorial 170691733; no other spouses named'
+    url: https://www.findagrave.com/memorial/170691733/james-alva-bragg
+- id: evt-clifford-sr-death
+  person_id: clifford-stanley-sutliff-sr-1911
+  type: death
+  label: Death of Clifford Stanley Sutliff (Sr.)
+  date: '1990-11-14'
+  precision: day
+  place: Meadville, Crawford County, Pennsylvania, USA
+  sources:
+  - citation: 'Find a Grave memorial: Clifford Stanley Sutliff (1911-1990)'
+    url: https://www.findagrave.com/memorial/237259348/clifford-stanley-sutliff
+- id: evt-clifford-sr-ruby-marriage
+  person_ids:
+  - clifford-stanley-sutliff-sr-1911
+  - ruby-mae-geer-sutliff-1908
+  type: marriage
+  label: Marriage of Clifford Stanley Sutliff and Ruby Mae Geer
+  date: '1929-11-21'
+  precision: day
+  place: Chautauqua County, New York, USA
+  notes: First marriage for both (per NY County Marriages record as cited on Ruby's memorial).
+  sources:
+  - citation: 'Find a Grave: Ruby Mae Geer Sutliff (1908-1982) — cites NY County Marriages'
+    url: https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff
+- id: evt-clifford-sr-ruby-divorce
+  person_ids:
+  - clifford-stanley-sutliff-sr-1911
+  - ruby-mae-geer-sutliff-1908
+  type: divorce
+  label: Divorce of Clifford Stanley Sutliff and Ruby Mae Geer
+  date: 1937-10
+  precision: month
+  notes: Divorced Oct 1937 (per Ruby's memorial).
+  sources:
+  - citation: 'Find a Grave: Ruby Mae Geer Sutliff (1908-1982)'
+    url: https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff
+- id: evt-ruby-birth
+  person_id: ruby-mae-geer-sutliff-1908
+  type: birth
+  label: Birth of Ruby Mae Geer
+  date: '1908-07-13'
+  precision: day
+  place: Hallton, Pennsylvania, USA
+  sources:
+  - citation: 'Find a Grave: Ruby Mae Geer Sutliff (1908-1982)'
+    url: https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff
+- id: evt-ruby-death
+  person_id: ruby-mae-geer-sutliff-1908
+  type: death
+  label: Death of Ruby Mae Geer Sutliff
+  date: '1982-08-17'
+  precision: day
+  place: Meadville, Crawford County, Pennsylvania, USA
+  sources:
+  - citation: 'Find a Grave: Ruby Mae Geer Sutliff (1908-1982)'
+    url: https://www.findagrave.com/memorial/59433565/ruby-mae-sutliff
+- id: evt-anna-mosier-birth
+  person_id: anna-margaret-mosier-sutliff-1907
+  type: birth
+  label: Birth of Anna Margaret Mosier
+  date: '1907-04-20'
+  precision: day
+  place: Cherrytree Township, Venango County, Pennsylvania, USA
+  sources:
+  - citation: 'Find a Grave: Anna Margaret Mosier Sutliff (1907-1961)'
+    url: https://www.findagrave.com/memorial/200947423/anna-margaret-sutliff
+- id: evt-anna-mosier-death
+  person_id: anna-margaret-mosier-sutliff-1907
+  type: death
+  label: Death of Anna Margaret Mosier Sutliff
+  date: '1961-03-16'
+  precision: day
+  place: Meadville, Crawford County, Pennsylvania, USA
+  sources:
+  - citation: 'Find a Grave: Anna Margaret Mosier Sutliff (1907-1961)'
+    url: https://www.findagrave.com/memorial/200947423/anna-margaret-sutliff
+- id: evt-anna-prall-marriage
+  person_ids:
+  - anna-margaret-mosier-sutliff-1907
+  type: marriage
+  label: Marriage of Anna Margaret Mosier and Clarence Albert "Red" Prall
+  date: '1926-04-17'
+  precision: day
+  place: Jamestown, New York, USA
+  notes: First marriage for both (per NY State Marriage Index cited on memorial). Spouse Clarence A. Prall not yet added as
+    person.
+  sources:
+  - citation: 'Find a Grave: Anna Margaret Mosier Sutliff (1907-1961) — cites NY State Marriage Index'
+    url: https://www.findagrave.com/memorial/200947423/anna-margaret-sutliff
+- id: evt-edgar-sutliff-birth
+  person_id: edgar-c-sutliff-1872
+  type: birth
+  label: Birth of Edgar C. Sutliff
+  date: '1872-04-27'
+  precision: day
+  place: Summit Township, Crawford County, Pennsylvania, USA
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+  notes: Date reported by family/FamSearch lead (2026-12-07); month/year also supported by Find a Grave (Apr 1872).
+  status: primary
+  confidence: high
+- id: evt-edgar-sutliff-death
+  person_id: edgar-c-sutliff-1872
+  type: death
+  label: Death of Edgar C. Sutliff
+  date: '1944'
+  precision: year
+  sources:
+  - citation: 'Find a Grave: Edgar C. Sutliff (1872-1944)'
+    url: https://www.findagrave.com/memorial/127455777/edgar-c-sutliff
+- id: evt-olive-clute-birth
+  person_id: olive-amelia-clute-sutliff-1876
+  type: birth
+  label: Birth of Olive Amelia "Birdie" Clute
+  date: '1876-06-26'
+  precision: day
+  place: Conneautville, Crawford County, Pennsylvania, USA
+  sources:
+  - citation: 'Find a Grave: Olive Amelia "Birdie" Clute Sutliff (1876-1943)'
+    url: https://www.findagrave.com/memorial/175396127/olive-amelia-sutliff
+- id: evt-olive-clute-death
+  person_id: olive-amelia-clute-sutliff-1876
+  type: death
+  label: Death of Olive Amelia "Birdie" Clute Sutliff
+  date: '1943-07-09'
+  precision: day
+  place: Meadville, Crawford County, Pennsylvania, USA
+  sources:
+  - citation: 'Find a Grave: Olive Amelia "Birdie" Clute Sutliff (1876-1943)'
+    url: https://www.findagrave.com/memorial/175396127/olive-amelia-sutliff
+- id: evt-edgar-olive-marriage
+  person_ids:
+  - edgar-c-sutliff-1872
+  - olive-amelia-clute-sutliff-1876
+  type: marriage
+  label: Marriage of Edgar C. Sutliff and Olive Amelia (Birdie) Clute
+  date_start: '1897'
+  date_end: '1897'
+  precision: day
+  notes: 'Book #1382. Divorce 1920-1930 per Find a Grave.'
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+  - citation: 'Find a Grave: Olive Amelia "Birdie" Clute Sutliff (1876-1943)'
+    url: https://www.findagrave.com/memorial/175396127/olive-amelia-sutliff
+  date: '1893-09-28'
+  status: primary
+  confidence: high
+- id: evt-edgar-olive-divorce
+  person_ids:
+  - edgar-c-sutliff-1872
+  - olive-amelia-clute-sutliff-1876
+  type: divorce
+  label: Divorce of Edgar C. Sutliff and Olive Amelia Clute
+  date_start: '1920'
+  date_end: '1930'
+  precision: range
+  notes: Divorced between 1920-1930 (per Olive's Find a Grave memorial).
+  relative:
+  - relation: after
+    event_ref: evt-edgar-olive-marriage
+    notes: After marriage ~1897.
+  sources:
+  - citation: 'Find a Grave: Olive Amelia "Birdie" Clute Sutliff (1876-1943)'
+    url: https://www.findagrave.com/memorial/175396127/olive-amelia-sutliff
+- id: evt-carl-sutliff-sr-birth
+  person_id: carl-nelson-sutliff-sr-1899
+  type: birth
+  label: Birth of Carl Nelson Sutliff Sr.
+  date: '1899-08-12'
+  precision: day
+  place: Pennsylvania, USA
+  sources:
+  - citation: 'Find a Grave: Carl Nelson Sutliff Sr. (1899-1977)'
+    url: https://www.findagrave.com/memorial/154457144/carl-nelson-sutliff
+- id: evt-carl-sutliff-sr-death
+  person_id: carl-nelson-sutliff-sr-1899
+  type: death
+  label: Death of Carl Nelson Sutliff Sr.
+  date: '1977-08-29'
+  precision: day
+  place: Meadville, Crawford County, Pennsylvania, USA
+  sources:
+  - citation: 'Find a Grave: Carl Nelson Sutliff Sr. (1899-1977)'
+    url: https://www.findagrave.com/memorial/154457144/carl-nelson-sutliff
+- id: evt-clifford-sr-birth-conflict-note
+  person_id: clifford-stanley-sutliff-sr-1911
+  type: birth
+  label: Birth of Clifford Stanley Sutliff (Sr.) — date conflict noted
+  date: '1911-03-27'
+  precision: day
+  place: Summit Township, Crawford County, Pennsylvania, USA
+  notes: 'Primary (Find a Grave): 1911-03-27. Alternate reported 1910-03-27 (family/FamSearch lead, Reed 2026-12-07). Unresolved.'
+  sources:
+  - citation: 'Find a Grave memorial: Clifford Stanley Sutliff (1911-1990)'
+    url: https://www.findagrave.com/memorial/237259348/clifford-stanley-sutliff
+  - citation: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07) — reports 1910-03-27
+    url: null
+  status: primary
+  confidence: medium
+- id: evt-edgar-family-harmonsburg
+  person_ids:
+  - edgar-c-sutliff-1872
+  - olive-amelia-clute-sutliff-1876
+  type: residence
+  label: Edgar & Olive Sutliff family in Harmonsburg area
+  date_start: '1897'
+  date_end: '1944'
+  precision: range
+  place: Harmonsburg area, Crawford County, Pennsylvania, USA
+  notes: Approximate range based on marriage ~1897 and Edgar's death 1944; 'Harmonsburg area' per family-reported lead.
+  sources:
+  - citation: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)
+    url: null
+- id: evt-herman-sutliff-1861-birth
+  person_id: herman-sutliff-1861
+  type: birth
+  label: Birth of Herman Sutliff
+  date: '1861'
+  precision: year
+  place: Crawford County, Pennsylvania, USA (reported)
+  status: primary
+  confidence: medium
+  notes: Year reported by family/FamSearch lead.
+  sources:
+  - citation: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)
+    url: null
+- id: evt-julia-m-sutliff-1864-birth
+  person_id: julia-m-sutliff-1864
+  type: birth
+  label: Birth of Julia M. Sutliff
+  date: '1864'
+  precision: year
+  place: Crawford County, Pennsylvania, USA (reported)
+  status: primary
+  confidence: medium
+  notes: Year reported by family/FamSearch lead.
+  sources:
+  - citation: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)
+    url: null
+- id: evt-esther-b-sutliff-1866-birth
+  person_id: esther-b-sutliff-1866
+  type: birth
+  label: Birth of Esther B. Sutliff
+  date: '1866'
+  precision: year
+  place: Crawford County, Pennsylvania, USA (reported)
+  status: primary
+  confidence: medium
+  notes: Year reported by family/FamSearch lead.
+  sources:
+  - citation: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)
+    url: null
+- id: evt-forest-l-sutliff-1877-birth
+  person_id: forest-l-sutliff-1877
+  type: birth
+  label: Birth of Forest L. Sutliff
+  date: '1877'
+  precision: year
+  place: Crawford County, Pennsylvania, USA (reported)
+  status: primary
+  confidence: medium
+  notes: Year reported by family/FamSearch lead.
+  sources:
+  - citation: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)
+    url: null
+- id: evt-chauncey-birth
+  person_id: chauncey-rogers-sutliff
+  type: birth
+  label: Birth of Chauncey Rogers Sutliff
+  date: '1838-04-16'
+  precision: day
+  place: Conneautville, Pennsylvania, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+  notes: 'Book #1363.'
+- id: evt-chauncey-death
+  person_id: chauncey-rogers-sutliff
+  type: death
+  label: Death of Chauncey Rogers Sutliff
+  date: '1922'
+  precision: year
+  status: primary
+  confidence: medium
+  sources:
+  - citation: Family-reported/FamSearch/census archive lead (Reed Sutliff, 2026-12-07)
+    url: null
+- id: evt-chauncey-hannah-marriage
+  person_ids:
+  - chauncey-rogers-sutliff
+  - hannah-t-garwood-sutliff-1837
+  type: marriage
+  label: Marriage of Chauncey Rogers Sutliff and Hannah T. Garwood
+  date: '1858-06-21'
+  precision: day
+  place: Summit Township, Crawford County, Pennsylvania, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-hannah-garwood-birth
+  person_id: hannah-t-garwood-sutliff-1837
+  type: birth
+  label: Birth of Hannah T. Garwood
+  date: '1837-12-31'
+  precision: day
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-sarah-wier-birth
+  person_id: sarah-m-wier-sutliff-1812
+  type: birth
+  label: Birth of Sarah M. (Wier) Sutliff
+  date: '1812-07-08'
+  precision: day
+  status: primary
+  confidence: high
+  notes: Mother of Chauncey Rogers Sutliff per reported lead. A FamilySearch lead reported by Reed also notes marriage to
+    Samuel Curtiss Sutliff 1831-02-22; reconciliation needed.
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+  place: Dryden, New York, USA
+- id: evt-sarah-wier-death
+  person_id: sarah-m-wier-sutliff-1812
+  type: death
+  label: Death of Sarah M. (Wier) Sutliff
+  date: '1850-12-10'
+  precision: day
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-clifford-sr-birth-alt-1910
+  person_id: clifford-stanley-sutliff-sr-1911
+  type: birth
+  label: Birth of Clifford Stanley Sutliff (Sr.) — alternate reported date
+  date: '1910-03-27'
+  precision: day
+  place: Harmonsburg area, Crawford County, Pennsylvania, USA (reported)
+  status: alternate
+  confidence: low
+  notes: Alternate/conflicting birth date reported by family/FamSearch lead (Reed, 2026-12-07). Primary record currently Find
+    a Grave 1911-03-27.
+  sources:
+  - citation: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07) — reports 1910-03-27
+    url: null
+- id: evt-herman-sutliff-1895-birth
+  person_id: herman-sutliff-1895
+  type: birth
+  label: Birth of Herman Sutliff
+  date: '1895-09-02'
+  precision: day
+  place: Conneautville, Pennsylvania, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-elton-r-sutliff-1897-birth
+  person_id: elton-r-sutliff-1897
+  type: birth
+  label: Birth of Elton R. Sutliff
+  date: '1897-12-04'
+  precision: day
+  place: Conneautville, Pennsylvania, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-ralph-e-sutliff-1902-birth
+  person_id: ralph-e-sutliff-1902
+  type: birth
+  label: Birth of Ralph E. Sutliff
+  date: '1902-07-08'
+  precision: day
+  place: Conneautville, Pennsylvania, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-milford-c-sutliff-1905-birth
+  person_id: milford-c-sutliff-1905
+  type: birth
+  label: Birth of Milford C. Sutliff
+  date: '1905-06-27'
+  precision: day
+  place: Conneautville, Pennsylvania, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-velma-a-sutliff-1908-birth
+  person_id: velma-a-sutliff-1908
+  type: birth
+  label: Birth of Velma A. Sutliff
+  date: '1908-01-27'
+  precision: day
+  place: Conneautville, Pennsylvania, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-abraham-sr-birth
+  person_id: abraham-sutliff-sr-1574
+  type: birth
+  label: Birth of Abraham Sutliff Sr. (about)
+  date: '1574'
+  precision: approx
+  place: Mairoyd/Halifax parish area, Yorkshire, England (probably)
+  notes: 'About 1574, probably Mairoyd, Yorkshire, England per book #1/prefix.'
+  status: primary
+  confidence: medium
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled
+      Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-abraham-sr-migration
+  person_id: abraham-sutliff-sr-1574
+  type: migration
+  label: Migration of Abraham Sutliff Sr. to New England
+  date: '1623'
+  precision: approx
+  place: Plymouth/Scituate, Massachusetts, USA
+  notes: 'Migrated from Plymouth, England; settled ~1623 Plymouth MA then Scituate MA (book #1).'
+  status: primary
+  confidence: medium
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-abraham-jr-constable
+  person_id: abraham-sutliff-jr
+  type: office
+  label: Abraham Sutliff Jr. elected constable of Scituate
+  date: '1656'
+  precision: year
+  place: Scituate, Massachusetts, USA
+  notes: 'Elected constable 1656; took oath at Plymouth 1657 (book #2).'
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-nathaniel-sr-marriage
+  person_ids:
+  - nathaniel-sutliff-sr-1638
+  - hannah-plympton-sutliff-1645
+  type: marriage
+  label: Marriage of Nathaniel Sutliff Sr. and Hannah Plympton
+  date: '1665-01-31'
+  precision: day
+  place: Medfield, Massachusetts, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-nathaniel-sr-death
+  person_id: nathaniel-sutliff-sr-1638
+  type: death
+  label: Death of Nathaniel Sutliff Sr. (Battle of Deerfield)
+  date: '1676-05-19'
+  precision: day
+  place: Deerfield, Massachusetts, USA
+  notes: 'Killed by Indians while serving under Capt. Turner at battle of Deerfield (book #5).'
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-nathaniel-jr-birth
+  person_id: nathaniel-sutliff-jr-1672
+  type: birth
+  label: Birth of Nathaniel Sutliff Jr.
+  date: '1672-07-27'
+  precision: day
+  place: Medfield, Massachusetts, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-nathaniel-jr-death
+  person_id: nathaniel-sutliff-jr-1672
+  type: death
+  label: Death of Nathaniel Sutliff Jr.
+  date: '1762-04-01'
+  precision: day
+  place: Durham, Connecticut, USA
+  notes: Book scan unclear (appears 17C2); common transcription 1762-04-01.
+  status: primary
+  confidence: medium
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-sarah-savage-birth
+  person_id: sarah-savage-sutliff-1674
+  type: birth
+  label: Birth of Sarah (Savage) Sutliff
+  date: '1674-03-10'
+  precision: day
+  place: Rehoboth, Massachusetts, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-sarah-savage-death
+  person_id: sarah-savage-sutliff-1674
+  type: death
+  label: Death of Sarah (Savage) Sutliff
+  date: '1733-07-04'
+  precision: day
+  place: Durham, Connecticut, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-john-sutliff-birth
+  person_id: john-sutliff-1697
+  type: birth
+  label: Birth of Serj. John Sutliff
+  date: '1697'
+  precision: year
+  place: Deerfield, Massachusetts, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-john-sutliff-death
+  person_id: john-sutliff-1697
+  type: death
+  label: Death of Serj. John Sutliff
+  date: '1757-05-18'
+  precision: day
+  place: Durham, Connecticut, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-mehitable-death
+  person_id: mehitable-sutliff
+  type: death
+  label: Death of Mehitable Sutliff
+  date: '1751-08-17'
+  precision: day
+  place: Durham, Connecticut, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-samuel-sr-birth
+  person_id: samuel-sutliff-sr-1733
+  type: birth
+  label: Birth of Samuel Sutliff Sr.
+  date: '1733-09-18'
+  precision: day
+  place: Wallingford, Connecticut, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-samuel-sr-death
+  person_id: samuel-sutliff-sr-1733
+  type: death
+  label: Death of Samuel Sutliff Sr.
+  date: '1799-05-06'
+  precision: day
+  place: Hartland, Connecticut, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-samuel-sr-marriage
+  person_ids:
+  - samuel-sutliff-sr-1733
+  - eunice-curtiss-sutliff-1734
+  type: marriage
+  label: Marriage of Samuel Sutliff Sr. and Eunice Curtiss
+  date: '1755-03-21'
+  precision: day
+  place: Durham, Connecticut, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-eunice-birth
+  person_id: eunice-curtiss-sutliff-1734
+  type: birth
+  label: Birth of Eunice (Curtiss) Sutliff
+  date: '1734-06-23'
+  precision: day
+  place: Durham, Connecticut, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-david-sutliff-birth
+  person_id: david-sutliff-1760
+  type: birth
+  label: Birth of David Sutliff
+  date: '1760-07-16'
+  precision: day
+  place: Durham, Connecticut, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-david-sutliff-death
+  person_id: david-sutliff-1760
+  type: death
+  label: Death of David Sutliff
+  date: 1843-05
+  precision: month
+  place: Vernon, Trumbull County, Ohio, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-david-sutliff-marriage2
+  person_ids:
+  - david-sutliff-1760
+  - sylvia-case-tuller-sutliff
+  type: marriage
+  label: Marriage of David Sutliff and Sylvia (Case) Tuller (2nd)
+  date: '1799-06-26'
+  precision: day
+  place: Hartland, Connecticut, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-sylvia-death
+  person_id: sylvia-case-tuller-sutliff
+  type: death
+  label: Death of Sylvia (Case) Tuller Sutliff
+  date: '1842-01-11'
+  precision: day
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-samuel-curtiss-birth
+  person_id: samuel-curtiss-sutliff-1811
+  type: birth
+  label: Birth of Samuel Curtiss Sutliff
+  date: '1811-03-05'
+  precision: day
+  place: Dryden, New York, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-samuel-curtiss-death
+  person_id: samuel-curtiss-sutliff-1811
+  type: death
+  label: Death of Samuel Curtiss Sutliff
+  date: '1847-12-18'
+  precision: day
+  place: Conneautville, Pennsylvania, USA
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-samuel-curtiss-marriage
+  person_ids:
+  - samuel-curtiss-sutliff-1811
+  - sarah-m-wier-sutliff-1812
+  type: marriage
+  label: Marriage of Samuel Curtiss Sutliff and Sarah M. Wier
+  date: '1831-02-22'
+  precision: day
+  status: primary
+  confidence: high
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott
+      Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null
+- id: evt-john-sutcliffe-jr-role
+  person_id: john-sutcliffe-jr-eng
+  type: office
+  label: John Sutcliffe Jr. Groom of the Bedchamber to King Charles I
+  precision: unknown
+  notes: 'Role stated in 1909 Sutliff genealogy #1/prefix; dates not given in extract.'
+  status: primary
+  confidence: medium
+  sources:
+  - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled
+      Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
+    url: null

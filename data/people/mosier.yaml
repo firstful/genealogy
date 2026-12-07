@@ -1,0 +1,45 @@
+people:
+- id: james-harvey-mosier-1883
+  name: James Harvey Mosier
+  given_name: James
+  middle_name: Harvey
+  family_name: Mosier
+  maiden_name: ''
+  nickname: ''
+  suffix: ''
+  birth_year: 1883
+  birth_date: '1883'
+  birth_place: ''
+  death_year: 1930
+  death_date: '1930'
+  death_place: ''
+  gender: M
+  bio: Father of Anna Margaret (Mosier) Sutliff. Of Mosiertown/Boughton, PA area (per Anna's memorial).
+  generation: 4
+  living: false
+  sources:
+  - citation: 'Find a Grave: Anna Margaret Mosier Sutliff (1907-1961) — names parents James Harvey Mosier and Bertha M. Snyder
+      Mosier'
+    url: https://www.findagrave.com/memorial/200947423/anna-margaret-sutliff
+- id: bertha-m-snyder-mosier-1885
+  name: Bertha M. (Snyder) Mosier Rodgers
+  given_name: Bertha
+  middle_name: M.
+  family_name: Rodgers
+  maiden_name: Snyder
+  nickname: ''
+  suffix: ''
+  birth_year: 1885
+  birth_date: '1885'
+  birth_place: ''
+  death_year: 1970
+  death_date: '1970'
+  death_place: ''
+  gender: F
+  bio: Mother of Anna Margaret (Mosier) Sutliff. Later surname Rodgers per Find a Grave.
+  generation: 4
+  living: false
+  sources:
+  - citation: 'Find a Grave: Anna Margaret Mosier Sutliff (1907-1961) — names parents James Harvey Mosier and Bertha M. Snyder
+      Mosier/Rodgers'
+    url: https://www.findagrave.com/memorial/200947423/anna-margaret-sutliff

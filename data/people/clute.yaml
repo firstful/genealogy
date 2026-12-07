@@ -1,0 +1,45 @@
+people:
+- id: nixon-m-clute-1847
+  name: Nixon M. Clute
+  given_name: Nixon
+  middle_name: M.
+  family_name: Clute
+  maiden_name: ''
+  nickname: ''
+  suffix: ''
+  birth_year: 1847
+  birth_date: '1847'
+  birth_place: ''
+  death_year: 1914
+  death_date: '1914'
+  death_place: ''
+  gender: M
+  bio: Father of Olive Amelia "Birdie" (Clute) Sutliff. 3rd-great-grandfather of Reed Conroy Sutliff (Clute line).
+  generation: 5
+  living: false
+  sources:
+  - citation: 'Find a Grave: Olive Amelia "Birdie" Clute Sutliff (1876-1943) — names parents Nixon M. Clute and Olive Amelia
+      Munger Clute'
+    url: https://www.findagrave.com/memorial/175396127/olive-amelia-sutliff
+- id: olive-amelia-munger-clute-1857
+  name: Olive Amelia (Munger) Clute
+  given_name: Olive
+  middle_name: Amelia
+  family_name: Clute
+  maiden_name: Munger
+  nickname: ''
+  suffix: ''
+  birth_year: 1857
+  birth_date: '1857'
+  birth_place: ''
+  death_year: 1876
+  death_date: '1876'
+  death_place: ''
+  gender: F
+  bio: Mother of Olive Amelia "Birdie" (Clute) Sutliff. 3rd-great-grandmother of Reed Conroy Sutliff (Munger/Clute line).
+  generation: 5
+  living: false
+  sources:
+  - citation: 'Find a Grave: Olive Amelia "Birdie" Clute Sutliff (1876-1943) — names parents Nixon M. Clute and Olive Amelia
+      Munger Clute'
+    url: https://www.findagrave.com/memorial/175396127/olive-amelia-sutliff

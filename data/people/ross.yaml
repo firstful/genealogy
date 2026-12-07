@@ -1,0 +1,13 @@
+people:
+- id: carolyn-ross
+  name: Carolyn Ross
+  given_name: Carolyn
+  family_name: Ross
+  maiden_name: Johnson
+  gender: F
+  generation: 2
+  bio: Sibling of Frances Lonnelle "Nell" (Johnson) Sutliff (deceased).
+  living: false
+  sources:
+  - citation: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+    url: https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff

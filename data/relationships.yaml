@@ -1,0 +1,573 @@
+relationships:
+- parent_id: alec-sutliff-1963
+  child_id: reed-sutliff-1996
+  relation_type: parent
+  source: Public records index / family-provided
+- parent_id: peggy-sutliff-1963
+  child_id: reed-sutliff-1996
+  relation_type: parent
+  source: Public records index / family-provided
+- parent_id: alec-sutliff-1963
+  child_id: jill-sutliff
+  relation_type: parent
+  source: Public records index
+- parent_id: peggy-sutliff-1963
+  child_id: jill-sutliff
+  relation_type: parent
+  source: Public records index
+- parent_id: alec-sutliff-1963
+  child_id: peggy-sutliff-1963
+  relation_type: spouse
+  source: Family-provided / public records index
+- parent_id: clifford-stanley-sutliff
+  child_id: alec-sutliff-1963
+  relation_type: parent
+  source: Family-provided (Reed Sutliff)
+- parent_id: frances-lonnelle-sutliff
+  child_id: alec-sutliff-1963
+  relation_type: parent
+  source: Family-provided (Reed Sutliff)
+- parent_id: clifford-stanley-sutliff
+  child_id: frances-lonnelle-sutliff
+  relation_type: spouse
+  source: Family-provided (Reed Sutliff)
+- parent_id: james-conroy
+  child_id: peggy-sutliff-1963
+  relation_type: parent
+  source: Family-provided (Reed Sutliff)
+- parent_id: virginia-conroy
+  child_id: peggy-sutliff-1963
+  relation_type: parent
+  source: Family-provided (Reed Sutliff)
+- parent_id: james-conroy
+  child_id: virginia-conroy
+  relation_type: spouse
+  source: Family-provided (Reed Sutliff)
+- parent_id: reed-sutliff-1996
+  child_id: emilee-jackson-sutliff
+  relation_type: spouse
+  source: Family-provided (Reed Sutliff)
+- parent_id: thomas-lane-jackson
+  child_id: emilee-jackson-sutliff
+  relation_type: parent
+  source: Family-provided (Reed Sutliff)
+- parent_id: tawnya-jackson
+  child_id: emilee-jackson-sutliff
+  relation_type: parent
+  source: Family-provided (Reed Sutliff)
+- parent_id: thomas-lane-jackson
+  child_id: tawnya-jackson
+  relation_type: spouse
+  source: Family-provided (Reed Sutliff)
+- parent_id: martha-colegrove
+  child_id: tawnya-jackson
+  relation_type: parent
+  source: Family-provided (Reed Sutliff)
+- parent_id: james-alva-bragg-1951
+  child_id: tawnya-jackson
+  relation_type: parent
+  source: James Alva Bragg obituary (Holley-Gamble, 2016)
+- parent_id: james-alva-bragg-1951
+  child_id: joyce-bragg
+  relation_type: spouse
+  source: James Alva Bragg obituary (Holley-Gamble, 2016)
+- parent_id: james-alva-bragg-1951
+  child_id: jason-bragg
+  relation_type: parent
+  source: James Alva Bragg obituary (Holley-Gamble, 2016)
+- parent_id: james-alva-bragg-1951
+  child_id: tina-bragg
+  relation_type: parent
+  source: James Alva Bragg obituary (Holley-Gamble, 2016)
+- parent_id: daniel-bragg
+  child_id: james-alva-bragg-1951
+  relation_type: parent
+  source: James Alva Bragg obituary (Holley-Gamble, 2016)
+- parent_id: lucinda-brooks
+  child_id: james-alva-bragg-1951
+  relation_type: parent
+  source: James Alva Bragg obituary (Holley-Gamble, 2016)
+- parent_id: daniel-bragg
+  child_id: lucinda-brooks
+  relation_type: spouse
+  source: Inferred (parents of James Alva Bragg); not explicitly stated
+- parent_id: daniel-bragg
+  child_id: ronald-bragg
+  relation_type: parent
+  source: Inferred (shared surname/family in obit); needs confirmation
+- parent_id: lucinda-brooks
+  child_id: ronald-bragg
+  relation_type: parent
+  source: Inferred (shared family in obit); needs confirmation
+- parent_id: daniel-bragg
+  child_id: patricia-bragg
+  relation_type: parent
+  source: Inferred (shared family in obit); needs confirmation
+- parent_id: lucinda-brooks
+  child_id: patricia-bragg
+  relation_type: parent
+  source: Inferred (shared family in obit); needs confirmation
+- parent_id: clarence-johnson
+  child_id: frances-lonnelle-sutliff
+  relation_type: parent
+  source: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+- parent_id: virginia-faulkner-johnson
+  child_id: frances-lonnelle-sutliff
+  relation_type: parent
+  source: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+- parent_id: clarence-johnson
+  child_id: virginia-faulkner-johnson
+  relation_type: spouse
+  source: Inferred (parents of Frances Sutliff); not explicitly stated
+- parent_id: clarence-johnson
+  child_id: barbee-johnson
+  relation_type: parent
+  source: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+- parent_id: virginia-faulkner-johnson
+  child_id: barbee-johnson
+  relation_type: parent
+  source: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+- parent_id: clarence-johnson
+  child_id: carolyn-ross
+  relation_type: parent
+  source: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+- parent_id: virginia-faulkner-johnson
+  child_id: carolyn-ross
+  relation_type: parent
+  source: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+- parent_id: clarence-johnson
+  child_id: clarence-bo-johnson
+  relation_type: parent
+  source: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+- parent_id: virginia-faulkner-johnson
+  child_id: clarence-bo-johnson
+  relation_type: parent
+  source: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+- parent_id: clarence-johnson
+  child_id: david-johnson
+  relation_type: parent
+  source: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+- parent_id: virginia-faulkner-johnson
+  child_id: david-johnson
+  relation_type: parent
+  source: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+- parent_id: clifford-stanley-sutliff
+  child_id: eric-sutliff
+  relation_type: parent
+  source: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+- parent_id: frances-lonnelle-sutliff
+  child_id: eric-sutliff
+  relation_type: parent
+  source: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+- parent_id: clifford-stanley-sutliff
+  child_id: katherine-wilson
+  relation_type: parent
+  source: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+- parent_id: frances-lonnelle-sutliff
+  child_id: katherine-wilson
+  relation_type: parent
+  source: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+- parent_id: katherine-wilson
+  child_id: john-wilson
+  relation_type: spouse
+  source: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+- parent_id: joyce-bragg
+  child_id: tawnya-jackson
+  relation_type: step_parent
+  source: 'Family-provided (Reed Sutliff): Joyce Bragg is step-mother of Tawnya Jackson'
+- id: parent-clifford-stanley-sutliff-sr-1911-clifford-stanley-sutliff
+  parent_id: clifford-stanley-sutliff-sr-1911
+  child_id: clifford-stanley-sutliff
+  relation_type: parent
+  source: Ruby Mae Geer Sutliff obit / NY County marriage record (Clifford S. Sutliff son of Edgar and Olive Clute Sutliff;
+    son Clifford Sutliff Jr.)
+- id: parent-ruby-mae-geer-sutliff-1908-clifford-stanley-sutliff
+  parent_id: ruby-mae-geer-sutliff-1908
+  child_id: clifford-stanley-sutliff
+  relation_type: parent
+  source: Ruby Mae Geer Sutliff obit (survived by son Clifford Sutliff Jr.)
+- id: parent-clifford-stanley-sutliff-sr-1911-shirley-sutliff-baker
+  parent_id: clifford-stanley-sutliff-sr-1911
+  child_id: shirley-sutliff-baker
+  relation_type: parent
+  source: Ruby Mae Geer Sutliff obit (survived by daughter Shirley Baker of Meadville)
+- id: parent-ruby-mae-geer-sutliff-1908-shirley-sutliff-baker
+  parent_id: ruby-mae-geer-sutliff-1908
+  child_id: shirley-sutliff-baker
+  relation_type: parent
+  source: Ruby Mae Geer Sutliff obit (survived by daughter Shirley Baker of Meadville)
+- id: spouse-clifford-stanley-sutliff-sr-1911-ruby-mae-geer-sutliff-1908
+  parent_id: clifford-stanley-sutliff-sr-1911
+  child_id: ruby-mae-geer-sutliff-1908
+  relation_type: spouse
+  source: 'NY County Marriages: m. 1929-11-21 Chautauqua Co NY; divorced Oct 1937'
+- id: spouse-clifford-stanley-sutliff-sr-1911-anna-margaret-mosier-sutliff-1907
+  parent_id: clifford-stanley-sutliff-sr-1911
+  child_id: anna-margaret-mosier-sutliff-1907
+  relation_type: spouse
+  source: Find a Grave memorials (Clifford Stanley Sutliff / Anna Margaret Mosier Sutliff)
+- id: parent-edgar-c-sutliff-1872-clifford-stanley-sutliff-sr-1911
+  parent_id: edgar-c-sutliff-1872
+  child_id: clifford-stanley-sutliff-sr-1911
+  relation_type: parent
+  source: NY County Marriages record (Clifford S. Sutliff son of Edgar and Olive Clute Sutliff)
+- id: parent-olive-amelia-clute-sutliff-1876-clifford-stanley-sutliff-sr-1911
+  parent_id: olive-amelia-clute-sutliff-1876
+  child_id: clifford-stanley-sutliff-sr-1911
+  relation_type: parent
+  source: NY County Marriages record (Clifford S. Sutliff son of Edgar and Olive Clute Sutliff)
+- id: parent-edgar-c-sutliff-1872-carl-nelson-sutliff-sr-1899
+  parent_id: edgar-c-sutliff-1872
+  child_id: carl-nelson-sutliff-sr-1899
+  relation_type: parent
+  source: 'Find a Grave: Carl Nelson Sutliff Sr. (parents Edgar C. and Olive Amelia Clute Sutliff)'
+- id: parent-olive-amelia-clute-sutliff-1876-carl-nelson-sutliff-sr-1899
+  parent_id: olive-amelia-clute-sutliff-1876
+  child_id: carl-nelson-sutliff-sr-1899
+  relation_type: parent
+  source: 'Find a Grave: Carl Nelson Sutliff Sr. (parents Edgar C. and Olive Amelia Clute Sutliff)'
+- id: spouse-edgar-c-sutliff-1872-olive-amelia-clute-sutliff-1876
+  parent_id: edgar-c-sutliff-1872
+  child_id: olive-amelia-clute-sutliff-1876
+  relation_type: spouse
+  source: Find a Grave memorials (Edgar C. Sutliff / Olive Amelia Clute Sutliff; m. ~1897)
+- id: parent-nixon-m-clute-1847-olive-amelia-clute-sutliff-1876
+  parent_id: nixon-m-clute-1847
+  child_id: olive-amelia-clute-sutliff-1876
+  relation_type: parent
+  source: 'Find a Grave: Olive Amelia "Birdie" Clute Sutliff memorial'
+- id: parent-olive-amelia-munger-clute-1857-olive-amelia-clute-sutliff-1876
+  parent_id: olive-amelia-munger-clute-1857
+  child_id: olive-amelia-clute-sutliff-1876
+  relation_type: parent
+  source: 'Find a Grave: Olive Amelia "Birdie" Clute Sutliff memorial'
+- id: spouse-nixon-m-clute-1847-olive-amelia-munger-clute-1857
+  parent_id: nixon-m-clute-1847
+  child_id: olive-amelia-munger-clute-1857
+  relation_type: spouse
+  source: 'Find a Grave: Olive Amelia "Birdie" Clute Sutliff memorial (parents)'
+- id: parent-perry-everett-geer-1883-ruby-mae-geer-sutliff-1908
+  parent_id: perry-everett-geer-1883
+  child_id: ruby-mae-geer-sutliff-1908
+  relation_type: parent
+  source: 'Find a Grave: Ruby Mae Geer Sutliff memorial'
+- id: parent-edith-emily-ecklund-geer-1886-ruby-mae-geer-sutliff-1908
+  parent_id: edith-emily-ecklund-geer-1886
+  child_id: ruby-mae-geer-sutliff-1908
+  relation_type: parent
+  source: 'Find a Grave: Ruby Mae Geer Sutliff memorial'
+- id: spouse-perry-everett-geer-1883-edith-emily-ecklund-geer-1886
+  parent_id: perry-everett-geer-1883
+  child_id: edith-emily-ecklund-geer-1886
+  relation_type: spouse
+  source: 'Find a Grave: Ruby Mae Geer Sutliff memorial (parents)'
+- id: parent-james-harvey-mosier-1883-anna-margaret-mosier-sutliff-1907
+  parent_id: james-harvey-mosier-1883
+  child_id: anna-margaret-mosier-sutliff-1907
+  relation_type: parent
+  source: 'Find a Grave: Anna Margaret Mosier Sutliff memorial'
+- id: parent-bertha-m-snyder-mosier-1885-anna-margaret-mosier-sutliff-1907
+  parent_id: bertha-m-snyder-mosier-1885
+  child_id: anna-margaret-mosier-sutliff-1907
+  relation_type: parent
+  source: 'Find a Grave: Anna Margaret Mosier Sutliff memorial'
+- id: spouse-james-harvey-mosier-1883-bertha-m-snyder-mosier-1885
+  parent_id: james-harvey-mosier-1883
+  child_id: bertha-m-snyder-mosier-1885
+  relation_type: spouse
+  source: 'Find a Grave: Anna Margaret Mosier Sutliff memorial (parents)'
+- id: spouse-carl-nelson-sutliff-sr-1899-ida-eleanor-sidler-sutliff-1895
+  parent_id: carl-nelson-sutliff-sr-1899
+  child_id: ida-eleanor-sidler-sutliff-1895
+  relation_type: spouse
+  source: 'Find a Grave: Carl Nelson Sutliff Sr. memorial'
+- id: parent-carl-nelson-sutliff-sr-1899-richard-a-sutliff-1927
+  parent_id: carl-nelson-sutliff-sr-1899
+  child_id: richard-a-sutliff-1927
+  relation_type: parent
+  source: 'Find a Grave: Carl Nelson Sutliff Sr. memorial'
+- id: parent-ida-eleanor-sidler-sutliff-1895-richard-a-sutliff-1927
+  parent_id: ida-eleanor-sidler-sutliff-1895
+  child_id: richard-a-sutliff-1927
+  relation_type: parent
+  source: 'Find a Grave: Carl Nelson Sutliff Sr. memorial'
+- id: spouse-clarence-albert-prall-1903-anna-margaret-mosier-sutliff-1907
+  parent_id: clarence-albert-prall-1903
+  child_id: anna-margaret-mosier-sutliff-1907
+  relation_type: spouse
+  source: 'Find a Grave: Anna Margaret Mosier Sutliff memorial (m. 1926)'
+- id: parent-chauncey-rogers-sutliff-edgar-c-sutliff-1872
+  parent_id: chauncey-rogers-sutliff
+  child_id: edgar-c-sutliff-1872
+  relation_type: parent
+  source: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)
+- id: parent-sarah-m-wier-sutliff-1812-chauncey-rogers-sutliff
+  parent_id: sarah-m-wier-sutliff-1812
+  child_id: chauncey-rogers-sutliff
+  relation_type: parent
+  source: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)
+- id: spouse-chauncey-rogers-sutliff-hannah-t-garwood-sutliff-1837
+  parent_id: chauncey-rogers-sutliff
+  child_id: hannah-t-garwood-sutliff-1837
+  relation_type: spouse
+  source: 'Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): m. 1858-06-21 Summit Twp, PA'
+- id: parent-chauncey-rogers-sutliff-herman-sutliff-1861
+  parent_id: chauncey-rogers-sutliff
+  child_id: herman-sutliff-1861
+  relation_type: parent
+  source: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)
+- id: parent-hannah-t-garwood-sutliff-1837-herman-sutliff-1861
+  parent_id: hannah-t-garwood-sutliff-1837
+  child_id: herman-sutliff-1861
+  relation_type: parent
+  source: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)
+- id: parent-chauncey-rogers-sutliff-julia-m-sutliff-1864
+  parent_id: chauncey-rogers-sutliff
+  child_id: julia-m-sutliff-1864
+  relation_type: parent
+  source: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)
+- id: parent-hannah-t-garwood-sutliff-1837-julia-m-sutliff-1864
+  parent_id: hannah-t-garwood-sutliff-1837
+  child_id: julia-m-sutliff-1864
+  relation_type: parent
+  source: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)
+- id: parent-chauncey-rogers-sutliff-esther-b-sutliff-1866
+  parent_id: chauncey-rogers-sutliff
+  child_id: esther-b-sutliff-1866
+  relation_type: parent
+  source: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)
+- id: parent-hannah-t-garwood-sutliff-1837-esther-b-sutliff-1866
+  parent_id: hannah-t-garwood-sutliff-1837
+  child_id: esther-b-sutliff-1866
+  relation_type: parent
+  source: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)
+- id: parent-chauncey-rogers-sutliff-forest-l-sutliff-1877
+  parent_id: chauncey-rogers-sutliff
+  child_id: forest-l-sutliff-1877
+  relation_type: parent
+  source: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)
+- id: parent-hannah-t-garwood-sutliff-1837-forest-l-sutliff-1877
+  parent_id: hannah-t-garwood-sutliff-1837
+  child_id: forest-l-sutliff-1877
+  relation_type: parent
+  source: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)
+- id: parent-hannah-t-garwood-sutliff-1837-edgar-c-sutliff-1872
+  parent_id: hannah-t-garwood-sutliff-1837
+  child_id: edgar-c-sutliff-1872
+  relation_type: parent
+  source: Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)
+- id: parent-edgar-c-sutliff-1872-herman-sutliff-1895
+  parent_id: edgar-c-sutliff-1872
+  child_id: herman-sutliff-1895
+  relation_type: parent
+  source: '1909 Sutliff genealogy #1382'
+- id: parent-olive-amelia-clute-sutliff-1876-herman-sutliff-1895
+  parent_id: olive-amelia-clute-sutliff-1876
+  child_id: herman-sutliff-1895
+  relation_type: parent
+  source: '1909 Sutliff genealogy #1382'
+- id: parent-edgar-c-sutliff-1872-elton-r-sutliff-1897
+  parent_id: edgar-c-sutliff-1872
+  child_id: elton-r-sutliff-1897
+  relation_type: parent
+  source: '1909 Sutliff genealogy #1382'
+- id: parent-olive-amelia-clute-sutliff-1876-elton-r-sutliff-1897
+  parent_id: olive-amelia-clute-sutliff-1876
+  child_id: elton-r-sutliff-1897
+  relation_type: parent
+  source: '1909 Sutliff genealogy #1382'
+- id: parent-edgar-c-sutliff-1872-ralph-e-sutliff-1902
+  parent_id: edgar-c-sutliff-1872
+  child_id: ralph-e-sutliff-1902
+  relation_type: parent
+  source: '1909 Sutliff genealogy #1382'
+- id: parent-olive-amelia-clute-sutliff-1876-ralph-e-sutliff-1902
+  parent_id: olive-amelia-clute-sutliff-1876
+  child_id: ralph-e-sutliff-1902
+  relation_type: parent
+  source: '1909 Sutliff genealogy #1382'
+- id: parent-edgar-c-sutliff-1872-milford-c-sutliff-1905
+  parent_id: edgar-c-sutliff-1872
+  child_id: milford-c-sutliff-1905
+  relation_type: parent
+  source: '1909 Sutliff genealogy #1382'
+- id: parent-olive-amelia-clute-sutliff-1876-milford-c-sutliff-1905
+  parent_id: olive-amelia-clute-sutliff-1876
+  child_id: milford-c-sutliff-1905
+  relation_type: parent
+  source: '1909 Sutliff genealogy #1382'
+- id: parent-edgar-c-sutliff-1872-velma-a-sutliff-1908
+  parent_id: edgar-c-sutliff-1872
+  child_id: velma-a-sutliff-1908
+  relation_type: parent
+  source: '1909 Sutliff genealogy #1382'
+- id: parent-olive-amelia-clute-sutliff-1876-velma-a-sutliff-1908
+  parent_id: olive-amelia-clute-sutliff-1876
+  child_id: velma-a-sutliff-1908
+  relation_type: parent
+  source: '1909 Sutliff genealogy #1382'
+- id: parent-abraham-sutliff-sr-1574-abraham-sutliff-jr
+  parent_id: abraham-sutliff-sr-1574
+  child_id: abraham-sutliff-jr
+  relation_type: parent
+  source: 1909 Sutliff genealogy (Sutliff/Sutliffe/Sutcliffe History, Samuel Milton Sutliff Jr.)
+- id: parent-abraham-sutliff-jr-nathaniel-sutliff-sr-1638
+  parent_id: abraham-sutliff-jr
+  child_id: nathaniel-sutliff-sr-1638
+  relation_type: parent
+  source: 1909 Sutliff genealogy (Sutliff/Sutliffe/Sutcliffe History, Samuel Milton Sutliff Jr.)
+- id: parent-nathaniel-sutliff-sr-1638-nathaniel-sutliff-jr-1672
+  parent_id: nathaniel-sutliff-sr-1638
+  child_id: nathaniel-sutliff-jr-1672
+  relation_type: parent
+  source: 1909 Sutliff genealogy (Sutliff/Sutliffe/Sutcliffe History, Samuel Milton Sutliff Jr.)
+- id: parent-hannah-plympton-sutliff-1645-nathaniel-sutliff-jr-1672
+  parent_id: hannah-plympton-sutliff-1645
+  child_id: nathaniel-sutliff-jr-1672
+  relation_type: parent
+  source: 1909 Sutliff genealogy (Sutliff/Sutliffe/Sutcliffe History, Samuel Milton Sutliff Jr.)
+- id: parent-nathaniel-sutliff-jr-1672-john-sutliff-1697
+  parent_id: nathaniel-sutliff-jr-1672
+  child_id: john-sutliff-1697
+  relation_type: parent
+  source: 1909 Sutliff genealogy (Sutliff/Sutliffe/Sutcliffe History, Samuel Milton Sutliff Jr.)
+- id: parent-sarah-savage-sutliff-1674-john-sutliff-1697
+  parent_id: sarah-savage-sutliff-1674
+  child_id: john-sutliff-1697
+  relation_type: parent
+  source: 1909 Sutliff genealogy (Sutliff/Sutliffe/Sutcliffe History, Samuel Milton Sutliff Jr.)
+- id: parent-john-sutliff-1697-samuel-sutliff-sr-1733
+  parent_id: john-sutliff-1697
+  child_id: samuel-sutliff-sr-1733
+  relation_type: parent
+  source: 1909 Sutliff genealogy (Sutliff/Sutliffe/Sutcliffe History, Samuel Milton Sutliff Jr.)
+- id: parent-mehitable-sutliff-samuel-sutliff-sr-1733
+  parent_id: mehitable-sutliff
+  child_id: samuel-sutliff-sr-1733
+  relation_type: parent
+  source: 1909 Sutliff genealogy (Sutliff/Sutliffe/Sutcliffe History, Samuel Milton Sutliff Jr.)
+- id: parent-samuel-sutliff-sr-1733-david-sutliff-1760
+  parent_id: samuel-sutliff-sr-1733
+  child_id: david-sutliff-1760
+  relation_type: parent
+  source: 1909 Sutliff genealogy (Sutliff/Sutliffe/Sutcliffe History, Samuel Milton Sutliff Jr.)
+- id: parent-eunice-curtiss-sutliff-1734-david-sutliff-1760
+  parent_id: eunice-curtiss-sutliff-1734
+  child_id: david-sutliff-1760
+  relation_type: parent
+  source: 1909 Sutliff genealogy (Sutliff/Sutliffe/Sutcliffe History, Samuel Milton Sutliff Jr.)
+- id: parent-david-sutliff-1760-samuel-curtiss-sutliff-1811
+  parent_id: david-sutliff-1760
+  child_id: samuel-curtiss-sutliff-1811
+  relation_type: parent
+  source: 1909 Sutliff genealogy (Sutliff/Sutliffe/Sutcliffe History, Samuel Milton Sutliff Jr.)
+- id: parent-sylvia-case-tuller-sutliff-samuel-curtiss-sutliff-1811
+  parent_id: sylvia-case-tuller-sutliff
+  child_id: samuel-curtiss-sutliff-1811
+  relation_type: parent
+  source: 1909 Sutliff genealogy (Sutliff/Sutliffe/Sutcliffe History, Samuel Milton Sutliff Jr.)
+- id: parent-samuel-curtiss-sutliff-1811-chauncey-rogers-sutliff
+  parent_id: samuel-curtiss-sutliff-1811
+  child_id: chauncey-rogers-sutliff
+  relation_type: parent
+  source: 1909 Sutliff genealogy (Sutliff/Sutliffe/Sutcliffe History, Samuel Milton Sutliff Jr.)
+- id: spouse-nathaniel-sutliff-sr-1638-hannah-plympton-sutliff-1645
+  parent_id: nathaniel-sutliff-sr-1638
+  child_id: hannah-plympton-sutliff-1645
+  relation_type: spouse
+  source: '1909 Sutliff genealogy: m. 1665-01-31 Medfield MA (book #5)'
+- id: spouse-nathaniel-sutliff-jr-1672-sarah-savage-sutliff-1674
+  parent_id: nathaniel-sutliff-jr-1672
+  child_id: sarah-savage-sutliff-1674
+  relation_type: spouse
+  source: '1909 Sutliff genealogy: m. Rehoboth MA (book #8)'
+- id: spouse-john-sutliff-1697-mehitable-sutliff
+  parent_id: john-sutliff-1697
+  child_id: mehitable-sutliff
+  relation_type: spouse
+  source: '1909 Sutliff genealogy: m. (1) Mehitable (book #19)'
+- id: spouse-samuel-sutliff-sr-1733-eunice-curtiss-sutliff-1734
+  parent_id: samuel-sutliff-sr-1733
+  child_id: eunice-curtiss-sutliff-1734
+  relation_type: spouse
+  source: '1909 Sutliff genealogy: m. 1755-03-21 Durham CT (book #56)'
+- id: spouse-david-sutliff-1760-sylvia-case-tuller-sutliff
+  parent_id: david-sutliff-1760
+  child_id: sylvia-case-tuller-sutliff
+  relation_type: spouse
+  source: '1909 Sutliff genealogy: m. (2) 1799-06-26 Hartland CT (book #909)'
+- id: spouse-samuel-curtiss-sutliff-1811-sarah-m-wier-sutliff-1812
+  parent_id: samuel-curtiss-sutliff-1811
+  child_id: sarah-m-wier-sutliff-1812
+  relation_type: spouse
+  source: '1909 Sutliff genealogy: m. 1831-02-22 (book #929)'
+- id: parent-john-sutcliffe-sr-eng-john-sutcliffe-jr-eng
+  parent_id: john-sutcliffe-sr-eng
+  child_id: john-sutcliffe-jr-eng
+  relation_type: parent
+  source: 1909 Sutliff genealogy prefix (England)
+- id: parent-margaret-holdsworth-sutcliffe-john-sutcliffe-jr-eng
+  parent_id: margaret-holdsworth-sutcliffe
+  child_id: john-sutcliffe-jr-eng
+  relation_type: parent
+  source: 1909 Sutliff genealogy prefix (England)
+- id: spouse-john-sutcliffe-sr-eng-margaret-holdsworth-sutcliffe
+  parent_id: john-sutcliffe-sr-eng
+  child_id: margaret-holdsworth-sutcliffe
+  relation_type: spouse
+  source: 1909 Sutliff genealogy prefix (England)
+- id: parent-john-sutcliffe-jr-eng-abraham-sutliff-sr-1574
+  parent_id: john-sutcliffe-jr-eng
+  child_id: abraham-sutliff-sr-1574
+  relation_type: parent
+  source: '1909 Sutliff genealogy #1/prefix'
+- id: parent-kirton-wife-of-john-sutcliffe-jr-abraham-sutliff-sr-1574
+  parent_id: kirton-wife-of-john-sutcliffe-jr
+  child_id: abraham-sutliff-sr-1574
+  relation_type: parent
+  source: 1909 Sutliff genealogy prefix (daughter of John Kirton, Esq.)
+- id: spouse-john-sutcliffe-jr-eng-kirton-wife-of-john-sutcliffe-jr
+  parent_id: john-sutcliffe-jr-eng
+  child_id: kirton-wife-of-john-sutcliffe-jr
+  relation_type: spouse
+  source: 1909 Sutliff genealogy prefix
+- id: parent-john-sutcliffe-sr-eng-adam-sutcliffe-eng
+  parent_id: john-sutcliffe-sr-eng
+  child_id: adam-sutcliffe-eng
+  relation_type: parent
+  source: 1909 Sutliff genealogy prefix (England)
+- id: parent-margaret-holdsworth-sutcliffe-adam-sutcliffe-eng
+  parent_id: margaret-holdsworth-sutcliffe
+  child_id: adam-sutcliffe-eng
+  relation_type: parent
+  source: 1909 Sutliff genealogy prefix (England)
+- id: parent-john-sutcliffe-sr-eng-matthew-sutcliffe-dean-exeter
+  parent_id: john-sutcliffe-sr-eng
+  child_id: matthew-sutcliffe-dean-exeter
+  relation_type: parent
+  source: 1909 Sutliff genealogy prefix (England)
+- id: parent-margaret-holdsworth-sutcliffe-matthew-sutcliffe-dean-exeter
+  parent_id: margaret-holdsworth-sutcliffe
+  child_id: matthew-sutcliffe-dean-exeter
+  relation_type: parent
+  source: 1909 Sutliff genealogy prefix (England)
+- id: parent-john-sutcliffe-sr-eng-solomon-sutcliffe-eng
+  parent_id: john-sutcliffe-sr-eng
+  child_id: solomon-sutcliffe-eng
+  relation_type: parent
+  source: 1909 Sutliff genealogy prefix (England)
+- id: parent-margaret-holdsworth-sutcliffe-solomon-sutcliffe-eng
+  parent_id: margaret-holdsworth-sutcliffe
+  child_id: solomon-sutcliffe-eng
+  relation_type: parent
+  source: 1909 Sutliff genealogy prefix (England)
+- id: parent-john-sutcliffe-sr-eng-luke-sutcliffe-eng
+  parent_id: john-sutcliffe-sr-eng
+  child_id: luke-sutcliffe-eng
+  relation_type: parent
+  source: 1909 Sutliff genealogy prefix (England)
+- id: parent-margaret-holdsworth-sutcliffe-luke-sutcliffe-eng
+  parent_id: margaret-holdsworth-sutcliffe
+  child_id: luke-sutcliffe-eng
+  relation_type: parent
+  source: 1909 Sutliff genealogy prefix (England)

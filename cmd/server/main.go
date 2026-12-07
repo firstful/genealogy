@@ -91,7 +91,7 @@ func main() {
 	// Subcommand: build
 	if len(os.Args) > 1 && os.Args[1] == "build" {
 		fs := flag.NewFlagSet("build", flag.ExitOnError)
-		seed := fs.String("seed", env("SEED_PATH", "/app/data/seed.json"), "path to seed.json")
+		seed := fs.String("seed", env("SEED_PATH", "/app/data"), "path to the YAML data directory (or a legacy seed.json)")
 		db := fs.String("db", env("DB_PATH", "/data/genealogy.sqlite"), "output sqlite path")
 		_ = fs.Parse(os.Args[2:])
 		if err := runBuild(*seed, *db); err != nil {

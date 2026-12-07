@@ -1,0 +1,58 @@
+people:
+- id: clarence-johnson
+  name: Clarence Johnson
+  given_name: Clarence
+  family_name: Johnson
+  gender: M
+  generation: 3
+  bio: Father of Frances Lonnelle "Nell" (Johnson) Sutliff. Of Meadville, PA.
+  living: false
+  sources:
+  - citation: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+    url: https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff
+- id: virginia-faulkner-johnson
+  name: Virginia Johnson
+  given_name: Virginia
+  family_name: Johnson
+  maiden_name: Faulkner
+  gender: F
+  generation: 3
+  bio: Mother of Frances Lonnelle "Nell" (Johnson) Sutliff (née Faulkner). Of Meadville, PA.
+  living: false
+  sources:
+  - citation: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+    url: https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff
+- id: barbee-johnson
+  name: Barbee Johnson
+  given_name: Barbee
+  family_name: Johnson
+  gender: F
+  generation: 2
+  bio: Sibling of Frances Lonnelle "Nell" (Johnson) Sutliff.
+  living: null
+  sources:
+  - citation: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+    url: https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff
+- id: clarence-bo-johnson
+  name: Clarence "Bo" Johnson
+  given_name: Clarence
+  nickname: Bo
+  family_name: Johnson
+  gender: M
+  generation: 2
+  bio: Sibling of Frances Lonnelle "Nell" (Johnson) Sutliff (deceased).
+  living: false
+  sources:
+  - citation: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+    url: https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff
+- id: david-johnson
+  name: David Johnson
+  given_name: David
+  family_name: Johnson
+  gender: M
+  generation: 2
+  bio: Sibling of Frances Lonnelle "Nell" (Johnson) Sutliff (deceased).
+  living: false
+  sources:
+  - citation: 'Obituary: Frances Lonnelle "Nell" (Johnson) Sutliff, Copeland Funeral Homes (d. 2025-03-30, Sewickley PA)'
+    url: https://www.copelandfuneralhomes.com/obituary/Frances-Sutliff

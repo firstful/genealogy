@@ -14,12 +14,12 @@ WORKDIR /app
 COPY --from=build /out/genealogy /usr/local/bin/genealogy
 COPY web /app/web
 COPY data /app/data
-# Prebuild a starter DB so the site works even before cron runs / PVC is empty.
-RUN /usr/local/bin/genealogy build --seed /app/data/seed.json --db /data/genealogy.sqlite && chown 65532:65532 /data/genealogy.sqlite
+# CI compiles the YAML source-of-record into the starter DB. A validation failure fails the image build.
+RUN /usr/local/bin/genealogy build --seed /app/data --db /data/genealogy.sqlite && chown 65532:65532 /data/genealogy.sqlite
 USER 65532:65532
 ENV DB_PATH=/data/genealogy.sqlite
 ENV WEB_DIR=/app/web
-ENV SEED_PATH=/app/data/seed.json
+ENV SEED_PATH=/app/data
 ENV LISTEN_ADDR=:8080
 EXPOSE 8080
 ENTRYPOINT ["/usr/local/bin/genealogy"]
