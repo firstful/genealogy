@@ -1661,17 +1661,121 @@
             "nickname": "",
             "birth_year": 1574,
             "birth_date": "1574",
-            "birth_place": "Yorkshire, England (about)",
+            "birth_place": "Mairoyd/Halifax parish area, Yorkshire, England (probably; about 1574)",
             "death_year": null,
             "death_date": "",
             "death_place": "Plymouth/Scituate, Massachusetts, USA (area)",
             "gender": "M",
             "generation": 13,
             "living": false,
-            "bio": "11th-great-grandfather of Reed Conroy Sutliff (direct line per 1909 Sutliff genealogy). Born about 1574 Yorkshire, England. Son of John Sutcliffe Jr. (Groom of Bedchamber to King Charles I; brother of Matthew Sutcliffe, Dean of Exeter) per book. Migrated from Plymouth, England to New World, settled ~1623 Plymouth MA; then Scituate MA. Surname spelled Sutcliffe in England. (1909 #1).",
+            "bio": "11th-great-grandfather of Reed Conroy Sutliff (direct line per 1909 Sutliff genealogy #1). Born about 1574, probably Mairoyd, Yorkshire, England. Son of John Sutcliffe Jr. and his wife (daughter of John Kirton, Esq., of Lincolnshire) per book prefix. Nephew of Matthew Sutcliffe, Dean of Exeter (brother of John Sutcliffe Jr.) and of Solomon Sutcliffe of Heptonstall. Migrated from Plymouth, England to New World; settled ~1623 Plymouth MA; then Scituate MA. Surname spelled Sutcliffe in England.",
             "sources": [
                 {
-                    "citation": "Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf",
+                    "citation": "Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "john-sutcliffe-jr-eng",
+            "name": "John Sutcliffe, Jr.",
+            "given_name": "John",
+            "middle_name": "",
+            "family_name": "Sutcliffe",
+            "suffix": "Jr.",
+            "maiden_name": "",
+            "nickname": "",
+            "birth_year": null,
+            "birth_date": "",
+            "birth_place": "Mairoyd, Halifax parish, Yorkshire, England",
+            "death_year": null,
+            "death_date": "",
+            "death_place": "England",
+            "gender": "M",
+            "generation": 14,
+            "living": false,
+            "bio": "12th-great-grandfather of Reed Conroy Sutliff (direct line per 1909 Sutliff genealogy prefix). Son of John Sutcliffe Sr. and Margaret (Owlsworth/Holdsworth) of Astey. Married a daughter of John Kirton, Esq., of Lincolnshire. Gentleman; Groom of the Bedchamber to King Charles I. Brother of Matthew Sutcliffe (Dean of Exeter).",
+            "sources": [
+                {
+                    "citation": "Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "kirton-wife-of-john-sutcliffe-jr",
+            "name": "Unknown (Kirton), wife of John Sutcliffe Jr.",
+            "given_name": "Unknown",
+            "middle_name": "",
+            "family_name": "Sutcliffe",
+            "maiden_name": "Kirton",
+            "suffix": "",
+            "nickname": "",
+            "birth_year": null,
+            "birth_date": "",
+            "birth_place": "Lincolnshire, England (reported)",
+            "death_year": null,
+            "death_date": "",
+            "death_place": "England",
+            "gender": "F",
+            "generation": 14,
+            "living": false,
+            "bio": "Wife of John Sutcliffe Jr.; mother of Abraham Sutliff Sr. Named in 1909 book only as daughter of John Kirton, Esq., of Lincolnshire (given name not recorded).",
+            "sources": [
+                {
+                    "citation": "Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "john-sutcliffe-sr-eng",
+            "name": "John Sutcliffe, Sr.",
+            "given_name": "John",
+            "middle_name": "",
+            "family_name": "Sutcliffe",
+            "suffix": "Sr.",
+            "maiden_name": "",
+            "nickname": "",
+            "birth_year": null,
+            "birth_date": "",
+            "birth_place": "Mairoyd, Halifax parish, Yorkshire, England",
+            "death_year": null,
+            "death_date": "",
+            "death_place": "Yorkshire, England",
+            "gender": "M",
+            "generation": 15,
+            "living": false,
+            "bio": "13th-great-grandfather of Reed Conroy Sutliff (direct line per 1909 Sutliff genealogy prefix). Of Mairoyd, Halifax parish, Yorkshire, England. Married Margaret Owlsworth (error for Holdsworth) of Astey. Children named in book: Adam, Matthew, Solomon, Luke, John.",
+            "sources": [
+                {
+                    "citation": "Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "margaret-holdsworth-sutcliffe",
+            "name": "Margaret (Owlsworth/Holdsworth) Sutcliffe",
+            "given_name": "Margaret",
+            "middle_name": "",
+            "family_name": "Sutcliffe",
+            "maiden_name": "Holdsworth",
+            "suffix": "",
+            "nickname": "",
+            "birth_year": null,
+            "birth_date": "",
+            "birth_place": "Astey, Halifax parish, Yorkshire, England",
+            "death_year": null,
+            "death_date": "",
+            "death_place": "Yorkshire, England",
+            "gender": "F",
+            "generation": 15,
+            "living": false,
+            "bio": "Wife of John Sutcliffe Sr. of Mairoyd. Book records name as Margaret Owlsworth (error for Holdsworth) of Astey. Mother of John Sutcliffe Jr. (and Adam, Matthew, Solomon, Luke).",
+            "sources": [
+                {
+                    "citation": "Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf",
                     "url": null
                 }
             ]
@@ -2396,6 +2500,48 @@
             "child_id": "sarah-m-wier-sutliff-1812",
             "relation_type": "spouse",
             "source": "1909 Sutliff genealogy: m. 1831-02-22 (book #929)"
+        },
+        {
+            "id": "parent-john-sutcliffe-sr-eng-john-sutcliffe-jr-eng",
+            "parent_id": "john-sutcliffe-sr-eng",
+            "child_id": "john-sutcliffe-jr-eng",
+            "relation_type": "parent",
+            "source": "1909 Sutliff genealogy prefix (England)"
+        },
+        {
+            "id": "parent-margaret-holdsworth-sutcliffe-john-sutcliffe-jr-eng",
+            "parent_id": "margaret-holdsworth-sutcliffe",
+            "child_id": "john-sutcliffe-jr-eng",
+            "relation_type": "parent",
+            "source": "1909 Sutliff genealogy prefix (England)"
+        },
+        {
+            "id": "spouse-john-sutcliffe-sr-eng-margaret-holdsworth-sutcliffe",
+            "parent_id": "john-sutcliffe-sr-eng",
+            "child_id": "margaret-holdsworth-sutcliffe",
+            "relation_type": "spouse",
+            "source": "1909 Sutliff genealogy prefix (England)"
+        },
+        {
+            "id": "parent-john-sutcliffe-jr-eng-abraham-sutliff-sr-1574",
+            "parent_id": "john-sutcliffe-jr-eng",
+            "child_id": "abraham-sutliff-sr-1574",
+            "relation_type": "parent",
+            "source": "1909 Sutliff genealogy #1/prefix"
+        },
+        {
+            "id": "parent-kirton-wife-of-john-sutcliffe-jr-abraham-sutliff-sr-1574",
+            "parent_id": "kirton-wife-of-john-sutcliffe-jr",
+            "child_id": "abraham-sutliff-sr-1574",
+            "relation_type": "parent",
+            "source": "1909 Sutliff genealogy prefix (daughter of John Kirton, Esq.)"
+        },
+        {
+            "id": "spouse-john-sutcliffe-jr-eng-kirton-wife-of-john-sutcliffe-jr",
+            "parent_id": "john-sutcliffe-jr-eng",
+            "child_id": "kirton-wife-of-john-sutcliffe-jr",
+            "relation_type": "spouse",
+            "source": "1909 Sutliff genealogy prefix"
         }
     ],
     "events": [
@@ -3241,13 +3387,13 @@
             "label": "Birth of Abraham Sutliff Sr. (about)",
             "date": "1574",
             "precision": "approx",
-            "place": "Yorkshire, England",
-            "notes": "About 1574 Yorkshire, England per book #1.",
+            "place": "Mairoyd/Halifax parish area, Yorkshire, England (probably)",
+            "notes": "About 1574, probably Mairoyd, Yorkshire, England per book #1/prefix.",
             "status": "primary",
             "confidence": "medium",
             "sources": [
                 {
-                    "citation": "Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf",
+                    "citation": "Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf",
                     "url": null
                 }
             ]
@@ -3636,6 +3782,22 @@
             "sources": [
                 {
                     "citation": "Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe...' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-john-sutcliffe-jr-role",
+            "person_id": "john-sutcliffe-jr-eng",
+            "type": "office",
+            "label": "John Sutcliffe Jr. Groom of the Bedchamber to King Charles I",
+            "precision": "unknown",
+            "notes": "Role stated in 1909 Sutliff genealogy #1/prefix; dates not given in extract.",
+            "status": "primary",
+            "confidence": "medium",
+            "sources": [
+                {
+                    "citation": "Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf",
                     "url": null
                 }
             ]
