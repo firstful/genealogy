@@ -56,20 +56,22 @@ type EventRelative struct {
 }
 
 type LifeEvent struct {
-	ID        string          `json:"id"`
-	PersonID  string          `json:"person_id,omitempty"`
-	PersonIDs []string        `json:"person_ids,omitempty"`
-	Type      string          `json:"type"`
-	Label     string          `json:"label,omitempty"`
-	Date      string          `json:"date,omitempty"`
-	DateStart string          `json:"date_start,omitempty"`
-	DateEnd   string          `json:"date_end,omitempty"`
-	Precision string          `json:"precision,omitempty"`
-	Place     string          `json:"place,omitempty"`
-	Notes     string          `json:"notes,omitempty"`
-	SortDate  string          `json:"sort_date,omitempty"`
-	Relative  []EventRelative `json:"relative,omitempty"`
-	Sources   []Source        `json:"sources,omitempty"`
+	ID         string          `json:"id"`
+	PersonID   string          `json:"person_id,omitempty"`
+	PersonIDs  []string        `json:"person_ids,omitempty"`
+	Type       string          `json:"type"`
+	Label      string          `json:"label,omitempty"`
+	Date       string          `json:"date,omitempty"`
+	DateStart  string          `json:"date_start,omitempty"`
+	DateEnd    string          `json:"date_end,omitempty"`
+	Precision  string          `json:"precision,omitempty"`
+	Status     string          `json:"status,omitempty"`     // primary|alternate|disputed|retracted
+	Confidence string          `json:"confidence,omitempty"` // confirmed|high|medium|low|unconfirmed|unknown
+	Place      string          `json:"place,omitempty"`
+	Notes      string          `json:"notes,omitempty"`
+	SortDate   string          `json:"sort_date,omitempty"`
+	Relative   []EventRelative `json:"relative,omitempty"`
+	Sources    []Source        `json:"sources,omitempty"`
 }
 
 type TreeResponse struct {
@@ -386,7 +388,7 @@ func (s *Server) handlePerson(w http.ResponseWriter, r *http.Request) {
 }
 
 func loadEvents(db *sql.DB) []LifeEvent {
-	rows, err := db.Query(`SELECT id, COALESCE(person_id,''), type, COALESCE(label,''), COALESCE(date,''), COALESCE(date_start,''), COALESCE(date_end,''), COALESCE(precision,''), COALESCE(place,''), COALESCE(notes,''), COALESCE(sort_date,'')
+	rows, err := db.Query(`SELECT id, COALESCE(person_id,''), type, COALESCE(label,''), COALESCE(date,''), COALESCE(date_start,''), COALESCE(date_end,''), COALESCE(precision,''), COALESCE(status,''), COALESCE(confidence,''), COALESCE(place,''), COALESCE(notes,''), COALESCE(sort_date,'')
 		FROM life_events ORDER BY COALESCE(sort_date,date,date_start,'9999-99-99'), id`)
 	if err != nil {
 		return []LifeEvent{}
@@ -396,7 +398,7 @@ func loadEvents(db *sql.DB) []LifeEvent {
 	index := map[string]int{}
 	for rows.Next() {
 		var e LifeEvent
-		if err := rows.Scan(&e.ID, &e.PersonID, &e.Type, &e.Label, &e.Date, &e.DateStart, &e.DateEnd, &e.Precision, &e.Place, &e.Notes, &e.SortDate); err != nil {
+		if err := rows.Scan(&e.ID, &e.PersonID, &e.Type, &e.Label, &e.Date, &e.DateStart, &e.DateEnd, &e.Precision, &e.Status, &e.Confidence, &e.Place, &e.Notes, &e.SortDate); err != nil {
 			continue
 		}
 		e.PersonIDs = []string{}
@@ -410,7 +412,7 @@ func loadEvents(db *sql.DB) []LifeEvent {
 }
 
 func loadEventsForPerson(db *sql.DB, personID string) []LifeEvent {
-	rows, err := db.Query(`SELECT DISTINCT e.id, COALESCE(e.person_id,''), e.type, COALESCE(e.label,''), COALESCE(e.date,''), COALESCE(e.date_start,''), COALESCE(e.date_end,''), COALESCE(e.precision,''), COALESCE(e.place,''), COALESCE(e.notes,''), COALESCE(e.sort_date,'')
+	rows, err := db.Query(`SELECT DISTINCT e.id, COALESCE(e.person_id,''), e.type, COALESCE(e.label,''), COALESCE(e.date,''), COALESCE(e.date_start,''), COALESCE(e.date_end,''), COALESCE(e.precision,''), COALESCE(e.status,''), COALESCE(e.confidence,''), COALESCE(e.place,''), COALESCE(e.notes,''), COALESCE(e.sort_date,'')
 		FROM life_events e
 		LEFT JOIN event_participants ep ON ep.event_id = e.id
 		WHERE e.person_id = ? OR ep.person_id = ?
@@ -423,7 +425,7 @@ func loadEventsForPerson(db *sql.DB, personID string) []LifeEvent {
 	index := map[string]int{}
 	for rows.Next() {
 		var e LifeEvent
-		if err := rows.Scan(&e.ID, &e.PersonID, &e.Type, &e.Label, &e.Date, &e.DateStart, &e.DateEnd, &e.Precision, &e.Place, &e.Notes, &e.SortDate); err != nil {
+		if err := rows.Scan(&e.ID, &e.PersonID, &e.Type, &e.Label, &e.Date, &e.DateStart, &e.DateEnd, &e.Precision, &e.Status, &e.Confidence, &e.Place, &e.Notes, &e.SortDate); err != nil {
 			continue
 		}
 		e.PersonIDs = []string{}

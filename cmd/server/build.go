@@ -54,20 +54,22 @@ type SeedRel struct {
 }
 
 type SeedEvent struct {
-	ID        string          `json:"id"`
-	PersonID  string          `json:"person_id"`
-	PersonIDs []string        `json:"person_ids"`
-	Type      string          `json:"type"`
-	Label     string          `json:"label"`
-	Date      string          `json:"date"`       // exact ISO partial: YYYY, YYYY-MM, YYYY-MM-DD
-	DateStart string          `json:"date_start"` // range start
-	DateEnd   string          `json:"date_end"`   // range end
-	Precision string          `json:"precision"`  // exact|day|month|year|range|before|after|between|approx|unknown
-	Relative  []EventRelative `json:"relative"`   // relative constraints (before/after other events)
-	Place     string          `json:"place"`
-	Notes     string          `json:"notes"`
-	Sources   []SeedSource    `json:"sources"`
-	SortDate  string          `json:"sort_date"` // optional normalized sort key
+	ID         string          `json:"id"`
+	PersonID   string          `json:"person_id"`
+	PersonIDs  []string        `json:"person_ids"`
+	Type       string          `json:"type"`
+	Label      string          `json:"label"`
+	Date       string          `json:"date"`       // exact ISO partial: YYYY, YYYY-MM, YYYY-MM-DD
+	DateStart  string          `json:"date_start"` // range start
+	DateEnd    string          `json:"date_end"`   // range end
+	Precision  string          `json:"precision"`  // exact|day|month|year|range|before|after|between|approx|unknown
+	Status     string          `json:"status"`     // primary|alternate|disputed|retracted (default primary)
+	Confidence string          `json:"confidence"` // confirmed|high|medium|low|unconfirmed|unknown
+	Relative   []EventRelative `json:"relative"`   // relative constraints (before/after other events)
+	Place      string          `json:"place"`
+	Notes      string          `json:"notes"`
+	Sources    []SeedSource    `json:"sources"`
+	SortDate   string          `json:"sort_date"` // optional normalized sort key
 }
 
 // EventRelative is defined in main.go (same package).
@@ -120,6 +122,8 @@ CREATE TABLE IF NOT EXISTS life_events (
     date_start TEXT,
     date_end TEXT,
     precision TEXT,
+    status TEXT DEFAULT 'primary',
+    confidence TEXT,
     place TEXT,
     notes TEXT,
     sort_date TEXT,
@@ -238,8 +242,8 @@ func runBuild(seedPath, dbPath string) error {
 		}
 	}
 
-	evStmt, err := tx.Prepare(`INSERT INTO life_events (id,person_id,type,label,date,date_start,date_end,precision,place,notes,sort_date,created_at)
-		VALUES (?,?,?,?,?,?,?,?,?,?,?,?)`)
+	evStmt, err := tx.Prepare(`INSERT INTO life_events (id,person_id,type,label,date,date_start,date_end,precision,status,confidence,place,notes,sort_date,created_at)
+		VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)`)
 	if err != nil {
 		_ = tx.Rollback()
 		return fmt.Errorf("prepare event: %w", err)
@@ -274,7 +278,7 @@ func runBuild(seedPath, dbPath string) error {
 		if sortDate == "" {
 			sortDate = firstNonEmpty(e.Date, e.DateStart, e.DateEnd)
 		}
-		if _, err := evStmt.Exec(id, nilIfEmpty(e.PersonID), def(e.Type, "other"), nz(e.Label), nz(e.Date), nz(e.DateStart), nz(e.DateEnd), nz(precision), nz(e.Place), nz(e.Notes), nz(sortDate), now); err != nil {
+		if _, err := evStmt.Exec(id, nilIfEmpty(e.PersonID), def(e.Type, "other"), nz(e.Label), nz(e.Date), nz(e.DateStart), nz(e.DateEnd), nz(precision), def(e.Status, "primary"), nz(e.Confidence), nz(e.Place), nz(e.Notes), nz(sortDate), now); err != nil {
 			_ = tx.Rollback()
 			return fmt.Errorf("insert event %s: %w", id, err)
 		}

@@ -5,7 +5,7 @@
         "notes": "Exploratory expansion: Sutliff line extended to Edgar C. Sutliff and Olive Amelia (Clute) Sutliff via NY marriage record plus Find a Grave. Clifford Jr/Sr distinction clarified. Data-only; not deployed.",
         "surname_origin_sources": "https://en.wikipedia.org/wiki/Sutcliffe ; https://www.surnamedb.com/Surname/Sutcliffe",
         "updated_at": "2026-12-07",
-        "schema_notes": "life_events supports exact dates (date+precision=day/month/year), ranges (date_start/date_end, precision=range), approximate/unknown, and relative constraints (relative[].relation before/after/on_or_before/on_or_after/circa/during/same_as referencing event_ref)."
+        "schema_notes": "life_events supports exact dates (date+precision=day/month/year), ranges (date_start/date_end, precision=range), approximate/unknown, relative constraints (relative[].relation before/after/on_or_before/on_or_after/circa/during/same_as referencing event_ref). Ambiguity: use multiple events with status=primary|alternate|disputed|retracted and confidence=confirmed|high|medium|low|unconfirmed|unknown; keep conflicting claims as separate cited events."
     },
     "people": [
         {
@@ -1026,19 +1026,183 @@
             "maiden_name": "",
             "nickname": "",
             "suffix": "",
-            "birth_year": null,
-            "birth_date": "",
+            "birth_year": 1838,
+            "birth_date": "1838",
             "birth_place": "Pennsylvania, USA (reported)",
-            "death_year": null,
-            "death_date": "",
+            "death_year": 1922,
+            "death_date": "1922",
             "death_place": "",
             "gender": "M",
-            "bio": "Reported father of Edgar Chauncy Sutliff (1872-1944). 3rd-great-grandfather of Reed Conroy Sutliff (Sutliff line). Details unverified in independent public sources so far; added from family/FamSearch lead reported by Reed.",
+            "bio": "3rd-great-grandfather of Reed Conroy Sutliff (Sutliff line). Resident of Crawford County, PA (Summit Township / Conneautville). Son of Sarah M. (Wier) Sutliff (1812-1850) and a Sutliff father (unconfirmed). Married Hannah T. Garwood 1858-06-21 in Summit Township, PA. Children: Herman, Julia M., Esther B., Edgar Chauncy, Forest L.",
             "generation": 5,
             "living": false,
             "sources": [
                 {
-                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): names Chauncey Rogers Sutliff as father of Edgar Chauncy Sutliff (b. 1872-04-27 Summit Twp, Crawford Co, PA).",
+                    "citation": "Family-reported/FamSearch/census archive lead (Reed Sutliff, 2026-12-07): Chauncey Rogers Sutliff 1838-1922, Crawford Co PA; son of Sarah M. Wier (1812-1850); m. Hannah T. Garwood 1858-06-21 Summit Twp PA; children Herman/Julia M./Esther B./Edgar Chauncy/Forest L.",
+                    "url": null
+                },
+                {
+                    "citation": "FamilySearch ancestor tree lead (reported by Reed, 2026-12-07) — see https://www.familysearch.org/",
+                    "url": "https://www.familysearch.org/"
+                }
+            ]
+        },
+        {
+            "id": "sarah-m-wier-sutliff-1812",
+            "name": "Sarah M. (Wier) Sutliff",
+            "given_name": "Sarah",
+            "middle_name": "M.",
+            "family_name": "Sutliff",
+            "maiden_name": "Wier",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": 1812,
+            "birth_date": "1812",
+            "birth_place": "",
+            "death_year": 1850,
+            "death_date": "1850",
+            "death_place": "",
+            "gender": "F",
+            "bio": "Mother of Chauncey Rogers Sutliff. 4th-great-grandmother of Reed Conroy Sutliff. Married a Sutliff father (name unconfirmed in provided lead; FamilySearch lead reported by Reed notes marriage to Samuel Curtiss Sutliff on 1831-02-22 — needs reconciliation with Chauncey's father).",
+            "generation": 6,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): Sarah M. Wier (1812-1850) mother of Chauncey Rogers Sutliff.",
+                    "url": null
+                },
+                {
+                    "citation": "FamilySearch tree lead (reported by Reed, 2026-12-07): Sarah M. Wier married Samuel Curtiss Sutliff 1831-02-22 (needs reconciliation).",
+                    "url": "https://www.familysearch.org/"
+                }
+            ]
+        },
+        {
+            "id": "hannah-t-garwood-sutliff-1837",
+            "name": "Hannah T. (Garwood) Sutliff",
+            "given_name": "Hannah",
+            "middle_name": "T.",
+            "family_name": "Sutliff",
+            "maiden_name": "Garwood",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": 1837,
+            "birth_date": "1837-12-31",
+            "birth_place": "",
+            "death_year": null,
+            "death_date": "",
+            "death_place": "",
+            "gender": "F",
+            "bio": "Wife of Chauncey Rogers Sutliff. 3rd-great-grandmother of Reed Conroy Sutliff. Married 1858-06-21 in Summit Township, Crawford County, PA.",
+            "generation": 5,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): Hannah T. Garwood b. 1837-12-31; m. Chauncey Rogers Sutliff 1858-06-21 Summit Twp, Crawford Co, PA.",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "herman-sutliff-1861",
+            "name": "Herman Sutliff",
+            "given_name": "Herman",
+            "middle_name": "",
+            "family_name": "Sutliff",
+            "maiden_name": "",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": 1861,
+            "birth_date": "1861",
+            "birth_place": "Crawford County, Pennsylvania, USA (reported)",
+            "death_year": null,
+            "death_date": "",
+            "death_place": "",
+            "gender": "M",
+            "bio": "Son of Chauncey Rogers Sutliff and Hannah T. (Garwood) Sutliff. (Reported by Reed/FamSearch lead; details unverified.)",
+            "generation": 4,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): child of Chauncey Rogers Sutliff and Hannah T. Garwood.",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "julia-m-sutliff-1864",
+            "name": "Julia M. Sutliff",
+            "given_name": "Julia",
+            "middle_name": "M.",
+            "family_name": "Sutliff",
+            "maiden_name": "",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": 1864,
+            "birth_date": "1864",
+            "birth_place": "Crawford County, Pennsylvania, USA (reported)",
+            "death_year": null,
+            "death_date": "",
+            "death_place": "",
+            "gender": "F",
+            "bio": "Daughter of Chauncey Rogers Sutliff and Hannah T. (Garwood) Sutliff. (Reported by Reed/FamSearch lead; details unverified.)",
+            "generation": 4,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): child of Chauncey Rogers Sutliff and Hannah T. Garwood.",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "esther-b-sutliff-1866",
+            "name": "Esther B. Sutliff",
+            "given_name": "Esther",
+            "middle_name": "B.",
+            "family_name": "Sutliff",
+            "maiden_name": "",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": 1866,
+            "birth_date": "1866",
+            "birth_place": "Crawford County, Pennsylvania, USA (reported)",
+            "death_year": null,
+            "death_date": "",
+            "death_place": "",
+            "gender": "F",
+            "bio": "Daughter of Chauncey Rogers Sutliff and Hannah T. (Garwood) Sutliff. (Reported by Reed/FamSearch lead; details unverified.)",
+            "generation": 4,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): child of Chauncey Rogers Sutliff and Hannah T. Garwood.",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "forest-l-sutliff-1877",
+            "name": "Forest L. Sutliff",
+            "given_name": "Forest",
+            "middle_name": "L.",
+            "family_name": "Sutliff",
+            "maiden_name": "",
+            "nickname": "",
+            "suffix": "",
+            "birth_year": 1877,
+            "birth_date": "1877",
+            "birth_place": "Crawford County, Pennsylvania, USA (reported)",
+            "death_year": null,
+            "death_date": "",
+            "death_place": "",
+            "gender": "M",
+            "bio": "Son of Chauncey Rogers Sutliff and Hannah T. (Garwood) Sutliff. (Reported by Reed/FamSearch lead; details unverified.)",
+            "generation": 4,
+            "living": false,
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): child of Chauncey Rogers Sutliff and Hannah T. Garwood.",
                     "url": null
                 }
             ]
@@ -1483,6 +1647,83 @@
             "child_id": "edgar-c-sutliff-1872",
             "relation_type": "parent",
             "source": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)"
+        },
+        {
+            "id": "parent-sarah-m-wier-sutliff-1812-chauncey-rogers-sutliff",
+            "parent_id": "sarah-m-wier-sutliff-1812",
+            "child_id": "chauncey-rogers-sutliff",
+            "relation_type": "parent",
+            "source": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)"
+        },
+        {
+            "id": "spouse-chauncey-rogers-sutliff-hannah-t-garwood-sutliff-1837",
+            "parent_id": "chauncey-rogers-sutliff",
+            "child_id": "hannah-t-garwood-sutliff-1837",
+            "relation_type": "spouse",
+            "source": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07): m. 1858-06-21 Summit Twp, PA"
+        },
+        {
+            "id": "parent-chauncey-rogers-sutliff-herman-sutliff-1861",
+            "parent_id": "chauncey-rogers-sutliff",
+            "child_id": "herman-sutliff-1861",
+            "relation_type": "parent",
+            "source": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)"
+        },
+        {
+            "id": "parent-hannah-t-garwood-sutliff-1837-herman-sutliff-1861",
+            "parent_id": "hannah-t-garwood-sutliff-1837",
+            "child_id": "herman-sutliff-1861",
+            "relation_type": "parent",
+            "source": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)"
+        },
+        {
+            "id": "parent-chauncey-rogers-sutliff-julia-m-sutliff-1864",
+            "parent_id": "chauncey-rogers-sutliff",
+            "child_id": "julia-m-sutliff-1864",
+            "relation_type": "parent",
+            "source": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)"
+        },
+        {
+            "id": "parent-hannah-t-garwood-sutliff-1837-julia-m-sutliff-1864",
+            "parent_id": "hannah-t-garwood-sutliff-1837",
+            "child_id": "julia-m-sutliff-1864",
+            "relation_type": "parent",
+            "source": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)"
+        },
+        {
+            "id": "parent-chauncey-rogers-sutliff-esther-b-sutliff-1866",
+            "parent_id": "chauncey-rogers-sutliff",
+            "child_id": "esther-b-sutliff-1866",
+            "relation_type": "parent",
+            "source": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)"
+        },
+        {
+            "id": "parent-hannah-t-garwood-sutliff-1837-esther-b-sutliff-1866",
+            "parent_id": "hannah-t-garwood-sutliff-1837",
+            "child_id": "esther-b-sutliff-1866",
+            "relation_type": "parent",
+            "source": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)"
+        },
+        {
+            "id": "parent-chauncey-rogers-sutliff-forest-l-sutliff-1877",
+            "parent_id": "chauncey-rogers-sutliff",
+            "child_id": "forest-l-sutliff-1877",
+            "relation_type": "parent",
+            "source": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)"
+        },
+        {
+            "id": "parent-hannah-t-garwood-sutliff-1837-forest-l-sutliff-1877",
+            "parent_id": "hannah-t-garwood-sutliff-1837",
+            "child_id": "forest-l-sutliff-1877",
+            "relation_type": "parent",
+            "source": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)"
+        },
+        {
+            "id": "parent-hannah-t-garwood-sutliff-1837-edgar-c-sutliff-1872",
+            "parent_id": "hannah-t-garwood-sutliff-1837",
+            "child_id": "edgar-c-sutliff-1872",
+            "relation_type": "parent",
+            "source": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)"
         }
     ],
     "events": [
@@ -1874,7 +2115,9 @@
                     "url": null
                 }
             ],
-            "notes": "Date reported by family/FamSearch lead (2026-12-07); month/year also supported by Find a Grave (Apr 1872)."
+            "notes": "Date reported by family/FamSearch lead (2026-12-07); month/year also supported by Find a Grave (Apr 1872).",
+            "status": "primary",
+            "confidence": "high"
         },
         {
             "id": "evt-edgar-sutliff-death",
@@ -2003,7 +2246,7 @@
             "date": "1911-03-27",
             "precision": "day",
             "place": "Summit Township, Crawford County, Pennsylvania, USA",
-            "notes": "Primary: 1911-03-27 per Find a Grave. Conflicting report: 1910-03-27 per family/FamSearch lead (Reed, 2026-12-07). Needs confirmation.",
+            "notes": "Primary (Find a Grave): 1911-03-27. Alternate reported 1910-03-27 (family/FamSearch lead, Reed 2026-12-07). Unresolved.",
             "sources": [
                 {
                     "citation": "Find a Grave memorial: Clifford Stanley Sutliff (1911-1990)",
@@ -2013,7 +2256,9 @@
                     "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07) — reports 1910-03-27",
                     "url": null
                 }
-            ]
+            ],
+            "status": "primary",
+            "confidence": "medium"
         },
         {
             "id": "evt-edgar-family-harmonsburg",
@@ -2031,6 +2276,198 @@
             "sources": [
                 {
                     "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-herman-sutliff-1861-birth",
+            "person_id": "herman-sutliff-1861",
+            "type": "birth",
+            "label": "Birth of Herman Sutliff",
+            "date": "1861",
+            "precision": "year",
+            "place": "Crawford County, Pennsylvania, USA (reported)",
+            "status": "primary",
+            "confidence": "medium",
+            "notes": "Year reported by family/FamSearch lead.",
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-julia-m-sutliff-1864-birth",
+            "person_id": "julia-m-sutliff-1864",
+            "type": "birth",
+            "label": "Birth of Julia M. Sutliff",
+            "date": "1864",
+            "precision": "year",
+            "place": "Crawford County, Pennsylvania, USA (reported)",
+            "status": "primary",
+            "confidence": "medium",
+            "notes": "Year reported by family/FamSearch lead.",
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-esther-b-sutliff-1866-birth",
+            "person_id": "esther-b-sutliff-1866",
+            "type": "birth",
+            "label": "Birth of Esther B. Sutliff",
+            "date": "1866",
+            "precision": "year",
+            "place": "Crawford County, Pennsylvania, USA (reported)",
+            "status": "primary",
+            "confidence": "medium",
+            "notes": "Year reported by family/FamSearch lead.",
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-forest-l-sutliff-1877-birth",
+            "person_id": "forest-l-sutliff-1877",
+            "type": "birth",
+            "label": "Birth of Forest L. Sutliff",
+            "date": "1877",
+            "precision": "year",
+            "place": "Crawford County, Pennsylvania, USA (reported)",
+            "status": "primary",
+            "confidence": "medium",
+            "notes": "Year reported by family/FamSearch lead.",
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-chauncey-birth",
+            "person_id": "chauncey-rogers-sutliff",
+            "type": "birth",
+            "label": "Birth of Chauncey Rogers Sutliff",
+            "date": "1838",
+            "precision": "year",
+            "place": "Pennsylvania, USA (reported)",
+            "status": "primary",
+            "confidence": "medium",
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch/census archive lead (Reed Sutliff, 2026-12-07)",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-chauncey-death",
+            "person_id": "chauncey-rogers-sutliff",
+            "type": "death",
+            "label": "Death of Chauncey Rogers Sutliff",
+            "date": "1922",
+            "precision": "year",
+            "status": "primary",
+            "confidence": "medium",
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch/census archive lead (Reed Sutliff, 2026-12-07)",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-chauncey-hannah-marriage",
+            "person_ids": [
+                "chauncey-rogers-sutliff",
+                "hannah-t-garwood-sutliff-1837"
+            ],
+            "type": "marriage",
+            "label": "Marriage of Chauncey Rogers Sutliff and Hannah T. Garwood",
+            "date": "1858-06-21",
+            "precision": "day",
+            "place": "Summit Township, Crawford County, Pennsylvania, USA",
+            "status": "primary",
+            "confidence": "medium",
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-hannah-garwood-birth",
+            "person_id": "hannah-t-garwood-sutliff-1837",
+            "type": "birth",
+            "label": "Birth of Hannah T. Garwood",
+            "date": "1837-12-31",
+            "precision": "day",
+            "status": "primary",
+            "confidence": "medium",
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-sarah-wier-birth",
+            "person_id": "sarah-m-wier-sutliff-1812",
+            "type": "birth",
+            "label": "Birth of Sarah M. Wier",
+            "date": "1812",
+            "precision": "year",
+            "status": "primary",
+            "confidence": "low",
+            "notes": "Mother of Chauncey Rogers Sutliff per reported lead. A FamilySearch lead reported by Reed also notes marriage to Samuel Curtiss Sutliff 1831-02-22; reconciliation needed.",
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-sarah-wier-death",
+            "person_id": "sarah-m-wier-sutliff-1812",
+            "type": "death",
+            "label": "Death of Sarah M. Wier",
+            "date": "1850",
+            "precision": "year",
+            "status": "primary",
+            "confidence": "low",
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07)",
+                    "url": null
+                }
+            ]
+        },
+        {
+            "id": "evt-clifford-sr-birth-alt-1910",
+            "person_id": "clifford-stanley-sutliff-sr-1911",
+            "type": "birth",
+            "label": "Birth of Clifford Stanley Sutliff (Sr.) — alternate reported date",
+            "date": "1910-03-27",
+            "precision": "day",
+            "place": "Harmonsburg area, Crawford County, Pennsylvania, USA (reported)",
+            "status": "alternate",
+            "confidence": "low",
+            "notes": "Alternate/conflicting birth date reported by family/FamSearch lead (Reed, 2026-12-07). Primary record currently Find a Grave 1911-03-27.",
+            "sources": [
+                {
+                    "citation": "Family-reported/FamSearch lead (Reed Sutliff, 2026-12-07) — reports 1910-03-27",
                     "url": null
                 }
             ]
