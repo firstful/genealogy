@@ -7,11 +7,14 @@ people:
   birth_place: null
   gender: M
   generation: 2
-  bio: Maternal grandfather of Reed Sutliff (father of Peggy S. Sutliff).
-  living: null
+  bio: Maternal grandfather of Reed Sutliff (Peggy's father). Irish immigrant (family reports 2nd or 3rd generation, 100%
+    Irish). Served in the US Navy at about age 17 during WWII (per family). Worked at a steel mill in Youngstown, Ohio for
+    most of his life (per family). Died c. 2010 (approximate, per family). Details unconfirmed.
+  living: false
   sources:
   - citation: Family-provided information (Reed Sutliff), 2026-12-06
     url: null
+  - citation: Family report (Reed Sutliff, 2026-12-07) — death c. 2010, WWII Navy service, Youngstown steel mill, Irish ancestry
 - id: virginia-conroy
   name: Virginia Conroy
   given_name: Virginia
@@ -20,8 +23,10 @@ people:
   birth_place: null
   gender: F
   generation: 2
-  bio: Maternal grandmother of Reed Sutliff (mother of Peggy S. Sutliff).
-  living: null
+  bio: Maternal grandmother of Reed Sutliff (Peggy's mother). Irish immigrant (family reports 2nd or 3rd generation, 100%
+    Irish). Still living, age ~96 (per family, 2026). Details unconfirmed.
+  living: true
   sources:
   - citation: Family-provided information (Reed Sutliff), 2026-12-06
     url: null
+  - citation: Family report (Reed Sutliff, 2026-12-07) — living, age ~96, Irish ancestry

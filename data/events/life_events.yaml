@@ -905,3 +905,78 @@ events:
   - citation: Samuel Milton Sutliff Jr., 'A History of the American and Puritanical Family of Sutliff or Sutliffe, Spelled
       Sutcliffe in England' (Kelmscott Press, 1909). PDF in repo sources/Sutliff-American-Puritanical-Family-History-1909.pdf
     url: null
+- id: ev-james-conroy-death-c2010
+  person_id: james-conroy
+  type: death
+  label: Death (approximate)
+  date: c. 2010
+  precision: approximate
+  status: primary
+  confidence: low
+  place: unknown
+  notes: Family reports death c. 2010; exact date/place not confirmed.
+  sources:
+  - &id001
+    citation: Family report (Reed Sutliff, 2026-12-07, via Discord) — approximate/unconfirmed details
+- id: ev-james-conroy-military-wwii
+  person_id: james-conroy
+  type: military_service
+  label: US Navy service (WWII era, per family)
+  date_start: c. 1942
+  date_end: c. 1945
+  precision: approximate
+  status: primary
+  confidence: low
+  place: United States
+  notes: Family reports served in US Navy at about age 17 during WWII; exact dates/ship/unit unconfirmed.
+  sources:
+  - *id001
+- id: ev-james-conroy-occupation-youngstown-steel
+  person_id: james-conroy
+  type: occupation
+  label: Steel mill worker, Youngstown, Ohio
+  date_start: ''
+  date_end: ''
+  precision: unknown
+  status: primary
+  confidence: low
+  place: Youngstown, Ohio, USA
+  notes: Family reports worked at a steel mill in Youngstown, Ohio for most of his life; employer/dates unconfirmed.
+  sources:
+  - *id001
+- id: ev-james-conroy-immigration-irish
+  person_id: james-conroy
+  type: immigration
+  label: Irish ancestry/immigration (family report)
+  precision: unknown
+  status: primary
+  confidence: unconfirmed
+  place: Ireland -> United States (details unknown)
+  notes: Family reports Irish immigrant line, 2nd or 3rd generation, 100% Irish; no port/year/county confirmed. Do not treat
+    as a specific immigration record.
+  sources:
+  - *id001
+- id: ev-virginia-conroy-living-2026
+  person_id: virginia-conroy
+  type: living_status
+  label: Living (family report, 2026)
+  date: '2026'
+  precision: approximate
+  status: primary
+  confidence: medium
+  place: unknown
+  notes: Family reports still living, age ~96 (2026). Minimal detail for privacy.
+  sources:
+  - *id001
+- id: ev-martha-colegrove-living-2026
+  person_id: martha-colegrove
+  type: living_status
+  label: Living (family report, 2026)
+  date: '2026'
+  precision: approximate
+  status: primary
+  confidence: medium
+  place: Ohio, USA (various places, per family)
+  notes: Family reports still living, in her 60s (2026), various places in Ohio. Minimal detail for privacy.
+  sources:
+  - *id001
